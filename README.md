@@ -256,6 +256,7 @@ scripts/ozelge_guncelle.py        [--terim avukat] [--sadece-yeni]
 | 🪪 | Mükellefiyet, genç girişimci (GVK mük. 20), arızi kazanç, iade ve mahsup | [`mukellefiyet-istisna.md`](references/mukellefiyet-istisna.md) |
 | 🔏 | Damga vergisi (71 Seri No.lu DVK GT) ve harçlar | [`damga-harc.md`](references/damga-harc.md) |
 | 🧩 | Özel durumlar: TBB munzam emeklilik, yurt dışı meslektaş, tazminat, ortaklık | [`diger.md`](references/diger.md) |
+| 🔌 | Legaluga MCP: canlı özelge, mevzuat, Resmi Gazete ve içtihat doğrulaması | [`legaluga-mcp.md`](references/legaluga-mcp.md) |
 | 🗂 | 256 GİB özelgesinin tam metni ve dizini | [`ozelgeler/DIZIN.md`](references/ozelgeler/DIZIN.md) |
 | 🎓 | TBB Eğitim Merkezi, *Avukatın Vergilendirilmesi* çevrim içi eğitimi (Av. Oğuzhan Aslan, 2025). Uygulama notları, güncel mevzuatla karşılaştırmalı | [`uygulama-notlari.md`](references/uygulama-notlari.md) |
 
@@ -287,6 +288,21 @@ CI bu testleri ve `scripts/depo_denetim.py` tutarlılık denetimini her push'ta 
 **Senaryo testi.** 12 gerçekçi avukat sorusu (CMK, çocuk mahkemesi %10 KDV, belediye aleyhine vekalet ücreti, icraya stopajsız yatırma, ücretsiz iş, geçici vergi, ev-ofis ve binek araç, bilirkişilik, yurt dışı müvekkil, arabuluculuk, tevkil) yalnız skill kullanılarak cevaplandı ve bağımsız bir hakem ajanı cevap anahtarı ile özelge metinlerine göre puanladı. Ortalama **9,1/10**; hiçbir anahtar maddede yanlış sonuç yok. Hakemlerin ve dosyalar arası denetçinin bulguları birincil kaynakla doğrulanarak işlendi; en zayıf dört senaryo yeniden sınandığında ortalama **9,6/10** oldu.
 
 </details>
+
+## 🔌 Legaluga MCP ile güçlendirme
+
+[Legaluga MCP](https://mcp.legaluga.com) bağlıysa skill, gömülü bilgiyi canlı kaynakla sınar. Bağlı değilse çevrimdışı çalışmaya devam eder.
+
+| Ne | Legaluga aracı |
+|---|---|
+| Yeni ya da eski tarihli özelge | `gib_ozelge_ara`, `gib_ozelge_getir` |
+| Kanun maddesinin güncel metni ve değiştiren kanunlar | `mevzuat_madde_getir`, `mevzuat_ara` |
+| Yeni tarife, had, tebliğ | `resmi_gazete_ara` |
+| GİB rehberi ve Defter-Beyan kılavuzu sürümü | `gib_yayin_ara` |
+| Tartışmalı konuda Yargıtay/Danıştay/BAM kararı | `karar_ara`, `karar_getir` |
+| AAÜT, faiz ve süre çapraz sınaması | `vekalet_ucreti_hesapla`, `faiz_hesapla`, `sure_hesapla` |
+
+Akışlar ve gizlilik kuralları (müvekkil bilgisi sorguya girmez) [`legaluga-mcp.md`](references/legaluga-mcp.md) dosyasındadır.
 
 ## 🗺 Yol haritası
 
