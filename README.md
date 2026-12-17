@@ -87,7 +87,7 @@ AAÜT'ye göre nispi ve maktu ücreti hesaplar (md. 11, 13, 16), sonra vergiye �
 
 ```mermaid
 flowchart LR
-    Q["Soru, makbuz<br/>veya e-SMM arşivi"]:::in --> S[redacted-unscanned]:::core
+    Q["Soru, makbuz<br/>veya e-SMM arşivi"]:::in --> S{"SKILL.md<br/><i>yönlendirme</i>"}:::core
     S -- kural --> R["references/<br/>vekalet · kdv · giderler<br/>parametreler · aaut"]:::ref
     S -- hesap --> P["scripts/<br/>smm_hesap · aaut_hesap"]:::py
     R --> A["Kaynaklı cevap<br/><i>Rehber s. · GVK md. · özelge</i>"]:::out
