@@ -87,7 +87,7 @@ AAÜT'ye göre nispi ve maktu ücreti hesaplar (md. 11, 13, 16), sonra vergiye �
 
 ```mermaid
 flowchart LR
-    Q["Soru, makbuz<br/>veya e-SMM arşivi"]:::in --> S{"SKILL.md<br/><i>yönlendirme</i>"}:::core
+    Q["Soru, makbuz<br/>veya e-SMM arşivi"]:::in --> S[redacted-unscanned]:::core
     S -- kural --> R["references/<br/>vekalet · kdv · giderler<br/>parametreler · aaut"]:::ref
     S -- hesap --> P["scripts/<br/>smm_hesap · aaut_hesap"]:::py
     R --> A["Kaynaklı cevap<br/><i>Rehber s. · GVK md. · özelge</i>"]:::out
@@ -300,7 +300,7 @@ CI bu testleri ve `scripts/depo_denetim.py` tutarlılık denetimini her push'ta 
 - [x] Gerçekçi avukat senaryolarıyla değerlendirme seti ve dosyalar arası tutarlılık denetimi
 - [x] Kasım 2026 AAÜT güncellemesi (RG 03.11.2026-33419)
 - [x] Depo tutarlılık denetimi (`scripts/depo_denetim.py`): atıflar, özelge sayısı, betik–referans tutar uyumu, README örnek çıktıları
-- [ ] Ocak 2027 parametre güncellemesi (2026 yeniden değerleme oranı ve 2027 tebliğleri yayımlanınca)
+- [ ] Ocak 2027 parametre güncellemesi için 2027 hadlerini ilgili tebliğlerden doğrula. 2026 yeniden değerleme oranı [parametreler dosyasına](references/parametreler.md) işlendi.
 - [ ] Açık konular: e-SMM iptal ve düzeltme usulü, kısmi tevkifattan doğan KDV iadesi, emekli avukatın SGDP'si, binek araç MTV'si, 2023 ve 2024 AAÜT tarifelerinin tabloları, yerel metni olmayan özelgelerin arşive alınması
 
 ## ⚠️ Uyarı

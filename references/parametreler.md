@@ -1,8 +1,8 @@
 # Parametreler: tutarlar, oranlar, sınırlar ve tarihler (2025 / 2026)
 
-Son kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün tarihli doğrulama paketiyle tek tek karşılaştırıldı.
-- **09/11/2026 ara kontrolü (kısmi):** Yalnız iki kalem yeniden bakıldı. (1) Yeni AAÜT yayımlandı: RG 03/11/2026-33419 (aşağıda "2026'da avukatı etkileyen değişiklikler" ve `aaut.md`). (2) 2026 yeniden değerleme oranı henüz ilan edilmedi: Resmî Gazete'de 15/10/2026–09/11/2026 arasında bu oranı ilan eden VUK Genel Tebliği bulunamadı (başlık ve içerik araması). Geri kalan tutarlar 12/10/2026 kontrolündeki hâliyle duruyor.
-- **10/11/2026 eki:** 597 Sıra No.lu VUK GT yayımlandı (RG 10/11/2026-33426). Konusu vergi borçlularının açıklanmasıdır; yeniden değerleme oranını ilan etmez ve bu dosyadaki tutarları değiştirmez (aşağıda "2026'da avukatı etkileyen değişiklikler"). 2026 yeniden değerleme oranı 10/11/2026 itibarıyla hâlâ ilan edilmedi.
+Son kapsamlı kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün tarihli doğrulama paketiyle tek tek karşılaştırıldı.
+- **09/11/2026 ara kontrolü (kısmi):** Yeni AAÜT yayımlandı (RG 03/11/2026-33419, bkz. `aaut.md`).
+- **10/11/2026 eki:** 597 Sıra No.lu VUK GT yayımlandı (RG 10/11/2026-33426). Konusu vergi borçlularının açıklanmasıdır; yeniden değerleme oranını ilan etmez ve bu dosyadaki tutarları değiştirmez (aşağıda "2026'da avukatı etkileyen değişiklikler").
 - **11/11/2026 eki:** Dijital Vergi Dairesi "KDV Beyannamesinde Değişiklikler" duyurusu işlendi (1 No.lu beyannamede 511 satırı; kümülatif bedel alanının kaldırılması; Ekim/2026 dönemi). Beyanname biçimine ilişkindir; bu dosyadaki oran ve tutarları değiştirmez (`diger.md` §2).
 - 2026 tutarlarının çoğu 31/12/2025 tarihli Resmî Gazete'nin 5. mükerrer sayısındaki (33124) tebliğlere dayanır:
   - 332 Seri No.lu GVGT
@@ -12,14 +12,14 @@ Son kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün tarihli do
 - 2025 yeniden değerleme oranı %25,49'dur (VUK GT 585, RG 27/11/2025-33090). Harç ve damga vergisinin maktu tutarları CBK 10783 (30/12/2025) ile %18,95 artırıldı. 12/10/2026'ya kadar bu tutarları değiştiren bir ara düzenleme yayımlanmadı.
 - "Gelir yılı" ile beyan yılını karıştırma. 2026 kazancı Mart 2027'de beyan edilir.
 - GİB'in 26/09/2026 tarihli yayın kataloğunda Şubat 2026 tarihli Serbest Meslek Kazancı Rehberi'nin (Yayın 590) yeni sürümü yok. 2026 değişiklikleri ayrı yayınlarda: 603 (işe yeni başlayan serbest meslek erbabı), 610 (tecil), 611–612 (uzlaşma), 613 (varlık barışı), 615 (cezalarda indirim), 616 (yurt dışı kazanç istisnası).
-- **2027 tutarları henüz yayımlanmadı.** Bekleyenler:
+- **2027 için ilgili düzenlemelerden ayrıca doğrulanacak tutarlar**
   - Mart 2027'de verilecek beyannamenin damga vergisi
   - Mük. 121 azami indirim tutarı (01/01/2027'den itibaren verilecek beyannameler)
   - 2027 nakden iade hadleri
   - 2027 GVK, VUK ve DVK tutarları; 2027'de KDV tevkifat sınırı 2027 VUK 232 sınırı olacak
   - 2027 asgari ücreti ve Bağ-Kur sınırları
 
-  Dayanak 2026 yeniden değerleme oranıdır (önceki yıl 27/11/2025'te ilan edildi; 09/11/2026 itibarıyla 2026 oranı ilan edilmedi) ve Aralık sonu tebliğleridir. Oran ilan edilince 2027 tutarlarını oranla çarparak tahmin etme; tutarlar tebliğle yuvarlanarak belirlenir, tebliği bekle. 2026 tarifesi 2026 kazancına uygulanmaya devam eder.
+  **2026 yılı yeniden değerleme oranı %27,83’tür.** [599 Sıra No.lu Vergi Usul Kanunu Genel Tebliği hakkında GİB bilgi notu](https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2FVUKTeb599_abn.pdf) (Resmî Gazete, 24/11/2026, sayı 33440). Bu oranı 2026 tutarlarına doğrudan uygulayarak 2027 hadlerini hesaplama. Her kalem için ilgili yılın resmî düzenlemesindeki tutarı ve yürürlük tarihini kontrol et. 2026 kazancına 2026 tarifesini uygula.
 - **"(teyit edilmedi)"** yazan değer 12/10/2026 doğrulamasında birincil kaynaktan teyit edilemedi. Kullanmadan önce doğrula.
 
 > Bu tablodaki bir değer `scripts/smm_hesap.py` içindeki `PARAMS` sözlüğünden farklıysa betiği düzelt. Her Ocak ayında yeni tebliğlerle güncelle.
