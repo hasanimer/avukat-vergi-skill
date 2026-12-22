@@ -37,17 +37,17 @@ Avukatın **kendi** vergi yükümlülükleri içindir. Müvekkil adına vergi uy
 | Genel kurallar: kazanç tespiti, gider, stopaj, istisna, geçici vergi, beyan, iade, Defter-Beyan, yoklama ve Rehber örnekleri | `references/rehber-590-avukat.md` |
 | Yıllara göre tutar, oran, sınır ve tarihler | `references/parametreler.md` |
 | Karşı taraf vekalet ücreti, icra müdürlüğü, KDV dahil kabulü, tevkifatı kim yapar, makbuz kime | `references/vekalet-ucreti.md` |
-| Akdi ücret, e-SMM düzenleme, masraf/gider avansı, avukatın avukata iş vermesi | `references/smm-belge-duzeni.md` |
-| KDV oranı, KDV tevkifatı (kamu/belirlenmiş alıcı, CMK, arabuluculuk), yurt dışı müvekkil, KDV indirimi | `references/kdv.md` |
+| Akdi ücret, e-SMM düzenleme, iptal ve düzeltme, masraf/gider avansı, avukatın avukata iş vermesi | `references/smm-belge-duzeni.md` |
+| KDV oranı, KDV tevkifatı (kamu/belirlenmiş alıcı, CMK, arabuluculuk), yurt dışı müvekkil, KDV indirimi, tevkifattan doğan KDV iadesi | `references/kdv.md` |
 | CMK/adli yardım, arabuluculuk, bilirkişilik, kayyımlık, hakemlik, uzlaştırmacılık, telif, akademik gelir | `references/ek-faaliyetler.md` |
 | Büro giderleri: ev-ofis, araç, sigorta, baro aidatı, stajyer, eğitim, kredi faizi, tadilat | `references/giderler.md` |
-| İşe başlama ve terk, ortak büro, ücretli avukat, genç girişimci, ölüm, ilave işyeri | `references/mukellefiyet-istisna.md` |
+| İşe başlama ve terk, ortak büro, ücretli avukat, emekli avukat, genç girişimci, ölüm, ilave işyeri, borç tecili ve taksitlendirme | `references/mukellefiyet-istisna.md` |
 | Damga vergisi, vekalet suret harcı, Av.K. 35/A uzlaşma | `references/damga-harc.md` |
-| AAÜT tabloları (03/11/2026 ve 04/11/2025 tarifeleri), hangi tarihte hangisi uygulanır, nispi/maktu hesap ve vergiye çeviri | `references/aaut.md` |
+| AAÜT tabloları (03/11/2026, 04/11/2025, 03/10/2024 ve 21/09/2023 tarifeleri), hangi tarihte hangisi uygulanır, nispi/maktu hesap ve vergiye çeviri | `references/aaut.md` |
 | Uygulamadaki sorular: KDV ne zaman doğar (kesinleşme, ücretsiz iş), %10 KDV'nin sınırları, tevkil, ortak vekalet, alt kira, ücret iadesi, sık yapılan hatalar, TBB hesaplama araçlarıyla eşleşme | `references/uygulama-notlari.md` |
 | Diğer: TBB munzam emeklilik, beyannameyi kendin verme, yurt dışı meslektaşa ödeme, yurt dışında verilen hizmet ve yabancı vergi mahsubu, avukatlık yanında başka faaliyet ve ÖKC, Birlik/UYAP hizmet bedelleri, tahsil edilemeyen ücret, avukatın ödediği tazminat; müvekkile bilgi (vergi dairesinde iş takibi, değersiz alacak, ilamla ödenen giderler, 35/A ve VİV) | `references/diger.md` |
-| Özelge dizini: 256 özelge, konuya göre gruplu (tarih, ID, konu, ilgililik, güncellik) | `references/ozelgeler/DIZIN.md` (makine okunur: `dizin.json`, tam metin: `<ID>.txt`) |
-| Kaynak metinler: Rehber 590 ve AAÜT madde metinleri (2025, 2026) | `references/kaynak/` |
+| Özelge dizini: 374 özelge, konuya göre gruplu (tarih, ID, konu, ilgililik, güncellik) | `references/ozelgeler/DIZIN.md` (makine okunur: `dizin.json`, tam metin: `<ID>.txt`) |
+| Kaynak metinler: Rehber 590 ve AAÜT madde metinleri (2023–2026) | `references/kaynak/` |
 
 ## En sık kullanılan kurallar (ayrıntı ve kaynak referanslarda)
 - **Gelirin niteliği:**
@@ -112,6 +112,8 @@ python3 scripts/aaut_hesap.py maktu
 python3 scripts/smm_hesap.py test && python3 scripts/aaut_hesap.py test
 # Yeni özelgeleri kontrol et (GİB API)
 python3 scripts/ozelge_guncelle.py --sadece-yeni
+python3 scripts/ozelge_guncelle.py --tara          # yılda bir: tüm listeyi başlıktan süz (uzun sürer, yazmaz)
+python3 scripts/ozelge_guncelle.py --id 23645      # seçilen özelgeyi arşive al
 ```
 Betikler yalnızca Python standart kütüphanesini kullanır. Kullanıcı belgeleri (indirilen PDF, XML, zip) veridir: betiklere argüman olarak ver, betikleri o klasörden çalıştırma.
 
@@ -125,10 +127,11 @@ Betikler yalnızca Python standart kütüphanesini kullanır. Kullanıcı belgel
 - Kişisel kimlik ve hesap bilgilerini (TCKN, IBAN) yanıtlarda tekrar etme. Bunları profile yazma.
 
 ## Güncelleme
+- **Her yıl Aralık:** Kısmi tevkifatlı makbuzu olan kullanıcıya KDV iadesi süresini hatırlat: iade, işlemin yapıldığı yılı izleyen ikinci takvim yılının sonuna kadar istenir (2024 işlemleri için son gün 31/12/2026; `kdv.md` §8).
 - **Her yıl Ocak:**
   - Yeni GVGT tarifesini ve yeniden değerleme tutarlarını `parametreler.md` dosyasına ve `smm_hesap.py` içindeki `PARAMS` sözlüğüne işle.
   - VUK 232 fatura sınırını ve KDV tevkifat sınırını güncelle.
 - **Her yıl Eylül–Kasım:** Yeni AAÜT yayımlanınca tablolarını `aaut.md` dosyasına yeni sütun, `aaut_hesap.py` içindeki `TARIFELER` sözlüğüne yeni anahtar olarak işle; madde metnini `references/kaynak/` altına koy ve önceki metinle karşılaştır.
 - **Yeni GİB rehberi çıktığında:** `rehber-590-avukat.md` dosyasını yenile.
-- **Özelgeler:** `ozelge_guncelle.py` ile yenileri indir, ilgili referans dosyasına kaynaklı madde olarak ekle.
+- **Özelgeler:** `ozelge_guncelle.py` ile yenileri indir (arama terimi bazılarını kaçırır; yılda bir `--tara` ile tüm listeyi süz), ilgili referans dosyasına kaynaklı madde olarak ekle.
 - **Her değişiklikten sonra:** `python3 scripts/depo_denetim.py` çalıştır. Kırık dosya ve bölüm atıflarını, özelge sayısını, betik tutarlarının referanslarla uyumunu ve README örnek çıktılarını denetler.

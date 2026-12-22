@@ -4,7 +4,7 @@
 - Avukatın kendi e-SMM'lerinde KDV: oran (%20 / %10), matrah, vergiyi doğuran olay ve düzeltme.
 - KDV tevkifatı: dava ve icrada 5/10, hukuki danışmanlıkta 9/10, tutar sınırı, karşı taraf vekalet ücreti.
 - CMK, adli yardım, arabuluculuk ve telif; yabancı müvekkil, yurt dışında verilen ve yurt dışından alınan hizmet; KDV indirimi.
-- Son kontrol 12.10.2026. Tutarların tek kaynağı `parametreler.md`; bu dosyadaki tutarlar onunla aynıdır.
+- Son kontrol 12.10.2026. Tevkifat ve indirimli oran iadesi (§8), e-SMM tevkifat kodları (§4) ve 511 satırı (§2) 22.12.2026'da yeniden kontrol edildi. Tutarların tek kaynağı `parametreler.md`; bu dosyadaki tutarlar onunla aynıdır.
 
 **İlgili dosyalar**
 - `parametreler.md`: oranlar, tevkifat sınırı (2025: 9.900 TL; 2026: 12.000 TL), stopaj, cezalar.
@@ -33,7 +33,8 @@
 | 7 | Özel şirket, belediye veya gerçek kişi müvekkilde tevkifat var mı? | Yok. Belediyenin kendisi I/C-2.1.3.1/b listesinde değildir (karşı taraf vekalet ücreti dahil); belediye %20 GV stopajını yine keser. BİST şirketi gibi belirlenmiş alıcılarda yalnız hukuki danışmanlıkta 9/10 vardır | 30252; 30257; 30268; 30229; 30232; §4 |
 | 8 | Arabulucu olarak düzenlediğim makbuzda KDV? | %20. Başsavcılık öderse dosya bazında KDV dahil bedel sınırı aşınca 5/10 tevkifat uygulanır; özel hukuk kişisi öderse tevkifat yoktur | 32244; 30159; 38680; §6 |
 | 9 | Yabancı müvekkil KDV'yi değiştirir mi? | Türkiye'deki dava, icra veya hakla ilgili iş: %20. Müvekkilin yurt dışındaki işiyle ilgili ve yurt dışında yararlanılan iş: istisna (hizmet ihracı). Yurt dışında ifa edilip yurt dışında yararlanılan iş: KDV'nin konusu dışında; bu işe ait KDV indirilemez. GV: yurt dışına verilen hizmet indirimi (GVK 89/1-13) ve yurt dışı kazanç istisnası (GVK mük. 20/D) Türkiye'de verilen avukatlık hizmetine uygulanmaz | KDVK 6/b, 11/1-a, 12/2; 28940; 23500; 28818; GVK 89/1-13; `parametreler.md`; §7 |
-| 10 | Müvekkil ödemedi, ücret iade edildi ya da iş ücretsiz; KDV ne olur? | Hizmet ifa edildiyse KDV düzeltilmez (GİB görüşü; `uygulama-notlari.md` §5 farklı, ⚖️ §9). Bozma kararıyla iade edilen karşı taraf vekalet ücretinde KDVK 35 düzeltmesi yapılır. Ücretsiz veya tarife altı işte KDV tarife tutarı üzerinden hesaplanır | 23574; 23649; 23702; 29150; KDVK 27/5; 23601; §2, §9 |
+| 10 | Müvekkil ödemedi, ücret iade edildi ya da iş ücretsiz; KDV ne olur? | Hizmet ifa edildiyse KDV düzeltilmez (GİB görüşü, ⚖️ §9). Peşin alınan ve henüz verilmemiş hizmetin bedeli iade edilirse KDV düzeltilir (kıyas). Bozma kararıyla iade edilen karşı taraf vekalet ücretinde KDVK 35 düzeltmesi yapılır. Ücretsiz veya tarife altı işte KDV tarife tutarı üzerinden hesaplanır | 23574; 23649; 25547; 23702; 29150; KDVK 27/5; 23601; §2, §9 |
+| 11 | Tevkif edilen KDV'yi geri alabilir miyim? | Evet, indirimlerin hesaplanan KDV'yi aşıyorsa (çıkarım; avukata özgü özelge yok). İade, tevkif edilen KDV ile bu farkın küçük olanıdır. 5/10'da 50.000 TL'ye kadar raporsuz ve teminatsız istenir. Asgari tutar 01.04.2025'ten itibaren yapılan işlemlerde 10.000 TL, önceki işlemlerde (2024 dahil) 2.000 TL'dir. 2024 işlemleri için son gün **31.12.2026** | KDV GUT I/C-2.1.5, IV/A; §8 |
 
 ## Özet tablolar (2026)
 
@@ -113,7 +114,8 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
 ### Akdi ücret ve tarife alt sınırı
 - **Akdi ücret.** Ücret sözleşmesinde KDV'den söz edilmiyorsa sözleşmedeki ücret KDV hariç sayılır. Müvekkilden tahsil edilecek tutar matrahtır ve KDV bunun üzerine eklenir. [Özelge: 05.12.2011, B.07.1.GİB.4.06.17.01-KDV-14001-55-1092 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/29607]
 - **Tarife altı ücret ve ücretsiz iş.** KDVK 27/5 uyarınca meslek tarifesi varsa hizmet bedeli tarifedeki ücretten düşük olamaz (Av.K. 164/4 de tarife altı ücreti yasaklar). AAÜT'nin altında ücret alınırsa ya da hiç ücret alınmazsa KDV tarife tutarı üzerinden hesaplanır. [Özelge: 05.12.2011, B.07.1.GİB.4.06.17.01-KDV-14001-55-1092 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/29607] [Özelge: 11.10.2013, 49327596-120[65.GVK.2013.29]-259 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23601]
-  - Ücretsiz işte KDV'nin hangi belge ve beyanla gösterileceği özelgede açık değildir. Uygulama önerisi (kesinleşmede "yalnız KDV için" açıklamalı makbuz ya da doğrudan beyan) `uygulama-notlari.md` §3'tedir.
+  - **Belge.** Bedeli tahsil edilmeyen işte makbuz yalnız KDV tutarı gösterilerek ve "....TL hizmet yapılmasına ilişkin olup bedeli tahsil edilmemiştir" notuyla düzenlenir. Ücret sonradan tahsil edilirse tahsil edilen tutar için ayrıca makbuz düzenlenir; üzerine KDV için düzenlenen makbuzun günü ve sayısı yazılır (23645, serbest meslek erbabı). Ücretsiz ameliyat yapan hekime verilen özelge de emsal bedel üzerinden KDV hesaplanıp makbuz düzenlenmesini ister; makbuzun yalnız KDV gösterilerek ve aynı notla düzenlenebileceğini söyler (23560). Avukata uygulanması kıyastır. [Özelge: 10.01.2019, B.07.1.GİB.4.34.16.01-120-29406 (metinde: 62030549-120[65-2017/198]-29406) — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23560] [Özelge: 20.07.2011, B.07.1.GİB.4.20.15.01-30-MUK-2010-54-203 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23645]
+  - **Gelir vergisi farklıdır.** Tarife altı ücrette gelir vergisi fiilen tahsil edilen bedelden, KDV tarife tutarından hesaplanır. Bedel olağan dışı düşükse bunu ispat yükü mükelleftedir (VUK 3/B). Özelge proje çizen bir mühendise verilmiştir; avukata ve AAÜT'ye uygulanması kıyastır. [Özelge: 05.09.2011, B.07.1.GİB.4.35.16.01-176200-439 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/20724]
   - Hangi tarihteki tarifenin esas alınacağı tartışmalıdır (⚖️, §9).
 
 ### Hükmedilen vekalet ücreti
@@ -152,8 +154,7 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
 
   Dayanak özelgeler avukatlık dışındaki hizmetlere (gayrimenkul değerleme, POS komisyonu yansıtması) ilişkindir; avukat için kıyasen uygulanır. [Özelge: 27.12.2017, B.07.1.GİB.4.06.17.01-130-527124 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30328] [Özelge: 06.03.2017, B.07.1.GİB.4.06.17.01-130-69835 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30351] [Özelge: 25.09.2024, E-35831311-010.01-23750 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30151]
 - **Müvekkil adına icra müdürlüğüne yatırılan takip masrafları.** Masraf bedel eklenmeden aynen müvekkile yansıtılırsa serbest meslek kazancı sayılmaz. Bu tahsilat için SMM düzenlenmez ve KDV hesaplanmaz. Masrafın üzerine komisyon vb. adla ayrıca bedel alınırsa o bedel için KDV'li SMM düzenlenir. [Özelge: 04.06.2015, 11395140-105[236-2012/VUK-1- . . .]--58433 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/21255]
-- **Defter-Beyan kaydı.** DBS'de 2026/Nisan döneminden itibaren "510 – Kendisine Ait Olmayan Giderlerin Yansıtılması" alt türü var ve KDV-1 Diğer İşlemler tablosuna aktarılır. Aynen yansıtılan masraf için kullanılıp kullanılmayacağı teyit edilmeli (`diger.md` §2).
-- **1 No.lu beyannamede 511 satırı (Ekim/2026'dan itibaren).** "Matrah → Diğer İşlemler" tablosuna "511 – Vergiye Tabi Olmayan İşlemler" eklendi: matrahı toplam matrahı etkilemez, vergi alanı hesaplanan KDV'ye eklenir. "Teslim ve Hizmetlerin Karşılığını Teşkil Eden Bedel (Kümülatif)" alanı kaldırıldı. Konu dışı tahsilatların bu satıra yazılıp yazılmayacağı teyit edilmeli (`diger.md` §2).
+- **1 No.lu beyannamede 510 ve 511 satırları.** Aynen yansıtılan masrafta "510 – Kendisine Ait Olmayan Giderlerin Yansıtılması" satırının kullanılıp kullanılmayacağı teyit edilmedi. "511 – Vergiye Tabi Olmayan İşlemler" satırı Ekim/2026'dan beri vardır. Vergiye tabi olmayan bir işle ilgili KDV daha önce indirilmişse bu KDV 511'den beyan edilir. İkisinin ayrıntısı `diger.md` §2'dedir.
 - **Yol, konaklama ve benzeri gider karşılıkları.**
   - Müvekkilden tahsil edilen yol, konaklama vb. masraflar hasılattır; bunlar için SMM düzenlenir. Tahsil edilmeyen tutar için SMM düzenlenmez. Bu tutarlar KDV matrahına girer (KDVK 24/b; çıkarım).
   - Vergi, resim, harç, keşif, şahitlik, bilirkişilik ve ekspertiz için alınıp tamamen harcanan paralar ise hasılat değildir (GVK 67/4). Harcanmayan kısım hasılattır.
@@ -174,8 +175,15 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
   - **Kısım kısım hizmet.** Hizmet kısım kısım yapılıyor ya da sözleşmede aşamalara bölünmüşse her kısım için ayrı doğar (KDVK 10/c).
 
   [Özelge: 29.03.2017, 11395140-105[VUK-1-19829]-87103 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/23649]
-- **GV ile KDV'nin zamanı ayrılabilir.** CMK ödemesinde Başsavcılığa SMM düzenlenip para ertesi yıl hesaba geçerse kazanç, paranın hesaba geçtiği yılın kazancıdır (GVK 67). KDV ise hizmetin yapıldığı ya da SMM'nin düzenlendiği dönemde doğar (KDVK 10; çıkarım). [Özelge: 11.03.2013, 97677631-041-2-7 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23700]
-- **Tahsil edilemeyen veya iade edilen ücret.** Tahsilat KDV için şart değildir. Makbuz kesilip KDV beyan edildikten sonra müvekkil ödemezse KDV düzeltilemez. Ücret anlaşmazlık nedeniyle iade edilirse de düzeltme yapılamaz, çünkü hizmet ifa edilmiştir. Davayı kazanma şartına bağlı olarak peşin alınan ücret dava kaybedilince sözleşme gereği iade edilse bile beyan edilen KDV düzeltilemez. Bu GİB görüşüdür; `uygulama-notlari.md` §5'teki "iade KDV'si indirilir" önerisi bununla çelişir (⚖️, §9). [Özelge: 21.02.2012, B.07.1.GİB.4.35.17.01-35-02-208 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/23574] [Özelge: 29.03.2017, 11395140-105[VUK-1-19829]-87103 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/23649]
+- **GV ile KDV'nin zamanı ayrılabilir.** Cumhuriyet Başsavcılığına SMM düzenlenip hakediş ertesi yıl hesaba geçerse kazanç, paranın hesaba geçtiği yılın kazancıdır (GVK 67). Özelge CMK'dan söz etmez; CMK ödemesine uygulanması çıkarımdır. KDV ise hizmetin yapıldığı ya da SMM'nin düzenlendiği dönemde doğar (KDVK 10; çıkarım). [Özelge: 11.03.2013, 97677631-041-2-7 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23700]
+- **Tahsil edilemeyen veya iade edilen ücret.** Tahsilat KDV için şart değildir. Makbuz kesilip KDV beyan edildikten sonra müvekkil ödemezse KDV düzeltilemez. Ücret anlaşmazlık nedeniyle iade edilirse de düzeltme yapılamaz, çünkü hizmet ifa edilmiştir. Davayı kazanma şartına bağlı olarak peşin alınan ücret dava kaybedilince sözleşme gereği iade edilse bile beyan edilen KDV düzeltilemez. Bu GİB görüşüdür (⚖️, §9). [Özelge: 21.02.2012, B.07.1.GİB.4.35.17.01-35-02-208 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/23574] [Özelge: 29.03.2017, 11395140-105[VUK-1-19829]-87103 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/23649]
+- **Değersiz alacak yolu da kapalıdır (kıyas).** KDVK 29/4, VUK 322'ye göre değersiz hale gelen alacağın KDV'sinin indirilmesine izin verir. GİB, konkordatodaki müşterisinden alacağını tahsil edemeyen bir yeminli mali müşavire, serbest meslek erbabının VUK 322'den yararlanamayacağını ve bu nedenle 29/4 indirimini yapamayacağını söylemiştir. [Özelge: 12.08.2020, 21152195-130[29-2020-2705]-227107 (metinde: -E.227107) — https://gib.gov.tr/mevzuat/kanun/434/ozelge/27068]
+- **Peşin alınan, henüz verilmemiş hizmetin bedelinin iadesi: düzeltme yapılır (kıyas).** Hizmetten önce makbuz düzenlenmiş, müşteri hizmetten vazgeçmiş ve bedel geri verilmişse KDVK 35 uygulanır.
+  - Müşteri vergi mükellefi değilse iade için **gider pusulası** düzenlenir. Pusulada gösterilen KDV indirim yoluyla düzeltilir; iade edilen tutar iade döneminde gider yazılır.
+  - Özelge bir uyku danışmanına verilmiştir. Yukarıdaki 23574 ve 23649'dan farkı, iade edilen bedelin henüz verilmemiş hizmete ait olmasıdır. Özelgedeki örnekte iki haftalık hizmetin bir haftası verilmiş, kalan haftanın bedeli iade edilmiştir; düzeltme yalnız verilmeyen kısım için yapılır.
+  - Mükellef müvekkile yapılan iadede hangi belgenin düzenleneceği özelgede yoktur (açık soru).
+
+  [Özelge: 05.04.2021, 11395140-105[VUK-1-21884]-298475 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/25547]
 - **Bozma kararıyla iade edilen vekalet ücreti: düzeltme yapılır.**
   - Karşı taraf vekalet ücreti, kararın Yargıtay'ca bozulması üzerine iade edilmişse GİB KDVK 35'i uygular. Bozma halinde ödenen vekalet ücreti ortadan kalktığından "KDV'nin konusuna girecek bir hizmet kalmayacağını" açıkça belirtmiştir. İadeyi GV yönünden de gider kabul etmiştir (23702).
   - 2016 tarihli özelge usulü de gösterir. Düzeltme, değişikliğin (iadenin) olduğu vergilendirme döneminde hem defter kayıtlarında hem beyannamede KDVK 35 uyarınca yapılır. İade kamu idaresine yapıldıysa, idarenin Merkezi Yönetim Harcama Belgeleri Yönetmeliğine göre düzenlediği belge tevsik edici belge sayılır (29150).
@@ -219,7 +227,7 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
   - Sigorta şirketlerine verilen dava hizmeti: 5/10. [Özelge: 02.06.2021, E-37009108-130-62236 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30274]
   - Ticaret ve sanayi odasına verilen dava hizmeti: danışmanlık verilmese de 5/10. [Özelge: 02.06.2021, E-43735382-130[KDV:13-2]-18110 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/28936]
   - Cumhuriyet başsavcılıkları 5018 s.K. (I) sayılı cetvelde yer alan Adalet Bakanlığı'na bağlıdır; bu nedenle listededir (doğrulanmış araştırma notu).
-- **e-SMM'de gösterim (teyit edilmedi).** Tevkifat türü kodu "diğer hizmetler" için 616, danışmanlık için 602 olarak bilinir; özelgeyle teyit edilmedi. Tevkifatın e-SMM satırlarında nasıl gösterileceği (GUT I/C-2.1.3.4.x) birincil metinden okunmadı. GİB e-belge kod listesinden ve teknik kılavuzdan kontrol edilmelidir.
+- **e-SMM'de gösterim.** Tevkifat kodu "diğer hizmetler" (5/10) için **616**, "etüt, plan-proje, danışmanlık, denetim ve benzeri hizmetler" (9/10) için **602**'dir (GİB UBL-TR Kod Listeleri V1.43, Temmuz 2026; https://ebelge.gib.gov.tr/dosyalar/kilavuzlar/UBLTR_1.2.1_Kilavuzlar.zip). Dava ve icranın 616'ya, hukuki danışmanlığın 602'ye girmesi, kodların atıf yaptığı GUT bölümlerinden çıkarımdır. Belgede işlem bedeli, hesaplanan KDV, tevkifat oranı, tevkif edilecek KDV, tevkifat dahil ve tevkifat hariç toplam ayrı ayrı gösterilir; borçlanılan miktar olarak tevkifattan sonra kalan tutar yazılır (KDV GUT I/C-2.1.3.4.2). Tebliğ metni faturadan söz eder; e-SMM'ye uygulanması çıkarımdır. Ayrıntı ve örnek `smm-belge-duzeni.md` §9'dadır.
 - **Tarihçe (5018 idareleri).** 5018 cetvellerindeki idareler için 5/10 kuralı 2021'den önce de vardı. 117 Seri No.lu KDV GT 3.2.13 ve ardından KDV GUT'un ilk hâli bu idarelere verilen avukatlık dahil "diğer hizmetler"i 5/10'a bağlamıştı. 2021 değişikliği listeyi banka, sigorta, meslek kuruluşu gibi yeni alıcılara genişletti. [Özelge: 21.02.2013, 30094508-130[9-2012/2.7]-5 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30576] [Özelge: 12.08.2020, 37009108-130[242841]-E.63884 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30288]
 
 ### Alıcının listede olup olmadığı
@@ -284,7 +292,7 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
   - Avukat 1 No.lu beyannamede yalnız tevkif edilmeyen 2.000 TL KDV'yi beyan eder.
 
   Kurallar bu bölümdeki özelgelere dayanır; stopaj için `smm-belge-duzeni.md`.
-- Tevkifattan ve indirimli orandan doğan iade alacağı için §8'e bakın.
+- **Tevkif edilen KDV geri alınabilir.** İndirimleri hesaplanan KDV'sini aşan avukat tevkif edilen KDV'nin iadesini isteyebilir (§8).
 
 ## 5. CMK ve adli yardım
 
@@ -293,7 +301,7 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
 - **Kesintiler.**
   - KDV %20'dir (lafzi yorum, §1); çocuk mahkemesinin görev alanındaki görevlerde %10'dur.
   - Başsavcılık GVK 94 sorumlusudur ve %20 GV stopajı yapar (2009/14592 BKK). 2024–2026 değişiklik kararları (9284, 9286, 9707, 11344) 2/b oranına dokunmamıştır.
-  - KDV dahil bedel sınırı aşarsa (2026: 12.000 TL; 2025: 9.900 TL) Başsavcılık ayrıca 5/10 KDV tevkifatı uygular. Başsavcılık genel bütçeli idareye (Adalet Bakanlığı) bağlıdır ve ödeme bakanlık bütçesinden yapılır. Bu yüzden tevkif edilen KDV için 2 No.lu beyanname verilmez; tutar muhasebe birimince doğrudan gelir kaydedilir (KDV GUT I/C-2.1.1.1, 2.1.3.4.3.1; §4). Avukat açısından sonuç değişmez: yalnız tevkif edilmeyen kısmı 1 No.lu beyannamede beyan eder.
+  - KDV dahil bedel sınırı aşarsa (2026: 12.000 TL; 2025: 9.900 TL) Başsavcılık ayrıca 5/10 KDV tevkifatı uygular. Başsavcılık genel bütçeli idareye (Adalet Bakanlığı) bağlıdır ve ödeme bakanlık bütçesinden yapılır. Bu yüzden tevkif edilen KDV için 2 No.lu beyanname verilmez; tutar muhasebe birimince doğrudan gelir kaydedilir (KDV GUT I/C-2.1.1.1, 2.1.3.4.3.1; §4). Avukat açısından sonuç değişmez: yalnız tevkif edilmeyen kısmı 1 No.lu beyannamede beyan eder. Tevkif edilen KDV'nin iadesi için §8.
   - Avukatın e-SMM'sindeki stopaj ve tevkifat tutarları, ödeme birimince (UHAP) yapılan kesintilerle aynı olmalıdır.
 
   [Özelge: 02.06.2021, E-66523654-130[ÖZG-7-2021]-29773 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30273] [Özelge: 16.02.2022, E-62902401-130[2020-701-75]-22832 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/32149] [Özelge: 26.05.2014, 39044742-130-1439 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/31985]
@@ -428,6 +436,7 @@ KDVK 6/b'ye göre hizmet ya Türkiye'de yapılmışsa ya da hizmetten Türkiye'd
 - **Süre.** 01.01.2019'dan beri indirim hakkı, belgenin kanuni defterlere kaydedildiği dönemde kullanılır. Şartı, vergiyi doğuran olayın vuku bulduğu takvim yılını **takip eden** takvim yılının aşılmamasıdır (KDVK 29/3, 7104 s.K.). 2012 ve 2014 tarihli özelgelerdeki "aynı takvim yılı" sınırı eskimiştir.
 - Giderin GV yönü için `giderler.md`'ye bak.
 
+- **KDV'si ayrı gösterilmeyen ulaşım kartı dolumu.** İşle ilgili ve belgeli kent kartı dolumu giderdir. Faturada yalnız KDV dahil bedel yazıyorsa KDV iç yüzdeyle bulunup indirilebilir. Özelge serbest meslek kazancı elde eden bir mükellefe verilmiştir (mesleği yazmıyor) ve mülga KDV tebliğlerine dayanır; güncel tebliğdeki karşılığı teyit edilmedi. [Özelge: 20.05.2013, 21152195-35-02-307 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/32039]
 - **Mükellefiyet öncesi alımlar.** KDVK'da indirimi, alımın mükellefiyetten önce veya sonra yapılmasına bağlayan bir düzenleme yoktur. Mükellefiyet açılmadan önce alınan ama faaliyetle ilgili mal ve hizmetlerin (örnekte arabuluculuk eğitimi) KDV'si, belge 29/3'teki süre içinde deftere kaydedilirse indirilebilir. [Özelge: 05.03.2024, 84098128-120[94-2022/11]-134083 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23512]
 - **Başka bir avukattan alınan hizmet.**
   - Avukatın kendi işini başka bir serbest avukata yaptırması KDV'ye tabidir. Alt avukat, işi veren avukat adına KDV'li SMM düzenler. İşi veren avukat GVK 94 uyarınca %20 stopaj yapar (26372).
@@ -468,13 +477,62 @@ KDVK 6/b'ye göre hizmet ya Türkiye'de yapılmışsa ya da hizmetten Türkiye'd
   - Aynı döneme ait 2 No.lu beyanname, 1 No.lu beyannameden önce süresinde verilip süresinde ödenmişse KDV aynı dönemin 1 No.lu beyannamesinde indirilir.
   - Kısmen ödenen KDV yalnız ödenen kısım için indirilir.
   - Dayanaklar: KDVK 29/1-ç (7491 s.K.); KDV GUT III/C-1.1 (Seri 50 md.13, RG 10.02.2024/32456).
-  - KDV'nin konusu dışında kalan (yurt dışında ifa edilen) işlere ait yüklenilen KDV ise indirilemez (§7).
+  - KDV'nin konusu dışında kalan (yurt dışında ifa edilen) işlere ait yüklenilen KDV ise indirilemez (§7). Daha önce indirilmişse 511 satırından beyan edilir (`diger.md` §2).
 
   [Özelge: 10.10.2024, 39044742-130[Özelge]-1404454 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/38633] [Özelge: 03.01.2024, 39044742-130[Özelge]-7175 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/28818]
-- **Tevkifattan ve indirimli orandan doğan iade alacağı.**
-  - **Tevkifat iadesi (teyit edilmedi).** Kısmi tevkifata tabi işi çok olan avukatın indirilemeyen KDV için KDV GUT I/C-2.1.5'teki iade usulüne başvurup başvuramayacağı incelenmedi.
-  - **İndirimli oran iadesi.** B/32 kapsamında (%10) yoğun çalışan avukatta yüklenilen KDV hesaplanan KDV'yi aşabilir. Bu durumda KDVK 29/2 ve KDV GUT III/B-3'teki indirimli oran iadesi gündeme gelir.
-  - **III/B-3'teki yıllık tutar.** 2025 için 130.700 TL, 2026 için **164.000 TL**'dir. 2026 tutarı Seri 56 ile eklendi (RG 31.12.2025/33124 5. Mük.; yürürlük 01.01.2026; RG metni kontrol edildi). Bu tutarın iade hesabında nasıl uygulandığı, alt sınırlar ve istenen belgeler GUT III/B-3'ten teyit edilmelidir (teyit edilmedi).
+### Tevkif edilen KDV'nin iadesi (KDV GUT I/C-2.1.5)
+- **İade mümkündür (çıkarım).** Tebliğ iadeyi hizmet türüne göre düzenler, meslek ayrımı yapmaz. Avukata özgü bir özelge bulunamadı. Yalnız sonraki döneme devreden KDV'nin bulunması iade hakkı doğurmaz; iade, tevkifata tabi tutulmuş işlemden doğar (IV/A1).
+- **Tutar.** İade = şu ikisinden **küçük olanı**: (1) alıcının tevkif ettiği KDV, (2) o dönemin indirimleri toplamı − hesaplanan KDV. İndirimlerin hesaplanan KDV'yi aşmıyorsa iade çıkmaz. İade işe yüklenilen KDV'den değil tevkif edilen KDV'den hesaplanır ve onu aşamaz (2.1.5.1).
+- **Örnek (varsayımsal).** Banka davası: KDV hariç ücret 200.000 TL, KDV 40.000 TL. Banka 20.000 TL'yi tevkif eder; 1 No.lu beyannamede hesaplanan KDV 20.000 TL'dir. Başka iş yok.
+
+  | | İndirimler toplamı | Fark | Sonuç |
+  |---|---|---|---|
+  | a | 15.000 TL | yok | İade çıkmaz; 5.000 TL KDV ödenir |
+  | b | 32.000 TL | 12.000 TL | 12.000 TL iade istenebilir; 50.000 TL altında olduğu için rapor ve teminat gerekmez |
+  | c | 50.000 TL | 30.000 TL | İade 20.000 TL ile sınırlı; kalan 10.000 TL sonraki döneme devreder |
+
+  İadesi istenen tutar ayrıca sonraki döneme devredilemez (çıkarım).
+- **Şartlar (2.1.5.1).**
+  - Avukat tevkif edilmeyen KDV'yi 1 No.lu beyannameyle beyan etmiş olmalıdır.
+  - Alıcı tevkif ettiği KDV'yi 2 No.lu beyannameyle beyan etmiş **ve ödemiş** olmalıdır. 2 No.lu beyan ve ödeme günü izleyen ayın 25'idir (VUK-164/2024-2, https://gib.gov.tr/mevzuat/kanun/434/sirkuler/677). Başvurudan önce alıcıdan tahakkuk ve ödeme bilgisini iste (çıkarım).
+  - Alıcı genel bütçeli idareyse beyan ve ödeme aranmaz; hakedişin harcama yetkilisince onaylanmış olması yeter. Başsavcılığın CMK ödemesine uygulanması çıkarımdır.
+- **Rapor ve teminat sınırları (2.1.5.2).** 50.000 TL'lik had 31.10.2024'ten beri geçerlidir (Seri 52; önce 10.000 TL).
+
+  | İş | Mahsup | Nakit |
+  |---|---|---|
+  | Dava ve icra, **5/10** (I/C-2.1.3.2.13) | 50.000 TL'yi aşmıyorsa raporsuz ve teminatsız. Üstünde vergi inceleme raporu veya YMM raporu | 50.000 TL'yi aşmıyorsa raporsuz ve teminatsız. Üstünde vergi inceleme raporu veya YMM raporu; aşan kısım için teminat verilebilir |
+  | Hukuki danışmanlık, **9/10** (I/C-2.1.3.2.2) | 50.000 TL'yi aşmıyorsa raporsuz ve teminatsız. Üstünde vergi inceleme raporu | Tutar ne olursa olsun teminat ve/veya vergi inceleme raporu |
+
+  - 9/10'da, işlemin yapıldığı yıl için süresinde düzenlenmiş tam tasdik sözleşmesi varsa mahsup ve nakit iade YMM raporuyla da alınabilir (Seri 46).
+  - Mahsup edilen kısım, nakit iadedeki 50.000 TL hesabına katılmaz (2.1.5.3).
+  - Dava işini yanlışlıkla danışmanlık (602) olarak bildirmek iade usulünü de ağırlaştırır (çıkarım).
+- **Asgari tutar 10.000 TL'dir.** 01.04.2025'ten itibaren yapılan işlemlere uygulanır (9582 s. CB Kararı, RG 15.03.2025/32842; GUT IV/A3-1.7; önce 2.000 TL).
+  - Altında kalan dönem için de beyan ve talep yapılır; vergi dairesi bunu sonraki dönemlerin talepleriyle birlikte değerlendirir. Tutar talepten düşülmez.
+  - %20 KDV ve 5/10 tevkifatta 10.000 TL, KDV hariç 100.000 TL ücrete karşılık gelir.
+- **Süre (GUT IV/A3-8.3).** Tevkifatlı işlemin yapıldığı dönemi izleyen **ikinci takvim yılının sonudur**: 2024 işlemleri için **31.12.2026**, 2025 işlemleri için 31.12.2027.
+  - Bu tarihe kadar hem beyannamede "iadeye konu olan KDV" gösterilmiş hem dilekçe ve belgeler verilmiş olmalıdır.
+  - Süre geçtikten sonra düzeltme beyannamesi veya dilekçeyle iade istenemez. Süresinde verilen belgenin içeriğindeki eksiklik sonradan tamamlanabilir; hiç verilmemiş belge için bu geçerli değildir (indirimli orana ilişkin 8.1'deki örnekten kıyas).
+  - YMM raporuyla istenen iadede rapor, ikinci yılın sonundan itibaren altı ay içinde verilebilir.
+- **Belgeler (2.1.5.1).** Standart iade talep dilekçesi, internet vergi dairesi liste alındısı, dönemin indirilecek KDV listesi, tevkifatlı satış belgelerinin listesi (serbest meslek makbuzunu da kapsar, IV/A3-7.5). Dönemin 1 No.lu beyannamesi ve Kısmi Tevkifat Bildirimi verilmiş olmalıdır. Belgeler tamamlanmadan talep hüküm doğurmaz.
+  - Dilekçe 429 Sıra No.lu VUK GT'deki formdur (RG 10.10.2013/28791; https://gib.gov.tr/mevzuat/kanun/434/teblig/7984). Aynı dilekçeyle hem mahsup hem nakit istenebilir. Tebliğ ekindeki formda yazan 4.000 TL sınırı güncel değildir.
+- **e-Beyan'da adımlar.**
+  1. "Tevkifat Uygulaması Kapsamındaki İşlemler" sayfasında Kısmi Tevkifat Bildirimi doldurulur: 5/10 için 616, danışmanlık için 602. Bilgi Matrah sayfasına kendiliğinden aktarılır.
+  2. İade isteniyorsa "İstisnalar-Diğer İade Hakkı Doğuran İşlemler" sayfasındaki "Kısmi Tevkifat Kapsamına Giren İşlemler" tablosuna da kayıt yapılır: 616'nın karşılığı **436**, 602'nin karşılığı **416**'dır (https://ebeyan.gib.gov.tr/beyan-doc/docs/kdv-beyannameleri/aktarim, 22.12.2026'da okundu). "İadeye Konu Olan KDV" alanına alıcının tevkif ettiği tutar yazılır (GUT I/C-2.1.3.4.3.2).
+  3. İade istemeyen bu tabloya kayıt yapmaz.
+- **Tercih sonradan değiştirilebilir (2.1.5.3).** İade istememiş olan sonradan isteyebilir; isteyen de iade tamamlanana kadar vazgeçebilir. İkisinde de işlemin dönemi için düzeltme beyannamesi ve vergi dairesine dilekçe verilir; iade istemek için yukarıdaki süre geçmemiş olmalıdır. Ekim/2026 öncesi dönemlerin düzeltmesi BDP'den yapılır (`diger.md` §2).
+- **Kısmen iade, kısmen indirim olmaz (kıyas).** GİB, tevkif edilen KDV'nin bir kısmının iadesini isteyip kalanını indirimle gidermeyi kabul etmemiştir; tamamı indirimle giderilebilir. Özelgeler yapım işi yapanlara, eski tebliğler döneminde verilmiştir. 50.000 TL sınırının altında kalmak için talebi bölmek bu nedenle risklidir (çıkarım). [Özelge: 15.09.2015, 84974990-130[32-2014/05]-945 — https://gib.gov.tr/mevzuat/kanun/444/ozelge/33493] [Özelge: 22.08.2011, B.07.1.GİB.4.26.15.01-53-2/9-76 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30740]
+- **Mahsup edilebilecek borçlar (GUT IV/A3-2.1.1).** Vergi dairesince takip edilen borçlar (KDV, gelir vergisi, geçici vergi, stopaj vb.) ve SGK prim borçları.
+  - Vergi borcuna mahsup, belgelerin tamamlanmasını izleyen 10 gün içinde yapılır.
+  - SGK mahsubunda dilekçe ve belgeler en geç KDV beyannamesinin verildiği ayın son günü vergi dairesinde olmalıdır.
+  - Vergi dairesi eksikliği yazıyla bildirir. 30 gün içinde tamamlanırsa mahsup dilekçe tarihine göre yapılır ve gecikme zammı işlemez.
+  - Teminat veya YMM raporuyla istenen mahsubun belgelerin eksiksiz verildiği tarihte geçerlilik kazanacağına ilişkin cümleyi Danıştay 3. Dairesi iptal etti (04.02.2026, E.2024/5883, K.2026/370; GUT konsolide metin dipnotu). Kararın kesinleşip kesinleşmediği teyit edilmedi. Raporsuz taleplere etkisi yoktur (çıkarım).
+- Her vergilendirme dönemi için ayrı talep verilir; dönemler toplanarak tek tutar istenemez (2.1.5.3).
+
+### İndirimli orandan doğan iade (KDV GUT III/B-3)
+- B/32 kapsamında (%10) yoğun çalışan avukatta yüklenilen KDV hesaplanan KDV'yi aşabilir. İndirimle giderilemeyen verginin yalnız yıllık sınırı **aşan kısmı** iade edilir (KDVK 29/2). Sınır 2025 için 130.700 TL, 2026 için **164.000 TL**'dir (Seri 56).
+- İade yılı içinde yalnız mahsuben, izleyen yıl nakden veya mahsuben istenir. Son süre işlemin yapıldığı yılı izleyen yılın sonudur (GUT IV/A3-8.1): 2025 işlemleri için 31.12.2026. İade beyanı en geç izleyen yılın Kasım dönemi beyannamesinde yapılır.
+- Aynı işlemde hem tevkifat hem indirimli oran iadesi doğmuşsa önce tevkifattan doğan alacak iade edilir (I/C-2.1.5.3).
+- Avukata özgü özelge bulunamadı (çıkarım).
 
 ## 9. Tartışmalı konular ve açık sorular (⚖️)
 
@@ -489,8 +547,8 @@ Her konuda önce GİB görüşü verilmiştir. Karşı görüş ve risk değerle
 | CMK zorunlu müdafilik (çocuk mahkemesi dışı) | Özelge yok; B/32'nin lafzına göre %20 | Açık soru; tereddütte özelge alınmalı | §1, §5 |
 | Karşı taraf vekalet ücretinde KDV tevkifatı | Uygulanır: borçlu listede ve sınır aşılıyorsa 5/10 (30232, 30226) | "Yargılama gideridir, tevkifat yapılmaz" görüşü özelgelerle çelişir | §4; `uygulama-notlari.md` §14 #17 |
 | Hizmet ihracı (yurt dışındaki müvekkil, Türkiye'de verilen hizmet) | İstisna için yararlanmanın yurt dışında olması şart. Türkiye'deki dava, icra ve haklarla ilgili hizmette KDV hesaplanır (28940) | Eğitimci: müvekkil yurt dışındaysa ve sonuçtan yurt dışında yararlanılıyorsa istisna. Döviz şartı güncel GUT II/A-2 alıntılarında yoktur | §7; `uygulama-notlari.md` §10; `diger.md` |
-| Ücretin müvekkile iadesi (iş bırakıldı, anlaşma bozuldu, dava kaybedildi) | Hizmet ifa edildiyse KDV düzeltilmez (23574, 23649). Bozma kararıyla iade edilen karşı taraf vekalet ücretinde KDVK 35 düzeltmesi yapılır (23702, 29150) | `uygulama-notlari.md` §5 iade tutarındaki KDV'nin indirilecek KDV olarak alınmasını öneriyor. Bu, ancak hizmet tamamlanmadan işlemden vazgeçilmesi gibi KDVK 35 hallerinde savunulabilir (çıkarım); aksi halde risklidir | §2 |
-| KDV matrahında hangi tarihteki AAÜT esas alınır | Matrah tarifenin altında olamaz (KDVK 27/5; 23601). Hangi tarihteki tarifenin esas alınacağına ilişkin GİB görüşü yok | AAÜT md.21 geneldir: ücretin takdirinde hukuki yardımın tamamlandığı veya hükmün verildiği tarihteki tarife esas alınır. Md.1/2'ye göre tarife akdi ücretin asgarisinin hesabında da dikkate alınır. KDV de çoğunlukla bu anda doğar (§2). Bu yüzden ihtiyatlı yol tamamlanma tarihindeki tarifedir (çıkarım). `uygulama-notlari.md` §3 md.21'i yalnız karşı tarafa yükletilecek ücrete bağlıyor ve sözleşme ya da işe başlama tarihini öneriyor; md.21'in metninde bu sınırlama yoktur | §2; `aaut.md` |
+| Ücretin müvekkile iadesi (iş bırakıldı, anlaşma bozuldu, dava kaybedildi) | Hizmet ifa edildiyse KDV düzeltilmez (23574, 23649). Peşin alınan hizmetin verilmeyen kısmının bedeli iade edilirse (25547, kıyas) ve bozma kararıyla karşı taraf vekalet ücreti iade edilirse (23702, 29150) KDVK 35 düzeltmesi yapılır | Eğitimci: iade tutarındaki KDV indirilecek KDV olarak alınır. Hizmet verilmişse bu görüş risklidir | §2; `uygulama-notlari.md` §5 |
+| KDV matrahında hangi tarihteki AAÜT esas alınır | Matrah tarifenin altında olamaz (KDVK 27/5; 23601). Hangi tarihteki tarifenin esas alınacağına ilişkin GİB görüşü yok | AAÜT md.21 geneldir: ücretin takdirinde hukuki yardımın tamamlandığı veya hükmün verildiği tarihteki tarife esas alınır. Md.1/2'ye göre tarife akdi ücretin asgarisinin hesabında da dikkate alınır. KDV de çoğunlukla bu anda doğar (§2). Bu yüzden ihtiyatlı yol, sözleşmedeki tutar ile tamamlanma tarihindeki tarifenin yüksek olanıdır (çıkarım). TBB eğitiminde sözleşme veya işe başlama tarihi önerilir; md.21'in metninde bunun dayanağı yoktur | §2; `aaut.md`; `uygulama-notlari.md` §3 |
 | Sürekli şirket vekilliğinde tarife toplamının aylık ücretleri aşan farkı | Doğrudan GİB görüşü yok. KDVK 27/5'teki tarife alt sınırı ilkesi geçerlidir | Eğitimci: fark talep edilmese de KDV'si doğar | `uygulama-notlari.md` §5 |
 | Tevkifat sınırında "işlem yılı" | Metin "işlemin yapıldığı yıl" der; hizmet yılı mı makbuz yılı mı, belirsiz | Açık soru | §4 |
 | Birden çok CMK ücretinin tek ödemede toplanması | Özelge yok. Arabuluculukta dosya bazlı sınır (30159) | Farklı dosyalarda dosya bazlı yaklaşım kıyasen savunulabilir | §4, §5 |
@@ -542,20 +600,24 @@ Bu bölüm avukatın kendi vergisi değil, müvekkilin sorabileceği konulardır
 ## Kaynaklar
 
 ### Mevzuat ve tebliğ künyeleri
-- **3065 s. KDVK** md.1/1, 6/b, 9/1, 10/a-c, 11/1-a, 12/2, 15/b, 17/4-ğ (7577 s.K. md.3, RG 17.04.2026/33227; 01.06.2026), 23/f, 24/b, 27/5, 28, 29/1, 29/1-ç (7491 s.K.), 29/2, 29/3 (7104 s.K.), 30/a-b-d, 35.
+- **3065 s. KDVK** md.1/1, 6/b, 9/1, 10/a-c, 11/1-a, 12/2, 15/b, 17/4-ğ (7577 s.K. md.3, RG 17.04.2026/33227; 01.06.2026), 23/f, 24/b, 27/5, 28, 29/1, 29/1-ç (7491 s.K.), 29/2, 29/3 (7104 s.K.), 29/4, 30/a-b-d, 35.
 - **193 s. GVK** md.18, 67 (gider karşılıkları, harç avansı, yabancı para), 82/1-4 ve 82/1-5 (arızi kazanç istisnası yalnız 1-4. bentlere), 89/1-13, mük. 20/D, 94.
 - **2007/13033 s. BKK** eki (I) sayılı liste B/9; (II) sayılı liste B/32.
   - 1594 s. CB Kararı (01.10.2019; uygulama 02.10.2019).
   - 4862 s. CB Kararı (RG 26.11.2021/31671; adli yardım 01.12.2021'den).
   - 7346 s. CB Kararı (RG 07.07.2023/32241; 10.07.2023'ten %10/%20).
-- **KDV Genel Uygulama Tebliği** (RG 26.04.2014/28983): I/B-4; I/C-2.1.1.1 (genel bütçeli idarelerin beyanı); I/C-2.1.2.2 (GVK 18 kapsamındaki işlemler); I/C-2.1.3.1/b; I/C-2.1.3.2.2 ve 2.1.3.2.2.2; I/C-2.1.3.2.13; I/C-2.1.3.4.1; I/C-2.1.3.4.3.1 (alıcıların beyanı); I/C-2.1.5; II/A-2; III/B-3; III/C-1.1.
+- **KDV Genel Uygulama Tebliği** (RG 26.04.2014/28983): I/B-4; I/C-2.1.1.1 (genel bütçeli idarelerin beyanı); I/C-2.1.2.2 (GVK 18 kapsamındaki işlemler); I/C-2.1.3.1/b; I/C-2.1.3.2.2 ve 2.1.3.2.2.2; I/C-2.1.3.2.13; I/C-2.1.3.4.1; I/C-2.1.3.4.2 (belge düzeni); I/C-2.1.3.4.3.1 (alıcıların beyanı); I/C-2.1.3.4.3.2 (satıcıların beyanı); I/C-2.1.5 (tevkifat iadesi); II/A-2; III/B-3; III/C-1.1; IV/A (iade: asgari tutar, mahsup, süre).
+  - İade bölümleri GİB'in konsolide metninden 22.12.2026'da okundu: https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER/UNIVERSAL/2026/kdv_genteb.pdf
 - **KDV GUT değişiklik tebliğleri:**
+  - Seri 23: iade talep süreleri (IV/A3-8).
   - Seri 35: RG 16.02.2021/31397 (md.9; 01.03.2021).
   - Seri 36: RG 03.06.2021/31500 (md.1-3; 01.07.2021).
   - Seri 50: RG 10.02.2024/32456 (md.2-3 01.03.2024'ten; md.13 III/C-1.1).
-  - Seri 52: RG 31.10.2024/32708 (md.1, I/B-4).
+  - Seri 46: 9/10 iadesinde YMM raporu, asgari iade tutarı (01.04.2023).
+  - Seri 52: RG 31.10.2024/32708 (md.1, I/B-4; iade hadleri 50.000 TL).
   - Seri 56: RG 31.12.2025/33124 5. Mük. (III/B-3, 2026 tutarı).
   - Seri 57: RG 31.01.2026/33154. Seri 58: RG 16.06.2026/33282.
+- **KDV iadesi:** 9582 s. CB Kararı (RG 15.03.2025/32842; asgari 10.000 TL); 429 Sıra No.lu VUK GT (RG 10.10.2013/28791; iade dilekçesi).
 - **VUK 232 fatura sınırı:** VUK GT 556 (2024), 577 (RG 30.12.2024/32768 2. Mük.; 2025), 588 (RG 31.12.2025/33124 5. Mük.; 2026).
 - **311 Seri No.lu GVGT** (RG 27.05.2020/31137): md.13/3, 14, 25 (25/2-c, 25/5, 25/6), 26 (26/2-3, 26/5, 26/6). GVK 94/3 (7194 s.K.). 2009/14592 BKK (%20 stopaj).
 - **CMK:** CMK Ücret Yönetmeliği (mevzuat.gov.tr MevzuatNo 11156): md.4/1-e, 10/3, 10/4, 10/11, 11/3-6, 11/8. CMK Ücret Tarifesi 2025 (RG 01.02.2025/32800) ve 2026 (RG 08.01.2026/33131). Danıştay 8. D. 24.12.2025, E.2025/1380, K.2025/10316.
@@ -566,66 +628,70 @@ Bu bölüm avukatın kendi vergisi değil, müvekkilin sorabileceği konulardır
 
 | Tarih | Sayı | Konu | Link | Yerel metin |
 |---|---|---|---|---|
-| 07.01.2026 | E-84974990-135[KDV-4-İ-1-2025/2]-9557 | %10/%20 oranlarının 10.07.2023 yürürlüğü | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38958 | — |
+| 07.01.2026 | E-84974990-135[KDV-4-İ-1-2025/2]-9557 | %10/%20 oranlarının 10.07.2023 yürürlüğü | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38958 | `references/ozelgeler/38958.txt` |
 | 31.12.2025 | 39044742-130[Özelge]-1745984 | İkinci araç giderleri ve binek otomobil KDV'si | https://gib.gov.tr/mevzuat/kanun/436/ozelge/39030 | `references/ozelgeler/39030.txt` |
-| 19.11.2025 | E-93996897-130-211856 | Tevkifat sınırının güncel (VUK 232) metni | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38780 | — |
-| 08.09.2025 | E-56011644-130-27018 | İş hacmiyle orantısız araç (pick-up): gider ve KDV indirimi yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/39017 | — |
-| 15.08.2025 | E-64597866-130-1025186 | 2025 fatura sınırı 9.900 TL (VUK GT 577) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38981 | — |
+| 19.11.2025 | E-93996897-130-211856 | Tevkifat sınırının güncel (VUK 232) metni | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38780 | `references/ozelgeler/38780.txt` |
+| 08.09.2025 | E-56011644-130-27018 | İş hacmiyle orantısız araç (pick-up): gider ve KDV indirimi yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/39017 | `references/ozelgeler/39017.txt` |
+| 15.08.2025 | E-64597866-130-1025186 | 2025 fatura sınırı 9.900 TL (VUK GT 577) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38981 | `references/ozelgeler/38981.txt` |
 | 02.07.2025 | E-84974990-130[KDV-2/İ/28-2025/75]-365183 | Adli yardımlı davanın ilamlı icrasında %10 KDV | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38775 | `references/ozelgeler/38775.txt` |
 | 05.05.2025 | E-84974990-130[KDV-2/İ/9-2025/26]-245593 | Özel hukuk tüzel kişisine arabuluculukta tevkifat yok; listede KİT'ler | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38680 | `references/ozelgeler/38680.txt` |
-| 20.02.2025 | E-84974990-130[KDV3-İ-28-2024/29]-107850 | (Konusu başka) 2025 VUK 232 sınırının 9.900 TL olarak aktarılması | https://gib.gov.tr/mevzuat/kanun/434/ozelge/38527 | — |
-| 11.11.2024 | E-84974990-130[KDV5-İ-9-2024/103]-650048 | 2.1.3.2.13 listesinde KİT'lerin yer aldığı metin | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30150 | — |
+| 20.02.2025 | E-84974990-130[KDV3-İ-28-2024/29]-107850 | (Konusu başka) 2025 VUK 232 sınırının 9.900 TL olarak aktarılması | https://gib.gov.tr/mevzuat/kanun/434/ozelge/38527 | `references/ozelgeler/38527.txt` |
+| 11.11.2024 | E-84974990-130[KDV5-İ-9-2024/103]-650048 | 2.1.3.2.13 listesinde KİT'lerin yer aldığı metin | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30150 | `references/ozelgeler/30150.txt` |
 | 10.10.2024 | 39044742-130[Özelge]-1409446 | Karavan: gider ve KDV indirimi yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38632 | `references/ozelgeler/38632.txt` |
-| 10.10.2024 | 39044742-130[Özelge]-1404454 | Yurt dışı hizmet alımında 2 No.lu KDV | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38633 | — |
+| 10.10.2024 | 39044742-130[Özelge]-1404454 | Yurt dışı hizmet alımında 2 No.lu KDV | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38633 | `references/ozelgeler/38633.txt` |
 | 01.10.2024 | 39044742-130[Özelge]-1346528 | Büro için av tüfeği: KDV indirilemez | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38627 | `references/ozelgeler/38627.txt` |
-| 25.09.2024 | E-35831311-010.01-23750 | Tevkifat sınırı 01.03.2024'ten VUK 232; yansıtılan masraf matraha ve tevkifata dahil | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30151 | — |
-| 17.09.2024 | E-35831311-010.01-22278 | (I) sayılı liste B/9: kullanılmış 87.03 taşıt tesliminde %1 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32092 | — |
-| 06.05.2024 | E-97726449-130-79529 | 2.1.3.2.13 metni (eski metin; KİT'ler yok) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30154 | — |
+| 25.09.2024 | E-35831311-010.01-23750 | Tevkifat sınırı 01.03.2024'ten VUK 232; yansıtılan masraf matraha ve tevkifata dahil | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30151 | `references/ozelgeler/30151.txt` |
+| 17.09.2024 | E-35831311-010.01-22278 | (I) sayılı liste B/9: kullanılmış 87.03 taşıt tesliminde %1 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32092 | `references/ozelgeler/32092.txt` |
+| 06.05.2024 | E-97726449-130-79529 | 2.1.3.2.13 metni (eski metin; KİT'ler yok) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30154 | `references/ozelgeler/30154.txt` |
 | 22.04.2024 | 17192610-125[KV-23-426]-96030 | Yurt dışı yazılım hizmetinde sorumlu KDV | https://gib.gov.tr/mevzuat/kanun/435/ozelge/28599 | `references/ozelgeler/28599.txt` |
 | 05.03.2024 | 84098128-120[94-2022/11]-134083 | Mükellefiyet öncesi alınan eğitimin KDV indirimi | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23512 | `references/ozelgeler/23512.txt` |
 | 03.01.2024 | 39044742-130[Özelge]-7175 | Yurt dışında ifa edilen hizmet konu dışı; avukat örneği | https://gib.gov.tr/mevzuat/kanun/436/ozelge/28818 | `references/ozelgeler/28818.txt` |
-| 18.12.2023 | 39044742-130[Özelge]-1473219 | Binek otomobil gider ve kira KDV'si: yalnız gider kabul edilen kısım indirilir | https://gib.gov.tr/mevzuat/kanun/436/ozelge/27978 | — |
+| 18.12.2023 | 39044742-130[Özelge]-1473219 | Binek otomobil gider ve kira KDV'si: yalnız gider kabul edilen kısım indirilir | https://gib.gov.tr/mevzuat/kanun/436/ozelge/27978 | `references/ozelgeler/27978.txt` |
 | 20.11.2023 | 39044742-130[Özelge]-1312115 | Türk şirketin yurt dışı şubelerine yurt dışında avukatlık | https://gib.gov.tr/mevzuat/kanun/436/ozelge/23500 | `references/ozelgeler/23500.txt` |
 | 07.11.2023 | E-37009108-130[467770]-182439 | Arabuluculukta Başsavcılık 5/10; sınır dosya bazında | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30159 | `references/ozelgeler/30159.txt` |
-| 02.05.2023 | E-21152195-130[2022/5627]-197120 | KDV GUT I/C-2.1.1.1: genel bütçeli idareler 2 No.lu beyanname vermez | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30168 | — |
+| 02.05.2023 | E-21152195-130[2022/5627]-197120 | KDV GUT I/C-2.1.1.1: genel bütçeli idareler 2 No.lu beyanname vermez | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30168 | `references/ozelgeler/30168.txt` |
 | 17.10.2022 | E-95462982-105[VUK.ÖZLG-20-109]-245464 | Karşı taraf vekalet ücreti: KDV dahil kabulü, borçlu adına SMM, stopaj | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23524 | `references/ozelgeler/23524.txt` |
-| 13.10.2022 | E-43735382-130[KDV:13-1]-48863 | İkinci el araç: özel matrah yalnız galericilere; kullanılmış binek %1 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32116 | — |
+| 13.10.2022 | E-43735382-130[KDV:13-1]-48863 | İkinci el araç: özel matrah yalnız galericilere; kullanılmış binek %1 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32116 | `references/ozelgeler/32116.txt` |
 | 17.06.2022 | 62030549-120[94-2020/1307]-687704 | Davayı kazananın borçluya faturası | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23531 | `references/ozelgeler/23531.txt` |
 | 09.06.2022 | 64597866-130-9597 | İlam ve icra vekalet ücreti: sınırda birlikte; 311 GVGT md.26 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30226 | `references/ozelgeler/30226.txt` |
-| 08.06.2022 | 39044742-130[Özelge]-637351 | Belirlenmiş alıcı olup 2.1.3.2.13'te olmayana tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30229 | — |
+| 08.06.2022 | 39044742-130[Özelge]-637351 | Belirlenmiş alıcı olup 2.1.3.2.13'te olmayana tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30229 | `references/ozelgeler/30229.txt` |
 | 06.06.2022 | 36062021-130[09-2021/ÖZE-40]-50290 | Kamudan tahsil edilen karşı taraf vekalet ücretinde 5/10; danışmanlıkta 9/10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30232 | `references/ozelgeler/30232.txt` |
 | 20.05.2022 | E-50426076-120[65-2021/20-822]-66280 | Terk sonrası tahsil edilen baro işi ücreti: arızi, SMM ve KDV yok | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23169 | `references/ozelgeler/23169.txt` |
 | 21.03.2022 | 62030549-120[94-2019/1718]-313032 | İSKİ (özel kuruluş kanunu var): 5/10; ücret akdi olan avukatta KDV yok | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23533 | `references/ozelgeler/23533.txt` |
 | 16.02.2022 | E-62902401-130[2020-701-75]-22832 | Çocuk mahkemesi (soruşturma dahil) indirimli oran | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32149 | `references/ozelgeler/32149.txt` |
 | 11.11.2021 | 20811645-130[21-415-30]-72187 | Özel kuruluş kanunu olmayan su idaresi: tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30251 | `references/ozelgeler/30251.txt` |
-| 10.11.2021 | E-76464994-130[KDV.2021/114]-177070 | Belediyeler belirlenmiş alıcı değil; KİT'ler belirlenmiş alıcı; I/C-2.1.3.1/b tam listesi | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252 | — |
-| 01.11.2021 | E-16432732-130[14-2021-14]-50118 | Belediyeler (büyükşehir dahil) belirlenmiş alıcı değil: ticari reklamda tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30257 | — |
-| 01.11.2021 | 61504625-130-54793 | 2.1.3.2.13 listesinde emeklilik şirketleri (Seri 36) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/28922 | — |
+| 10.11.2021 | E-76464994-130[KDV.2021/114]-177070 | Belediyeler belirlenmiş alıcı değil; KİT'ler belirlenmiş alıcı; I/C-2.1.3.1/b tam listesi | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252 | `references/ozelgeler/30252.txt` |
+| 01.11.2021 | E-16432732-130[14-2021-14]-50118 | Belediyeler (büyükşehir dahil) belirlenmiş alıcı değil: ticari reklamda tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30257 | `references/ozelgeler/30257.txt` |
+| 01.11.2021 | 61504625-130-54793 | 2.1.3.2.13 listesinde emeklilik şirketleri (Seri 36) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/28922 | `references/ozelgeler/28922.txt` |
 | 06.08.2021 | 84974990-130[KDV.5/H/9140.09.48]-238180 | Yurt dışı danışmanlık alımında 2 No.lu KDV | https://gib.gov.tr/mevzuat/kanun/436/ozelge/28925 | `references/ozelgeler/28925.txt` |
 | 04.06.2021 | E-36062021-130[09-2021/ÖZE-19]-37262 | Bankalara avukatlıkta 5/10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30267 | `references/ozelgeler/30267.txt` |
-| 03.06.2021 | E-36062021-130[2021-KDV-ÖZE/27]-37017 | Belediyeler belirlenmiş alıcı değil: yapım işinde tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30268 | — |
+| 03.06.2021 | E-36062021-130[2021-KDV-ÖZE/27]-37017 | Belediyeler belirlenmiş alıcı değil: yapım işinde tevkifat yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30268 | `references/ozelgeler/30268.txt` |
 | 02.06.2021 | E-37009108-130-62236 | Sigorta şirketlerine avukatlıkta 5/10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30274 | `references/ozelgeler/30274.txt` |
 | 02.06.2021 | E-66523654-130[ÖZG-7-2021]-29773 | Adli yardım ve CMK ödemelerinde 5/10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30273 | `references/ozelgeler/30273.txt` |
 | 02.06.2021 | E-43735382-130[KDV:13-2]-18110 | TSO'ya dava avukatlığında 5/10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/28936 | `references/ozelgeler/28936.txt` |
 | 03.05.2021 | 39044742-130[Özelge]-378259 | Yabancı sigortacıya Türkiye'de tahsil/avukatlık: ihracat değil | https://gib.gov.tr/mevzuat/kanun/436/ozelge/28940 | `references/ozelgeler/28940.txt` |
-| 10.12.2020 | 84974990-130[KDV2/13/I/2019/42]-E.338325 | Sürekli telif (GVK 18) KDV'ye tabi; yayıncı sorumlu sıfatıyla beyan eder | https://gib.gov.tr/mevzuat/kanun/436/ozelge/31168 | — |
+| 05.04.2021 | 11395140-105[VUK-1-21884]-298475 | Verilmeyen hizmetin bedeli iade edilirse gider pusulası ve KDV düzeltmesi (uyku danışmanı) | https://gib.gov.tr/mevzuat/kanun/434/ozelge/25547 | `references/ozelgeler/25547.txt` |
+| 10.12.2020 | 84974990-130[KDV2/13/I/2019/42]-E.338325 | Sürekli telif (GVK 18) KDV'ye tabi; yayıncı sorumlu sıfatıyla beyan eder | https://gib.gov.tr/mevzuat/kanun/436/ozelge/31168 | `references/ozelgeler/31168.txt` |
 | 13.08.2020 | 84974990-130[KDV.1/İ-28-2019/95]-E.213856 | Tüketici hakem heyeti işleri genel oranda | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32205 | `references/ozelgeler/32205.txt` |
 | 12.08.2020 | 55054586-130-E.41573 | Aile mahkemesi ilamının icrası indirimli oranda | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32217 | `references/ozelgeler/32217.txt` |
+| 12.08.2020 | 21152195-130[29-2020-2705]-227107 (metinde: -E.227107) | Serbest meslek erbabı değersiz alacak ve KDVK 29/4 indiriminden yararlanamaz (YMM) | https://gib.gov.tr/mevzuat/kanun/434/ozelge/27068 | `references/ozelgeler/27068.txt` |
 | 12.08.2020 | 37009108-130[242841]-E.63884 | Arabuluculukta 5018 idaresi 5/10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30288 | `references/ozelgeler/30288.txt` |
 | 11.06.2020 | 37009108-130[118869]-45152 | Yabancı firmanın Türkiye'deki işleri: KDV'ye tabi | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30088 | `references/ozelgeler/30088.txt` |
 | 05.05.2020 | 39044742-130[Özelge]-E.351562 | B/32 kapsamı; ipotek tesisi genel oranda | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32239 | `references/ozelgeler/32239.txt` |
 | 20.04.2020 | 84098128-120[65-2019/5]-134497 | Ücretli dönemde hak edilen baro işi ücreti ayrılınca arızi: SMM ve KDV yok, stopaj var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23551 | `references/ozelgeler/23551.txt` |
 | 17.03.2020 | 21152195-130[28-2019/2632]-E.118974 | Avukat arabulucunun hizmeti genel oranda | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32244 | `references/ozelgeler/32244.txt` |
 | 07.01.2020 | 57062627-010.01-357 | Envanterdeki aracın satışında KDV | https://gib.gov.tr/mevzuat/kanun/434/ozelge/25805 | `references/ozelgeler/25805.txt` |
-| 13.03.2019 | 39044742-010-213227 | Yurt dışı grup şirketinin yansıttığı yabancı avukatlık masrafları | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29006 | — |
+| 13.03.2019 | 39044742-010-213227 | Yurt dışı grup şirketinin yansıttığı yabancı avukatlık masrafları | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29006 | `references/ozelgeler/29006.txt` |
+| 10.01.2019 | B.07.1.GİB.4.34.16.01-120-29406 (metinde: 62030549-120[65-2017/198]-29406) | Ücretsiz hizmette emsal bedel üzerinden KDV ve yalnız KDV'li makbuz (hekim) | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23560 | `references/ozelgeler/23560.txt` |
 | 28.12.2018 | 11395140-105[VUK-1-20846]-1194369 | Avukatın başka avukata iş vermesi: KDV'li SMM, stopaj | https://gib.gov.tr/mevzuat/kanun/434/ozelge/26372 | `references/ozelgeler/26372.txt` |
 | 27.12.2017 | B.07.1.GİB.4.06.17.01-130-527124 | Harç yansıtmada belgenin muhatabı; eksper ücreti KDV dışı; fatura bazlı sınır | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30328 | `references/ozelgeler/30328.txt` |
-| 05.10.2017 | 35672403-010[130-155-01-2015]-67 | KDV GUT I/C-2.1.3.4.3.1 alıntısı: genel bütçeli idareler hariç 2 No.lu beyan | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29078 | — |
+| 05.10.2017 | 35672403-010[130-155-01-2015]-67 | KDV GUT I/C-2.1.3.4.3.1 alıntısı: genel bütçeli idareler hariç 2 No.lu beyan | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29078 | `references/ozelgeler/29078.txt` |
 | 29.03.2017 | 11395140-105[VUK-1-19829]-87103 | Vergiyi doğuran olay; şarta bağlı ücretin iadesinde KDV düzeltilemez | https://gib.gov.tr/mevzuat/kanun/434/ozelge/23649 | `references/ozelgeler/23649.txt` |
 | 06.03.2017 | B.07.1.GİB.4.06.17.01-130-69835 | Hizmet veren adına harç: KDV matrahına dahil | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30351 | `references/ozelgeler/30351.txt` |
 | 24.05.2016 | B.07.1.GİB.4.06.17.01-130[11-2015 /60]-96425 | Türkiye'de hak korumaya yönelik danışmanlık: ihracat değil | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29135 | `references/ozelgeler/29135.txt` |
 | 18.02.2016 | 50426076-130[1-2014/20-1182]-40 | Bozma sonrası iade: iade döneminde KDVK 35 düzeltmesi | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29150 | `references/ozelgeler/29150.txt` |
 | 07.01.2016 | B.07.1.GİB.4.34.16.01-120[65-2014/483]-1238 | Akdi ücret alacağının icrayla tahsili: KDV dahil kabulü | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23585 | `references/ozelgeler/23585.txt` |
+| 15.09.2015 | 84974990-130[32-2014/05]-945 | Tevkif edilen KDV'de kısmen iade, kısmen indirim olmaz (yapım işi) | https://gib.gov.tr/mevzuat/kanun/444/ozelge/33493 | `references/ozelgeler/33493.txt` |
 | 18.06.2015 | B.07.1.GİB.4.34.17.01-KDV.1-61668 | Dava/icra masrafı ve hükmolunan vekalet ücreti yansıtması (finansal kiralama) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29183 | `references/ozelgeler/29183.txt` |
 | 04.06.2015 | 11395140-105[236-2012/VUK-1- . . .]--58433 | Müvekkil adına icraya yatırılan masraf: SMM ve KDV yok | https://gib.gov.tr/mevzuat/kanun/434/ozelge/21255 | `references/ozelgeler/21255.txt` |
 | 17.10.2014 | 11395140-105[229-2012/VUK-1- . . .]--2392 | Yurt dışı resmi ücret yansıtması ve sorumlu KDV (marka vekili) | https://gib.gov.tr/mevzuat/kanun/434/ozelge/25873 | `references/ozelgeler/25873.txt` |
@@ -638,11 +704,12 @@ Bu bölüm avukatın kendi vergisi değil, müvekkilin sorabileceği konulardır
 | 25.10.2013 | 39044742-KDV.24-1698 | Yabancı grup şirketine kuruluş hizmeti SMM'si KDV'li; stopaj yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30482 | `references/ozelgeler/30482.txt` |
 | 22.10.2013 | 88409335-130[9-ÖZELGE-2013-1-3]-26 | CMK'da tevkifat yok (eskimiş) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30484 | `references/ozelgeler/30484.txt` |
 | 11.10.2013 | 49327596-120[65.GVK.2013.29]-259 | Yol/konaklama masrafı hasılat; tarife altı veya ücretsiz işte KDV tarife üzerinden | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23601 | `references/ozelgeler/23601.txt` |
-| 16.08.2013 | 73903997-130[9-2012 /21]-160 | Arızi telif KDV'ye tabi değil; GVK 18'de sorumlu sıfatıyla beyan şartları | https://gib.gov.tr/mevzuat/kanun/436/ozelge/21081 | — |
+| 16.08.2013 | 73903997-130[9-2012 /21]-160 | Arızi telif KDV'ye tabi değil; GVK 18'de sorumlu sıfatıyla beyan şartları | https://gib.gov.tr/mevzuat/kanun/436/ozelge/21081 | `references/ozelgeler/21081.txt` |
 | 15.08.2013 | 67854564-1741-492 | Türk müvekkile Almanya'da dava: KDV konu dışı | https://gib.gov.tr/mevzuat/kanun/434/ozelge/23663 | `references/ozelgeler/23663.txt` |
-| 15.08.2013 | 39044742-KDV.1-1257 | Yabancı avukatlık şirketinden yurt dışında hizmet: KDV dışı | https://gib.gov.tr/mevzuat/kanun/436/ozelge/24439 | — |
-| 11.03.2013 | 97677631-041-2-7 | Başsavcılığa SMM, ödeme ertesi yıl: kazanç hesaba geçtiği yılın | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23700 | — |
-| 21.02.2013 | 30094508-130[9-2012/2.7]-5 | 5018 idarelerine avukatlık dahil hizmetlerde 5/10 (117 Seri) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30576 | — |
+| 15.08.2013 | 39044742-KDV.1-1257 | Yabancı avukatlık şirketinden yurt dışında hizmet: KDV dışı | https://gib.gov.tr/mevzuat/kanun/436/ozelge/24439 | `references/ozelgeler/24439.txt` |
+| 20.05.2013 | 21152195-35-02-307 | Kent kartı dolumu: gider ve iç yüzdeyle KDV indirimi (serbest meslek) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32039 | `references/ozelgeler/32039.txt` |
+| 11.03.2013 | 97677631-041-2-7 | Başsavcılığa SMM, ödeme ertesi yıl: kazanç hesaba geçtiği yılın | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23700 | `references/ozelgeler/23700.txt` |
+| 21.02.2013 | 30094508-130[9-2012/2.7]-5 | 5018 idarelerine avukatlık dahil hizmetlerde 5/10 (117 Seri) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30576 | `references/ozelgeler/30576.txt` |
 | 18.02.2013 | 66491453-010-2 | Baro, adli yardım bürosu ve CMK birimi belirlenmiş alıcı | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30586 | `references/ozelgeler/30586.txt` |
 | 24.02.2012 | B.07.1.GİB.4.34.16.01-GVK 121-730 | Ücretli müdafinin CMK ücreti işverenin SMM'siyle; stopaj işverence mahsup | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23310 | `references/ozelgeler/23310.txt` |
 | 23.02.2012 | B.07.1.GİB.4.55.15.01-2011-GVK-ÖZE-213-83 | Kuruma bırakılan %30 vekalet ücreti payı: KDV toplam bedel üzerinden | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23313 | `references/ozelgeler/23313.txt` |
@@ -652,10 +719,13 @@ Bu bölüm avukatın kendi vergisi değil, müvekkilin sorabileceği konulardır
 | 31.01.2012 | B.07.1.GİB.4.48.15.01-KDV29-10 | Büro olarak kullanılan taşınmaz ve tadilat KDV'si | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23730 | `references/ozelgeler/23730.txt` |
 | 02.01.2012 | B.07.1.GİB.4.20.15.01-40-MUK-2011-45-3 | Hükmolunan vekalet ücreti KDV dahil, iç yüzde | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29584 | `references/ozelgeler/29584.txt` |
 | 05.12.2011 | B.07.1.GİB.4.06.17.01-KDV-14001-55-1092 | Akdi ücrette KDV hariç; hükmolunanda dahil; tarife alt sınırı | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29607 | `references/ozelgeler/29607.txt` |
+| 05.09.2011 | B.07.1.GİB.4.35.16.01-176200-439 | Tarife altı bedelde GV gerçek bedelden, KDV tarifeden (mühendis) | https://gib.gov.tr/mevzuat/kanun/433/ozelge/20724 | `references/ozelgeler/20724.txt` |
 | 26.08.2011 | B.07.1.GİB.4.07.16.01-GVK.2010.162-266 | POS ile tahsilat: yalnız avukatlık ücreti için KDV'li SMM | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23637 | `references/ozelgeler/23637.txt` |
 | 23.08.2011 | B.07.1.GİB.4.35.16.01-176200-406 | Bozma sonrası vekalet ücreti iadesi: KDV'nin konusuna girecek hizmet kalmaz | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23702 | `references/ozelgeler/23702.txt` |
+| 22.08.2011 | B.07.1.GİB.4.26.15.01-53-2/9-76 | Tevkifat iadesinde işlem bütünlüğü: kısmen iade olmaz (inşaat taahhüt) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30740 | `references/ozelgeler/30740.txt` |
 | 20.08.2011 | B.07.1.GİB.4.26.15.01-KDV-53-2/7-74 | Büro ve arşiv taşınmazı KDV indirimi; 30/a ilave | https://gib.gov.tr/mevzuat/kanun/436/ozelge/23638 | `references/ozelgeler/23638.txt` |
-| 19.07.2011 | B.07.1.GİB.4.06.17.01-KDV-4:2010-14001-70-559 | Borçlunun ülkesinde tutulan avukat: KDV dışı | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29700 | — |
+| 20.07.2011 | B.07.1.GİB.4.20.15.01-30-MUK-2010-54-203 | Tahsil edilmeyen hizmette yalnız KDV'li makbuz ve notu | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23645 | `references/ozelgeler/23645.txt` |
+| 19.07.2011 | B.07.1.GİB.4.06.17.01-KDV-4:2010-14001-70-559 | Borçlunun ülkesinde tutulan avukat: KDV dışı | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29700 | `references/ozelgeler/29700.txt` |
 | 09.06.2011 | B.07.1.GİB.4.38.15.02-VUK-21-197-50 | Sigortalı avukatın sürekli CMK görevi: mutat, mükellefiyet ve SMM | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23655 | `references/ozelgeler/23655.txt` |
 | 09.02.2011 | B.07.1.GİB.4.06.16.01-2010-GVK-65-9-67 | Ücretin yarısının müvekkile bırakılması: tamamı hasılat | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23660 | `references/ozelgeler/23660.txt` |
 | 05.07.2010 | B.07.1.GİB.4.06.17.01-KDV-1-2010-14001-09--473 | IFC'ye hukuk hizmeti: KDVK 15/b istisnası | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29859 | `references/ozelgeler/29859.txt` |

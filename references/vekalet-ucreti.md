@@ -266,6 +266,7 @@ Ayrıntı ve kaynaklar aşağıdaki maddelerdedir.
 ## 6. Ücretli, kurum ve sözleşmeli avukatlar; sendika
 - **Hizmet akdiyle çalışan avukat:** İşvereni aracılığıyla ödenen vekalet ücreti ücrettir (GVK 61, 94, 103-104). İşveren bordro düzenler; avukat e-SMM düzenlemez ve KDV hesaplanmaz. Alacaklı şirket aldığı ücreti kurum kazancına dahil eder. Büroda bordrolu avukat çalıştıran serbest avukat için de bu ayrım önemlidir. [Özelge: 01.12.2020, 27523430-130[1-2019/324]-E.51656 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/24709] [Özelge: 17.01.2024, E-13649056-125[2020-ÖZE-06]-5526 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23151] [Özelge: 19.03.2021, 38418978-120[94-20/27-İ]-101240 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24440]
 - **Alacaklı kuruma ödeme:** Tam mükellef alacaklı kuruma yapılan vekalet ücreti ödemesinden kurumlar vergisi kesintisi yapılmaz (ayrıntı 11. başlık).
+- **Banka vekiliysen (bilgi notu):** Bankanın karşı taraftan tahsil edip gelir hesabına aldığı vekalet ücretinin tamamı BSMV'ye tabidir; bankanın bunu kadrolu avukatlarına dağıtması sonucu değiştirmez. Yükümlü bankadır, avukat değil. Özelge bankaya verilmiştir. Serbest avukatın doğrudan tahsil edip kendi e-SMM'sini düzenlediği ücreti ele almaz. [Özelge: 09.02.2012, B.07.1.GİB.4.06.17.01-2010/BSMV/28-06-173 — https://gib.gov.tr/mevzuat/kanun/445/ozelge/36799]
 - **657 sayılı Kanuna tabi kamu avukatı:**
   - Borçlu, kuruma öderken tevkifat yapmaz.
   - Kurum avukata, hukuk müşavirine veya hukuk birimi amirine öderken bu ücreti kurumdan alınan diğer ücretlerle birleştirir ve kümülatif matrah üzerinden keser.
@@ -336,7 +337,7 @@ Tutarlar TL'dir.
   - Yargı mercileri nezdindeki hizmet 9/10 danışmanlık kapsamına girmez; "diğer hizmetler" kapsamında 5/10 uygulanır (I/C-2.1.3.2.2.2, I/C-2.1.3.2.13).
   - Özelgedeki 1.000 TL sınırı 2021 tarihlidir ve eskimiştir.
   - Başsavcılığa (5018 cetveli) verilen hizmette 5/10, 01.03.2021'den önce de vardı (Ö-30576, Ö-30288). Baro 2.1.3.2.13 listesine 01.03.2021'de girdi; adli yardımda 5/10 bu tarihten beri uygulanır (5. başlık).
-  - e-SMM'deki tevkifat kodu muhtemelen 616'dır ("diğer hizmetler") (teyit edilmedi).
+  - e-SMM'deki tevkifat kodu 616'dır ("Diğer Hizmetler", 5/10). Kod ve oran GİB kod listesinden teyitlidir; avukatlık eşlemesi çıkarımdır (`smm-belge-duzeni.md` §9).
   - [Özelge: 02.06.2021, E-66523654-130[ÖZG-7-2021]-29773 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30273]
 - **Stopaj ve makbuz:**
   - Başsavcılık GVK 94 sorumlusudur ve %20 stopaj yapar.
@@ -419,7 +420,7 @@ Bu başlıktaki bilgiler avukatın kendi vergisine değil, müvekkile veya karş
 - İşveren serbest avukat olduğunda 311 GVGT 25/4'ün uygulanıp uygulanmayacağı (6. başlık).
 - Bozma üzerine iadede borçlunun kestiği stopajın düzeltilmesi (8. başlık) ve yersiz kesintinin iadesinde başvurulacak vergi dairesi (2. başlık).
 - KDV tevkifat sınırındaki "işlemin yapıldığı yıl" ifadesinin hizmet yılını mı, makbuz yılını mı kastettiği (5. başlık).
-- e-SMM iptal ve itiraz usulü (509 Sıra No.lu VUK GT V.5.4 ayrıntıyı ebelge.gib.gov.tr teknik kılavuzlarına bırakır; kılavuz incelenmedi) ve KDV tevkifatının e-SMM satırlarında gösterimi (GUT birincil metninden okunmadı).
+- İletimden itibaren 8 günlük iptal süresi geçen e-SMM'nin nasıl düzeltileceği: açık GİB hükmü bulunamadı. İptal ve itiraz usulü ile kıyas yolları `smm-belge-duzeni.md` §1'de, tevkifatın makbuzda gösterimi §9'dadır.
 - Adli yardımda baronun gelir vergisi tevkifatı: Baro KDV GUT'ta açıkça belirlenmiş alıcıdır, ancak GVK 94/1'deki tevkifat sorumluları listesinde adıyla yer almaz. 23551, ücretli dönemde hak edilen zorunlu müdafilik ve adli yardım ödemelerinden %20 tevkifat yapılacağını söyler; baronun kendisine yönelik doğrudan özelge bulunamadı. Baro ödeme dökümünü kontrol et; kesinti yoksa brüt tutarı beyan et.
 
 ## Bu dosyada kullanılan özelgeler
@@ -427,12 +428,12 @@ Bu başlıktaki bilgiler avukatın kendi vergisine değil, müvekkile veya karş
 
 | Tarih | Sayı | Konu | ID | Yerel | Link |
 |---|---|---|---|---|---|
-| 24.11.2025 | E-23921810-155-41850 | Resmi dairenin hizmet alımı ödemelerinde DVK (1) s. tablo IV/1-a yürürlükte (doğrudan temin) | 38832 | yok | https://gib.gov.tr/mevzuat/kanun/438/ozelge/38832 |
-| 19.11.2025 | E-93996897-130-211856 | KDV tevkifat sınırının güncel tebliğ metni (VUK 232 fatura sınırı) | 38780 | yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38780 |
-| 15.08.2025 | E-64597866-130-1025186 | 2025 tevkifat sınırı 9.900 TL (VUK GT 577) | 38981 | yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38981 |
+| 24.11.2025 | E-23921810-155-41850 | Resmi dairenin hizmet alımı ödemelerinde DVK (1) s. tablo IV/1-a yürürlükte (doğrudan temin) | 38832 | var | https://gib.gov.tr/mevzuat/kanun/438/ozelge/38832 |
+| 19.11.2025 | E-93996897-130-211856 | KDV tevkifat sınırının güncel tebliğ metni (VUK 232 fatura sınırı) | 38780 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38780 |
+| 15.08.2025 | E-64597866-130-1025186 | 2025 tevkifat sınırı 9.900 TL (VUK GT 577) | 38981 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38981 |
 | 02.07.2025 | E-84974990-130[KDV-2/İ/28-2025/75]-365183 | Adli yardımlı davanın ilamlı icrasında icra vekalet ücretine %10 KDV | 38775 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38775 |
 | 05.05.2025 | E-84974990-130[KDV-2/İ/9-2025/26]-245593 | 5/10 tevkifatta belirlenmiş alıcıların güncel listesi (KİT dahil) | 38680 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38680 |
-| 25.09.2024 | E-35831311-010.01-23750 | 01.03.2024 öncesi tevkifat sınırı 2.000 TL | 30151 | yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30151 |
+| 25.09.2024 | E-35831311-010.01-23750 | 01.03.2024 öncesi tevkifat sınırı 2.000 TL | 30151 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30151 |
 | 31.07.2024 | E-62030549-120-1020639 | Üçüncü kişinin borçlu adına icraya yatırması; tevkifatı borçlu yapar, SMM borçlu adına | 23511 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23511 |
 | 17.01.2024 | E-13649056-125[2020-ÖZE-06]-5526 | İcradan şirket hesabına geçip avukata aktarılan ücrette tevkifat ve SMM | 23151 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23151 |
 | 07.11.2023 | E-37009108-130[467770]-182439 | Başsavcılığın toplu ödemesinde KDV tevkifat sınırının dosya bazında uygulanması | 30159 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30159 |
@@ -451,7 +452,7 @@ Bu başlıktaki bilgiler avukatın kendi vergisine değil, müvekkile veya karş
 | 21.03.2022 | 62030549-120[94-2019/1718]-313032 | Kurum aleyhine ve lehine vekalet ücreti; ücretli avukat; KDV tevkifatı | 23533 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23533 |
 | 16.02.2022 | E-62902401-130[2020-701-75]-22832 | 32. sıra KDV oranının tarihçesi; çocuk mahkemesi işlerinde soruşturma dahil indirimli oran | 32149 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/32149 |
 | 11.11.2021 | 20811645-130[21-415-30]-72187 | Özel kuruluş kanunu olmayan kurum belirlenmiş alıcı değil; KDV tevkifatı yok | 30251 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30251 |
-| 10.11.2021 | E-76464994-130[KDV.2021/114]-177070 | Belediyeler I/C-2.1.3.1/b'deki belirlenmiş alıcılar arasında değil; KDV tevkifatı yok | 30252 | yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252 |
+| 10.11.2021 | E-76464994-130[KDV.2021/114]-177070 | Belediyeler I/C-2.1.3.1/b'deki belirlenmiş alıcılar arasında değil; KDV tevkifatı yok | 30252 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252 |
 | 02.06.2021 | E-66523654-130[ÖZG-7-2021]-29773 | Adli yardım (baro) ve CMK (savcılık) ödemelerinde 5/10 KDV tevkifatı | 30273 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30273 |
 | 19.03.2021 | 38418978-120[94-20/27-İ]-101240 | İcraya yatırılan ücrette kadrolu avukat; yersiz kesintinin iadesi | 24440 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/24440 |
 | 12.03.2021 | 64597866-120-4566 | Tehir-i icra teminatı ve sonradan yatırılan ücrette tevkifat | 23536 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23536 |
@@ -479,12 +480,13 @@ Bu başlıktaki bilgiler avukatın kendi vergisine değil, müvekkile veya karş
 | 22.10.2013 | 88409335-130[9-ÖZELGE-2013-1-3]-26 | CMK müdafilik ücretinde KDV tevkifatı yok (117 Seri dönemi; geçersiz) | 30484 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30484 |
 | 30.09.2013 | B.07.1.GİB.4.06.16.01-120[94-13/14]-1083 | SGK sözleşmeli avukat: tamamından tevkifat, mükerrer tevkifat yok, %30 gider | 23260 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23260 |
 | 11.03.2013 | 62030549-120[94-2012/280]-374 | Kamulaştırmada masrafı üstlenen şirketin icraya ödemesi; gider | 22455 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/22455 |
-| 21.02.2013 | 30094508-130[9-2012/2.7]-5 | 117 Seri KDV GT 3.2.13: 5018 cetvelindeki idarelere avukatlık dahil hizmetlerde 5/10 | 30576 | yok | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30576 |
+| 21.02.2013 | 30094508-130[9-2012/2.7]-5 | 117 Seri KDV GT 3.2.13: 5018 cetvelindeki idarelere avukatlık dahil hizmetlerde 5/10 | 30576 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30576 |
 | 06.12.2012 | 53445970-105-[236-2012-27-15]-128 | Beraat eden sanık lehine hazineden ödenen ücret avukatın kazancı | 26366 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/26366 |
 | 13.09.2012 | B.07.1.GİB.4.34.16.01-120[98-2012/254]-2776 | Kamu idaresinin ödemesinde SMM tarihi ve tevkifat dönemi | 24499 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/24499 |
 | 20.04.2012 | B.07.1.GİB.4.38.15.01-GV-20-485-57 | Tevkifatsız icraya yatırma; çok dosyaya tek SMM | 23617 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23617 |
 | 20.02.2012 | B.07.1.GİB.4.06.16.01-120[94-11/13]-218 | Alacaklı kuruma ödemede KV kesintisi yok | 23318 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23318 |
 | 17.02.2012 | B.07.1.GİB.4.06.16.01-120[94-11/10]-215 | İcraya yatırılan ücrette tevkifat, SMM, KDV hariç matrah (eski KDV görüşü) | 24634 | var | https://gib.gov.tr/mevzuat/kanun/435/ozelge/24634 |
+| 09.02.2012 | B.07.1.GİB.4.06.17.01-2010/BSMV/28-06-173 | Bankanın tahsil ettiği vekalet ücreti BSMV'ye tabi; yükümlü banka | 36799 | var | https://gib.gov.tr/mevzuat/kanun/445/ozelge/36799 |
 | 05.01.2012 | B.07.1.GİB.4.06.16.01-2009-GVK-40-26 | Mahkeme kararıyla ödenen vekalet ücretinin gider yazılması | 21543 | var | https://gib.gov.tr/mevzuat/kanun/435/ozelge/21543 |
 | 02.01.2012 | B.07.1.GİB.4.20.15.01-40-MUK-2011-45-3 | 15 Seri KDV GT (J): kazanana ödeme KDV dışı; KDV dahil karinesi | 29584 | var | https://gib.gov.tr/mevzuat/kanun/436/ozelge/29584 |
 | 02.01.2012 | B.07.1.GİB.4.41.15.01-GVK-2011/18-3 | İşle ilgisiz (SGDP) dava için ödenen ücret gider yazılamaz | 22037 | var | https://gib.gov.tr/mevzuat/kanun/433/ozelge/22037 |
