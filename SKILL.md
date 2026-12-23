@@ -46,7 +46,7 @@ Avukatın **kendi** vergi yükümlülükleri içindir. Müvekkil adına vergi uy
 | AAÜT tabloları (03/11/2026, 04/11/2025, 03/10/2024 ve 21/09/2023 tarifeleri), hangi tarihte hangisi uygulanır, nispi/maktu hesap ve vergiye çeviri | `references/aaut.md` |
 | Uygulamadaki sorular: KDV ne zaman doğar (kesinleşme, ücretsiz iş), %10 KDV'nin sınırları, tevkil, ortak vekalet, alt kira, ücret iadesi, sık yapılan hatalar, TBB hesaplama araçlarıyla eşleşme | `references/uygulama-notlari.md` |
 | Diğer: TBB munzam emeklilik, beyannameyi kendin verme, yurt dışı meslektaşa ödeme, yurt dışında verilen hizmet ve yabancı vergi mahsubu, avukatlık yanında başka faaliyet ve ÖKC, Birlik/UYAP hizmet bedelleri, tahsil edilemeyen ücret, avukatın ödediği tazminat; müvekkile bilgi (vergi dairesinde iş takibi, değersiz alacak, ilamla ödenen giderler, 35/A ve VİV) | `references/diger.md` |
-| Özelge dizini: 374 özelge, konuya göre gruplu (tarih, ID, konu, ilgililik, güncellik) | `references/ozelgeler/DIZIN.md` (makine okunur: `dizin.json`, tam metin: `<ID>.txt`) |
+| Özelge dizini: 381 özelge, konuya göre gruplu (tarih, ID, konu, ilgililik, güncellik) | `references/ozelgeler/DIZIN.md` (makine okunur: `dizin.json`, tam metin: `<ID>.txt`) |
 | Kaynak metinler: Rehber 590 ve AAÜT madde metinleri (2023–2026) | `references/kaynak/` |
 
 ## En sık kullanılan kurallar (ayrıntı ve kaynak referanslarda)

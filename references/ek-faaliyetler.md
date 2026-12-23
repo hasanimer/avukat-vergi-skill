@@ -228,7 +228,7 @@
   - *Çıkarım:* 82/5 kapsamındaki tutar istisnasız olarak yıllık beyannameyle beyan edilir ve kesinti mahsup edilir. 82/4 kapsamındaki arızi serbest meslek kazancında arızi kazanç istisnası (2025: 280.000 TL; 2026: 350.000 TL) uygulanır, aşan kısım beyan edilir. Özelgeler beyan konusunu açıkça düzenlemiyor.
 - **Damga vergisi:** GİB görüşüne göre Başsavcılığın CMK ödemelerine ait kâğıtlar, ücret makbuzu (IV/1-b) olarak değil, resmi dairenin hizmet alımı olarak DVK (1) sayılı tablo IV/1-a kapsamında vergilenir. Harcırah Kanunu uyarınca mutat taşıta göre ödenen ve mutat dışı araçla yapılan zorunlu yol giderleri de buna dahildir. [Özelge: 27.08.2009, B.07.1.GİB.0.02.62/6210-35 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/35082]
   - IV/1-a hükmü bugün de yürürlüktedir ve uygulanmaktadır. [Özelge: 24.11.2025, 23921810-155-41850 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/38832]
-  - 35082'deki binde 7,5 oranı 2009'a aittir. IV/1-a oranı 01.01.2010'dan binde 8,25, 01.01.2013'ten binde 9,48'dir (2026'da da binde 9,48). Vergiyi ödemeyi yapan idare istihkaktan keser. [Özelge: 22.08.2013, B.07.1.GİB.4.42.16.01-125[30-2012-2508]-76 — https://gib.gov.tr/mevzuat/kanun/435/ozelge/28640] (oran tarihçesi: BKK 2009/15725 ve 2012/4116; ayrıntı `damga-harc.md`)
+  - 35082'deki binde 7,5 oranı 2009'a aittir. IV/1-a oranı 01.01.2010'dan binde 8,25, 01.01.2013'ten binde 9,48'dir (2026'da da binde 9,48). Vergiyi ödemeyi yapan idare istihkaktan keser. [Özelge: 22.08.2013, B.07.1.GİB.4.42.16.01-125[30-2012-2508]-76 (metinde: 31435689-125[30-2012-2508]-76) — https://gib.gov.tr/mevzuat/kanun/435/ozelge/28640] (oran tarihçesi: BKK 2009/15725 ve 2012/4116; ayrıntı `damga-harc.md`)
   - Matrahın "KDV hariç, stopaj düşülmeden önceki tutar" olduğu 35082'de yalnız vergi dairesinin düzeltilen IV/1-b görüşünde geçer. GİB yazısı IV/1-a için matrahı ayrıca belirtmez; bu matrah IV/1-a için teyit edilmedi.
   - 35082 bir mükellefe verilmiş özelge değildir. GİB merkezinin, vergi dairesinin IV/1-b görüşünü düzelten yazısıdır. Yalnız Başsavcılığın CMK ödemeleriyle ilgilidir.
   - ⚖️ Bu kesintinin de haksız olduğu görüşü vardır; GİB görüşü yukarıdaki gibidir. Bkz. `uygulama-notlari.md` §14 madde 16a. "Harcırah niteliğindeki yol gideri damga vergisine tabi değildir" görüşü 35082'ye dayandırılamaz; 35082 zorunlu yol giderini açıkça IV/1-a'ya dahil eder.
@@ -333,7 +333,7 @@
   - Kanun işlerinde ve hukuki meselelerde mütalaa vermek baroya kayıtlı avukatlara aittir (Av.K. 35). Serbest avukatın mütalaa ücreti olağan serbest meslek kazancıdır: e-SMM, %20 stopaj, KDV %20 (*çıkarım*: Av.K. 35 ve GVK 65; doğrudan özelge yok).
   - Belirlenmiş alıcıya (ör. banka) verilen mütalaa hukuki danışmanlık sayılırsa alıcı KDV'nin 9/10'unu tevkif eder (§2; KDV GUT I/C-2.1.3.2.2).
   - Mükellefiyeti olmayan birinin bir defalık mütalaası arızi serbest meslek kazancıdır (GVK 82/1-4). Yalnız istisnayı aşan kısım beyan edilir ve beyan edilen kısma isabet eden tevkifat mahsup edilir. Ödeyen tevkifat sorumlusuysa faaliyet arızi olsa da %20 keser. Özelgedeki 21.000 TL (2013) istisnası eskidir; 2026: 350.000 TL (2025: 280.000). [Özelge: 04.04.2014, 38418978-120[82-13/1]-329 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24259]
-  - Akademisyen-avukatın mütalaa geliri telif istisnasına sokulmaz (§9, 21182).
+  - Akademisyen-avukatın danışmanlık niteliğindeki mütalaa geliri telif istisnasından yararlanmaz (§9, 21182).
 
 ## 9. Telif, akademik ve eğitim gelirleri
 - **Telif istisnası (GVK 18):** Eser niteliğindeki kitap, makale ve bilimsel inceleme hasılatı gelir vergisinden istisnadır.
@@ -350,7 +350,7 @@
   - Avukatın ara sıra yazdığı kitap veya makalenin telifi genellikle arızidir. Hizmet akdi olmadan düzenli yazı yazmak gibi bir süreklilik varsa KDV'yi değerlendir (*çıkarım*).
 
   (Dayanak: KDVK 1/1; KDV GUT I/C-2.1.2.2) [Özelge: 16.08.2013, 73903997-130[9-2012 /21]-160 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/21081] [Özelge: 09.10.2024, 84974990-130[KDV/İ-1-2022/80]-576821 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/21071]
-- **Danışmanlık niteliğindeki "makale" istisnaya girmez:** Belirli kişi veya şirketlerin hukuki sorunlarına görüş içeren yazılar istisna kapsamında değildir; %20 kesintiye tabi serbest meslek kazancıdır. Müvekkile yazılan "makale" görünümlü mütalaalar istisnaya sokulmamalıdır. [Özelge: 28.02.2011, B.07.1.GİB.4.34.16.01-GVK 65-147 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/21182]
+- **Danışmanlık niteliğindeki "makale" istisnaya girmez:** Kişi veya şirketlerin hukuki sorunlarına görüş içeren yazılar danışmanlık hizmeti sayılırsa istisna uygulanmaz; gelir %20 kesintiye tabi serbest meslek kazancıdır. Yazının eser niteliği Kültür ve Turizm Bakanlığı yazısıyla belgelenirse istisna, yıllık sınır içinde uygulanır. Müvekkile yazılan "makale" görünümlü mütalaayı istisnaya sokma (ihtiyat, çıkarım). [Özelge: 28.02.2011, B.07.1.GİB.4.34.16.01-GVK 65-147 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/21182]
   - *Dikkat:* 21182, eser niteliğinin Kültür ve Turizm Bakanlığından alınacak yazıyla tevsikini aramıştı; 21156'da da istisna böyle bir yazıya dayanılarak kabul edilmişti. Bu şart somut olaya özgü olabilir; güncel uygulamadaki karşılığını ayrıca teyit et. [Özelge: 11.11.2011, B.07.1.GİB.4.06.16.01-2011-GVK-18-6-985 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/21156]
 - **Ders, seminer ve eğitim ücretleri:** Belge ve vergi, çalışma biçimine göre değişir:
   - Eğitimi alan kuruma hizmet akdiyle bağlıysan gelir ücrettir; ödeyen bordro düzenler.
@@ -426,7 +426,7 @@
 | 19.11.2025 | E-93996897-130-211856 | KDV GUT I/C-2.1.3.4.1'in güncel metni (sınır VUK 232'ye bağlı) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38780 | ✓ |
 | 15.08.2025 | E-64597866-130-1025186 | 2025 VUK 232 sınırı 9.900 TL (577 Sıra No.lu VUK GT) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38981 | ✓ |
 | 02.07.2025 | E-84974990-130[KDV-2/İ/28-2025/75]-365183 | Adli yardımlı davanın ilamlı icrasında icra vekalet ücretinde KDV %10 | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38775 | ✓ |
-| 03.06.2025 | E-62030549-120-700843 | Zoom'da özel ders mük. 20/B istisnasında; defter ve belge zorunluluğu | https://gib.gov.tr/mevzuat/kanun/433/ozelge/38746 | ✓ |
+| 03.06.2025 | E-62030549-120-700843 | Zoom'da özel ders mük. 20/B istisnasında; defter ve belge zorunluluğu yok (başka mesleki veya ticari faaliyet varsa sürer) | https://gib.gov.tr/mevzuat/kanun/433/ozelge/38746 | ✓ |
 | 05.05.2025 | E-84974990-130[KDV-2/İ/9-2025/26]-245593 | Özel hukuka tabi federasyona verilen arabuluculukta KDV tevkifatı yok; I/C-2.1.3.2.13'ün güncel alıcı listesi | https://gib.gov.tr/mevzuat/kanun/436/ozelge/38680 | ✓ |
 | 20.02.2025 | E-84974990-130[KDV3-İ-28-2024/29]-107850 | (Konusu başka) 2025 VUK 232 sınırının 9.900 TL olarak aktarılması | https://gib.gov.tr/mevzuat/kanun/434/ozelge/38527 | ✓ |
 | 09.10.2024 | 84974990-130[KDV/İ-1-2022/80]-576821 | GVK 18 kapsamındaki işlerde KDV; KDV GUT I/C-2.1.2.2 metni | https://gib.gov.tr/mevzuat/kanun/433/ozelge/21071 | ✓ |
@@ -473,7 +473,7 @@
 | 22.10.2013 | 88409335-130[9-ÖZELGE-2013-1-3]-26 | CMK müdafilik ücretinde KDV tevkifatı yok (çelişkili; uygulanmaz) | https://gib.gov.tr/mevzuat/kanun/436/ozelge/30484 | ✓ |
 | 11.10.2013 | 84098128-120.04.06[94-2013/10]-629 | CMK'da makbuzun yanında çalışmayan avukata kullandırılamaması | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23258 | ✓ |
 | 27.09.2013 | 49327596-120[61.GVK.2013.13]-240 | Uzlaştırmacı ücreti: ücret, SMM ve KDV yok, DV IV/1-b | https://gib.gov.tr/mevzuat/kanun/438/ozelge/23418 | ✓ |
-| 22.08.2013 | B.07.1.GİB.4.42.16.01-125[30-2012-2508]-76 | (Konusu başka) DV IV/1-a oranı: 2010'dan binde 8,25, 2013'ten binde 9,48; resmi dairenin istihkaktan kesintisi | https://gib.gov.tr/mevzuat/kanun/435/ozelge/28640 | ✓ |
+| 22.08.2013 | B.07.1.GİB.4.42.16.01-125[30-2012-2508]-76 (metinde: 31435689-125[30-2012-2508]-76) | (Konusu başka) DV IV/1-a oranı: 2010'dan binde 8,25, 2013'ten binde 9,48; resmi dairenin istihkaktan kesintisi | https://gib.gov.tr/mevzuat/kanun/435/ozelge/28640 | ✓ |
 | 21.08.2013 | 38418978-120[61-13/19]-887 | Taraf için uzman mütalaası ile bilirkişilik ayrımı | https://gib.gov.tr/mevzuat/kanun/433/ozelge/23264 | ✓ |
 | 16.08.2013 | 73903997-130[9-2012 /21]-160 | Telif ücretinde KDV: arızi ise yok, mutat ise var; sorumlu sıfatıyla beyan şartları | https://gib.gov.tr/mevzuat/kanun/436/ozelge/21081 | ✓ |
 | 19.07.2013 | 62030549-120[94-2013/162]-1063 | Bilirkişilikte ayrı vezne ayrı işveren; kira stopajı | https://gib.gov.tr/mevzuat/kanun/433/ozelge/24487 | ✓ |

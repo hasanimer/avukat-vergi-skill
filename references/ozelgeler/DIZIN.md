@@ -185,7 +185,7 @@ Bu dizin avukatlık faaliyetiyle ilgili GİB özelgelerini listeler: "avukat" ar
 | 2010-04-22 | [23671](https://gib.gov.tr/mevzuat/kanun/433/ozelge/23671) | Serbest meslek erbabının kredi kullanarak aldığı işyeri için ödediği faizlerin gayrimenkulün aktife alındığı hesap dönemi sonuna kadar olan  | yuksek | muhtemelen_guncel |
 | 2005-03-15 | [37843](https://gib.gov.tr/mevzuat/kanun/433/ozelge/37843) | Mesleğin ifası için alınan eğitim hizmeti (diksiyon kursu) için yapılan ödemelerin, serbest meslek kazancının tespitinde gider olarak indiri | yuksek | muhtemelen_guncel |
 
-## kdv (69)
+## kdv (72)
 
 | Tarih | ID | Konu | İlgililik | Güncellik |
 |---|---|---|---|---|
@@ -237,12 +237,15 @@ Bu dizin avukatlık faaliyetiyle ilgili GİB özelgelerini listeler: "avukat" ar
 | 2016-05-24 | [29135](https://gib.gov.tr/mevzuat/kanun/436/ozelge/29135) | Fikri ve sınai hakların korunması amacıyla yurtdışındaki firmaya verilen danışmanlık hizmetinin hizmet ihracı kapsamında değerlendirilip değ | yuksek | muhtemelen_guncel |
 | 2015-09-15 | [33493](https://gib.gov.tr/mevzuat/kanun/444/ozelge/33493) | Tam tasdik raporu bulunmayan mükellefin YMM tasdik raporuna istinaden alabileceği KDV iadesi hk. | orta | eskimis_olabilir |
 | 2015-06-18 | [29183](https://gib.gov.tr/mevzuat/kanun/436/ozelge/29183) | Finansal kiralama şirketine tahakkuk eden dava giderlerinin kiracı firmaya yansıtılması | orta | muhtemelen_guncel |
+| 2015-04-06 | [29197](https://gib.gov.tr/mevzuat/kanun/436/ozelge/29197) | SGK'na olan borcun KDV iade alacağı ile mahsuben ödenip ödenemeyeceği hk. | orta | eskimis_olabilir |
 | 2014-10-17 | [25873](https://gib.gov.tr/mevzuat/kanun/434/ozelge/25873) | Yurt içinde ve yurt dışında marka müracaatlarına aracılık edilmesi işleminde belge düzeni ve vergilendirme hk. | orta | muhtemelen_guncel |
 | 2014-09-29 | [23145](https://gib.gov.tr/mevzuat/kanun/436/ozelge/23145) | İnşaat projelerinde proje yönetim, kalite kontrol ve denetim hizmetleri sunan firmada tevkifat uygulaması. | orta | muhtemelen_guncel |
 | 2014-07-10 | [30427](https://gib.gov.tr/mevzuat/kanun/436/ozelge/30427) | TÜİK'e fatura edilen konaklama bedeli üzerinden tevkifat yapılıp yapılmayacağı ve yapılacaksa tevkifat oranı hk. | orta | eskimis_olabilir |
 | 2014-05-26 | [23509](https://gib.gov.tr/mevzuat/kanun/436/ozelge/23509) | Bitlis Barasu Başkanlığının geliştirmiş olduğu proje için Yurt Dışından aynı konu üzerinde çalışmalar yapan kurum tarafından Yapılan Hibe va | yuksek | eskimis_olabilir |
+| 2014-04-08 | [30460](https://gib.gov.tr/mevzuat/kanun/436/ozelge/30460) | Tevkifattan doğan iade alacağının yargı harçlarına mahsubu | orta | eskimis_olabilir |
 | 2013-10-25 | [30482](https://gib.gov.tr/mevzuat/kanun/436/ozelge/30482) | Yurt dışındaki firma tarafından grup firmasının hukuk bürosuna olan borçları karşılığı yaptığı ödemelerden tevkifat yapılıp yapılmayacağı hk | yuksek | eskimis_olabilir |
 | 2013-10-22 | [30484](https://gib.gov.tr/mevzuat/kanun/436/ozelge/30484) | Zorunlu görevlendirmelerde ödenen müdafilik ücretinde KDV tevkifatı hk. | yuksek | eskimis_olabilir |
+| 2013-09-02 | [30497](https://gib.gov.tr/mevzuat/kanun/436/ozelge/30497) | Kısmi KDV tevkifat uygulamasından kaynaklanan iade alacaklarının Bağkur prim borçlarına mahsubu | orta | eskimis_olabilir |
 | 2013-08-15 | [23663](https://gib.gov.tr/mevzuat/kanun/434/ozelge/23663) | Yurtdışı avukatlık hizmetlerinde belge düzeni hk. | yuksek | muhtemelen_guncel |
 | 2013-08-15 | [24439](https://gib.gov.tr/mevzuat/kanun/436/ozelge/24439) | Yurt dışı mukimi firmadan alınan avukatlık hizmeti karşılığında ödenen bedel üzerinden tevkifat yapılıp yapılmayacağı. | yuksek | muhtemelen_guncel |
 | 2013-05-20 | [32039](https://gib.gov.tr/mevzuat/kanun/436/ozelge/32039) | Serbest meslek erbabının şehir içi ulaşımda kullandığı kentkart dolum bedellerine isabet eden KDV'ni indirim konusu yapıp yapamayacağı hk. | orta | muhtemelen_guncel |
@@ -302,11 +305,13 @@ Bu dizin avukatlık faaliyetiyle ilgili GİB özelgelerini listeler: "avukat" ar
 | 2010-03-25 | [24262](https://gib.gov.tr/mevzuat/kanun/433/ozelge/24262) | Avukatlık faaliyetinin sona ermesi ve mükellefiyetin kapatıldığı, avukatlık yaptığı sırada açılan ve henüz sonuçlanmayan davalarla ilgili ol | yuksek | muhtemelen_guncel |
 | 2002-01-24 | [24657](https://gib.gov.tr/mevzuat/kanun/433/ozelge/24657) | Serbest bölgede faaliyet gösteren gerçek veya tüzel kişilere sunulan hukuk danışmanlığı ve avukatlık hizmeti karşılığında elde edilen geliri | orta | eskimis_olabilir |
 
-## smm-belge-duzeni (47)
+## smm-belge-duzeni (51)
 
 | Tarih | ID | Konu | İlgililik | Güncellik |
 |---|---|---|---|---|
 | 2025-06-27 | [38672](https://gib.gov.tr/mevzuat/kanun/434/ozelge/38672) | Serbest Meslek Erbabının e-Fatura Uygulamasına Geçme Zorunluluğu Hakkında | yuksek | guncel |
+| 2024-05-07 | [38584](https://gib.gov.tr/mevzuat/kanun/436/ozelge/38584) | Ot Tesliminin 13/ı Maddesi Kapsamında Değerlendirilmesi Hk. | orta | muhtemelen_guncel |
+| 2023-11-10 | [22466](https://gib.gov.tr/mevzuat/kanun/435/ozelge/22466) | Tamir ve bakım hizmeti verilen makinenin arıza yapması nedeniyle, önceki dönemde tahsil edilen bedelin iadesi için iade faturası düzenlenip  | orta | guncel |
 | 2023-07-04 | [26485](https://gib.gov.tr/mevzuat/kanun/434/ozelge/26485) | Hatalı Düzenlenen Temel E-Faturanın Düzeltilmesinin Mümkün Olup Olmadığı Hk. | orta | muhtemelen_guncel |
 | 2023-03-10 | [23502](https://gib.gov.tr/mevzuat/kanun/436/ozelge/23502) | Serbest Meslek Faaliyetinde Envantere Kayıtlı Demirbaş Satışı | yuksek | guncel |
 | 2022-03-22 | [24937](https://gib.gov.tr/mevzuat/kanun/436/ozelge/24937) | Elektrik Dağıtım Şirketi Tarafından Yapılan Fatura Düzeltmeleri Nedeniyle KDV'nin | orta | muhtemelen_guncel |
@@ -314,12 +319,14 @@ Bu dizin avukatlık faaliyetiyle ilgili GİB özelgelerini listeler: "avukat" ar
 | 2020-11-20 | [26369](https://gib.gov.tr/mevzuat/kanun/434/ozelge/26369) | EFT-POS özellikli yeni nesil ödeme kaydedici cihazın POS kısmının mükellefin ticari kazancı ve serbest meslek kazancı için aynı anda kullanı | orta | guncel |
 | 2020-03-26 | [36676](https://gib.gov.tr/mevzuat/kanun/434/ozelge/36676) | Ana şirketle sözleşme yapılmak suretiyle iştiraklerin mali müşavirliğinin yapılıp yapılamayacağı, serbest meslek makbuzunun her bir iştirak… | orta | guncel |
 | 2020-01-07 | [25805](https://gib.gov.tr/mevzuat/kanun/434/ozelge/25805) | Serbest meslek erbabının envanterine kayıtlı aracın satışında, kazanca eklenecek tutar, KDV ve hangi bedel üzerinden serbest meslek makbuzu  | yuksek | muhtemelen_guncel |
+| 2020-01-06 | [26494](https://gib.gov.tr/mevzuat/kanun/434/ozelge/26494) | Vergi mükellefi olmayana yanlış/hatalı düzenlenen e-arşiv faturaya ilişkin kayıtların düzeltilmesini teminen alıcı adına gider pusulası düze | orta | eskimis_olabilir |
 | 2019-11-19 | [23202](https://gib.gov.tr/mevzuat/kanun/433/ozelge/23202) | Serbest meslek erbabına ödenen tazminatın vergilendirilmesi | yuksek | muhtemelen_guncel |
 | 2019-09-12 | [23555](https://gib.gov.tr/mevzuat/kanun/433/ozelge/23555) | Avukat tarafından icra takibindeki dosyalara ilişkin olarak yapılan tebligat masraflarının vergilendirilmesi ve belge düzeni hk. | yuksek | muhtemelen_guncel |
 | 2019-01-10 | [23560](https://gib.gov.tr/mevzuat/kanun/433/ozelge/23560) | Ücret alınmayan ameliyatlarda serbest meslek makbuzu düzenlenip düzenlenemeyeceği | yuksek | guncel |
 | 2018-12-28 | [26372](https://gib.gov.tr/mevzuat/kanun/434/ozelge/26372) | Avukatın diğer bir avukata iş vermesinde oluşacak gelirde belge düzeni. | yuksek | muhtemelen_guncel |
 | 2018-10-05 | [26374](https://gib.gov.tr/mevzuat/kanun/434/ozelge/26374) | Fizyoterapi faaliyetine ilişkin olarak tutulması gereken defter türü ve ÖKC kullanma zorunluluğu hk. | orta | muhtemelen_guncel |
 | 2018-01-26 | [23562](https://gib.gov.tr/mevzuat/kanun/433/ozelge/23562) | Serbest meslek erbabına yapılan ödemelerin Gelir Vergisi, Vergi Usul ve KDV Kanunu karşısındaki durumu. | orta | muhtemelen_guncel |
+| 2017-12-29 | [25587](https://gib.gov.tr/mevzuat/kanun/434/ozelge/25587) | Mal alımlarına ilişkin olarak imzalanan sözleşmenin feshinden dolayı teslim alınamayan mallar için iade amaçlı düzenlenecek  fatura hk. | orta | muhtemelen_guncel |
 | 2017-08-07 | [26375](https://gib.gov.tr/mevzuat/kanun/434/ozelge/26375) | Serbest meslek makbuzunda olması gereken imzanın matbu olarak makbuza basılmasının mümkün olup olmadığı. | yuksek | eskimis_olabilir |
 | 2017-03-29 | [23649](https://gib.gov.tr/mevzuat/kanun/434/ozelge/23649) | Avukatlık ücretinin davayı kazanma şartına bağlandığı durumda ücretin geri iadesinin gerekmesi halinde vergilendirme ve belge düzeninin ne ş | yuksek | muhtemelen_guncel |
 | 2016-11-03 | [23575](https://gib.gov.tr/mevzuat/kanun/433/ozelge/23575) | Mükellefin gayri faal olması nedeniyle sözleşmeli avukatına yapılacak olan vekalet ücretinin vergilendirilmesi hk. | yuksek | muhtemelen_guncel |

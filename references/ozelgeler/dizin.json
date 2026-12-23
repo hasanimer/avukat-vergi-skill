@@ -84,7 +84,7 @@
   "ilgililik": "yuksek",
   "kategori": "ek-faaliyetler",
   "alt_konu": "online danışmanlık ve mük. 20/B",
-  "hukum": "Platform üzerinden online verilen mesleki danışmanlık mük. 20/B istisnasına girmez; serbest meslek kazancıdır.",
+  "hukum": "Instagram ve Armut gibi platformlar üzerinden online verilen psikolojik danışmanlık mük. 20/B istisnasına girmez; serbest meslek kazancıdır.",
   "guncellik": "guncel",
   "guncellik_notu": "Özelge psikolojik danışmanlık içindir; online hukuki danışmanlık için çıkarımdır.",
   "kaynak": "ek-arama"
@@ -309,7 +309,7 @@
   "ilgililik": "orta",
   "kategori": "mukellefiyet-istisna",
   "alt_konu": "Çevrimiçi özel ders gelirinde GVK mük. 20/B istisnası",
-  "hukum": "Zoom üzerinden birebir Almanca dersi veren gerçek kişiye verilmiştir. Bu derslerden elde edilen gelir, kanun ve tebliğdeki şartların tamamı sağlanırsa GVK mük. 20/B istisnasından yararlanır. İstisna kapsamındaki faaliyet için defter tasdiki, defter tutma ve belge düzenleme zorunluluğu yoktur.",
+  "hukum": "Zoom üzerinden birebir Almanca dersi veren gerçek kişiye verilmiştir. Bu derslerden elde edilen gelir, kanun ve tebliğdeki şartların tamamı sağlanırsa GVK mük. 20/B istisnasından yararlanır. Yalnız istisna kapsamında faaliyeti olanın defter tasdiki, defter tutma ve belge düzenleme zorunluluğu yoktur. Başka ticari, zirai veya serbest meslek faaliyeti varsa bu zorunluluklar sürer ve istisna kapsamındaki hasılat ile gider ayrı izlenir (318 Seri No.lu GVGT md. 6/3-4).",
   "guncellik": "guncel",
   "guncellik_notu": "3.000.000 TL'lik üst sınır 2024'e aittir (GVK 103 dördüncü dilim; 2026: 5.300.000 TL). Avukatın çevrimiçi hukuki danışmanlığı için emsal değildir; özelge eğitim hizmetine ilişkindir.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -414,7 +414,7 @@
   "ilgililik": "orta",
   "kategori": "kdv",
   "alt_konu": "Yurt dışından alınan internet sitesi hizmetinde sorumlu sıfatıyla KDV ve ÇVÖA",
-  "hukum": "Seyahat acentesine verilmiştir. Yurt dışındaki firmadan alınan internet sitesi yapım, bakım ve tasarım hizmetinden Türkiye'de yararlanıldığından KDV 2 No.lu beyannameyle beyan edilip ödenir ve aynı dönemin 1 No.lu beyannamesinde indirilebilir. Hizmet bedeli gider yazılabilir; Fransa mukimi firmanın Türkiye'ye gelmeden Fransa'da icra ettiği hizmetin gelirini vergileme hakkı, mukimlik belgesi ibrazı şartıyla Fransa'nındır.",
+  "hukum": "Seyahat acentesine verilmiştir. Yurt dışındaki firmadan alınan internet sitesi yapım, bakım ve tasarım hizmetinden Türkiye'de yararlanıldığından KDV 2 No.lu beyannameyle beyan edilip ödenir ve aynı dönemin 1 No.lu beyannamesinde indirilebilir. Hizmet bedeli gider yazılabilir. İç mevzuat yönünden bedel yabancı firmanın ticari kazancı sayıldığından ödemeden vergi kesintisi yapılmaz. ÇVÖA yönünden, Fransa mukimi firmanın Türkiye'ye gelmeden Fransa'da icra ettiği hizmetin gelirini vergileme hakkı, mukimlik belgesi ibrazı şartıyla Fransa'nındır; belge verilmezse iç mevzuat uygulanır.",
   "guncellik": "guncel",
   "guncellik_notu": "Sorumlu sıfatıyla beyan edilen KDV'nin indirimi Ocak 2024'ten itibaren ödeme şartına bağlıdır (KDVK 29/1-ç; metinde ayrıca açıklanmaz).",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -555,6 +555,21 @@
   "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
+  "id": 38584,
+  "tarih": "2024-05-07",
+  "no": "27575268-105[242-2024-26]-246936",
+  "kanun": "3065",
+  "baslik": "Ot Tesliminin 13/ı Maddesi Kapsamında Değerlendirilmesi Hk.",
+  "link": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/38584",
+  "ilgililik": "orta",
+  "kategori": "smm-belge-duzeni",
+  "alt_konu": "Hatalı e-Arşiv Faturanın iptali ve süresinden sonra itiraz",
+  "hukum": "Hayvan yemi satan mükellefe verilmiştir. Hatalı e-Arşiv Fatura 8 gün içinde iptal edilir; alıcı nihai tüketiciyse satıcının iptal talebi yeterlidir, alıcının onayı aranmaz. Portala bildirim süresi geçse de taraflar anlaşırsa alıcı harici yollardan biriyle itiraz edebilir; itiraz belgeleriyle vergi dairesine bildirilir ve kayıt ters kayıtla çıkarılabilir. Hayvan yemi olarak satılacak ot alımı KDV'den istisnadır.",
+  "guncellik": "muhtemelen_guncel",
+  "guncellik_notu": "Metindeki \"20 nci gün\" itiraz bildirimi süresi bugün 15'idir (GİB kılavuzu V1.1).",
+  "kaynak": "referanslarda atıf yapılan özelge"
+ },
+ {
   "id": 30154,
   "tarih": "2024-05-06",
   "no": "E-97726449-130-79529",
@@ -594,7 +609,7 @@
   "ilgililik": "orta",
   "kategori": "giderler",
   "alt_konu": "Motosiklet ve ticari araç giderlerinde binek kısıtlaması",
-  "hukum": "Talep eden kurye şirketidir. 87.03 pozisyonuna girmeyen araç ile motosikletin giderleri kısıtlama olmadan indirilir; 87.03'teki araçlarda sınır %70'tir. Gideri kabul edilen kısma isabet eden KDV indirilir.",
+  "hukum": "Talep eden kurye şirketidir. 87.03 pozisyonuna girmeyen araç ile işletmeye dahil edilip işte kullanılan motosikletin giderleri kısıtlama olmadan indirilir; 87.03'teki araçlarda sınır %70'tir. Gideri kabul edilen kısma isabet eden KDV indirilir.",
   "guncellik": "guncel",
   "guncellik_notu": "",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -688,6 +703,21 @@
   "guncellik": "guncel",
   "guncellik_notu": "2023 tarihli. Belge e-SMM olarak düzenlenir.",
   "kaynak": "avukat"
+ },
+ {
+  "id": 22466,
+  "tarih": "2023-11-10",
+  "no": "62030549-125[6-2018/497]-1268769",
+  "kanun": "5520",
+  "baslik": "Tamir ve bakım hizmeti verilen makinenin arıza yapması nedeniyle, önceki dönemde tahsil edilen bedelin iadesi için iade faturası düzenlenip düzenlenemeyeceği",
+  "link": "https://gib.gov.tr/mevzuat/kanun/435/ozelge/22466",
+  "ilgililik": "orta",
+  "kategori": "smm-belge-duzeni",
+  "alt_konu": "Tamamlanmış hizmette bedel iadesi ve iade faturası",
+  "hukum": "Makine bakım-onarım şirketine verilmiştir. Hizmet tamamlandıktan sonra iadesi mümkün olmadığından müşteri iade faturası düzenleyemez; geri ödenen bedel ödendiği yılda gider yazılabilir. Hizmet kısmen verilmiş veya sözleşmedeki nitelikte değilse alıcı, önceki faturaya atıf yapan ve açıklama içeren bir düzeltme faturası düzenleyebilir.",
+  "guncellik": "guncel",
+  "guncellik_notu": "Fatura düzenleyen kurumlar vergisi mükellefine verildi; e-SMM için kıyastır.",
+  "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
   "id": 23711,
@@ -806,7 +836,7 @@
   "alt_konu": "Belirlenmiş alıcı olmayan vakfın aldığı hizmetlerde tevkifat bulunmaması",
   "hukum": "Ticaret borsasının kurduğu vakfa verilmiştir. KDV mükellefi olmayan ve borsa ile ortaklık ilişkisi bulunmadığı için belirlenmiş alıcı da sayılmayan vakfın aldığı bakım, inşaat, mimarlık ve danışmanlık hizmetlerinde KDV tevkifat yükümlülüğü yoktur.",
   "guncellik": "muhtemelen_guncel",
-  "guncellik_notu": "Tebliğ alıntısı (I/C-2.1.1.1): genel bütçeli idareler tevkif ettikleri KDV için 2 No.lu beyanname vermez.",
+  "guncellik_notu": "Tebliğ alıntısı (I/C-2.1.1.1): genel bütçeli idareler tevkif ettikleri KDV için 2 No.lu beyanname vermez; bedel genel bütçe ödenekleri dışındaki bir kaynaktan karşılanırsa 2 No.lu beyanname verilir.",
   "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
@@ -999,7 +1029,7 @@
   "ilgililik": "orta",
   "kategori": "kdv",
   "alt_konu": "İkinci el araç satışında özel matrah ve %1 oran",
-  "hukum": "Yetki belgeli ikinci el araç satıcısına verilmiştir. KDV mükellefi olmayanlardan alınan araçların 01.04.2022'den itibaren özel matrahla satışında genel oran (%18) uygulanır. Başka bir satıcıdan özel matrahla alınan 87.03 pozisyonundaki kullanılmış binek otomobil satılırken satış bedelinin tamamı üzerinden %1 KDV hesaplanır.",
+  "hukum": "Yetki belgeli ikinci el araç satıcısına verilmiştir. KDV mükellefi olmayanlardan (mükelleften istisna kapsamında yapılan alımlar dahil) alınıp vasfında esaslı değişiklik yapılmadan satılan araçların 01.04.2022'den itibaren özel matrahla satışında, aracın satın alma tarihine bakılmaksızın genel oran (%18) uygulanır. Başka bir satıcıdan özel matrahla alınan 87.03 pozisyonundaki kullanılmış binek otomobil satılırken satış bedelinin tamamı üzerinden %1 KDV hesaplanır.",
   "guncellik": "eskimis_olabilir",
   "guncellik_notu": "Metindeki %18 oranı eskidir. Genel KDV oranı 10.07.2023'ten itibaren %18 değil %20'dir. Özel matrah yalnız ikinci el araç ticareti yapan mükelleflere özgüdür.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -1329,7 +1359,7 @@
   "ilgililik": "orta",
   "kategori": "mukellefiyet-istisna",
   "alt_konu": "Serbest meslek yapan adi ortaklığın vergilendirilmesi ve belge düzeni",
-  "hukum": "Talep edenler psikolojik danışmanlık yapan iki ortaktır. Ortaklardan birinin mesleki yeterliliği olmaması faaliyetin serbest meslek niteliğini değiştirmez; ortaklar paylarına düşen kazancı ayrı ayrı beyan eder, KDV ve stopaj mükellefiyeti ortaklık adına kurulur. Ortaklık serbest meslek kazanç defteri tutar, SMM düzenler.",
+  "hukum": "Talep eden, psikolojik danışmanlık veren iki ortaklı adi ortaklıktır; ortaklardan biri psikolog, diğeri yalnız yönetim ve idarede görevlidir. Aralarında ücret ilişkisi bulunmaması kaydıyla, ikinci ortağın mesleki yeterlilik belgesinin olmaması faaliyetin serbest meslek niteliğini değiştirmez. Ortaklar paylarına düşen kazancı ayrı ayrı beyan eder, KDV ve stopaj mükellefiyeti ortaklık adına kurulur. Ortaklık serbest meslek kazanç defteri tutar, SMM düzenler.",
   "guncellik": "guncel",
   "guncellik_notu": "",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -1464,7 +1494,7 @@
   "ilgililik": "orta",
   "kategori": "kdv",
   "alt_konu": "Kanunla kurulan kamu kurumuna verilen hizmette 5/10 tevkifat (KDV GUT I/C-2.1.3.2.13)",
-  "hukum": "Taşıma işi yapan adi ortaklığa verilmiştir. PTT A.Ş. 'kanunla kurulan kamu kurum ve kuruluşu' sayıldığından, ortaklığın PTT'ye düzenlediği faturada toplam bedel üzerinden 5/10 KDV tevkifatı uygulanır. 2/10 taşımacılık tevkifatı yalnız işi fiilen yapan nakliyecilerin kooperatiflere düzenlediği faturada yapılır; kooperatiflerin ortaklığa düzenlediği faturada tevkifat yoktur.",
+  "hukum": "PTT A.Ş.'nin alt yüklenicisi olan, iki kooperatifin ortağı olduğu adi ortaklığa verilmiştir; taşıma işini ortaklık değil, kooperatiflerin üyesi nakliyeciler fiilen yapar. PTT A.Ş. 'kanunla kurulan kamu kurum ve kuruluşu' sayıldığından, ortaklığın PTT'ye düzenlediği faturada toplam bedel üzerinden 5/10 KDV tevkifatı uygulanır. 2/10 taşımacılık tevkifatı yalnız işi fiilen yapan nakliyecilerin kooperatiflere düzenlediği faturada yapılır; kooperatiflerin ortaklığa düzenlediği faturada tevkifat yoktur.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "5/10 alıcı listesine KİT'ler 01.03.2024'te eklendi; tevkifat tutar sınırı da aynı tarihte VUK 232 sınırına bağlandı.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -1839,7 +1869,7 @@
   "ilgililik": "yuksek",
   "kategori": "giderler",
   "alt_konu": "İkinci araç ve dış giyim harcamaları",
-  "hukum": "Talep eden noterdir. Takım elbise, gömlek, kravat ve ayakkabı münhasıran işe mahsus olmadığından gider yazılamaz; çalışan giyimi ücret olarak vergilenip gider yazılır. İşle mütenasip olmak kaydıyla işte kullanılan araçların amortismanı tavanlarla, cari giderleri en fazla %70 ile indirilir.",
+  "hukum": "Talep eden noterdir. Takım elbise, gömlek, kravat ve ayakkabı münhasıran işe mahsus olmadığından gider yazılamaz; çalışan giyimi ücret olarak vergilenip gider yazılır. İşle mütenasip olmak kaydıyla işte kullanılan araçlardan 07/12/2019'dan sonra envantere alınanların amortismanı tavanlarla, 01/01/2020'den sonraki cari giderler en fazla %70 ile indirilir; 07/12/2019'dan önce envantere alınan araçların amortismanı ile 01/01/2020'den önceki cari giderlerin tamamı indirilir.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "160.000/300.000 TL 2020 tutarlarıdır (2026: 1.380.000/2.600.000 TL).",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -2280,6 +2310,21 @@
   "kaynak": "avukat"
  },
  {
+  "id": 26494,
+  "tarih": "2020-01-06",
+  "no": "51421814-130[35-2017/3]-1026",
+  "kanun": "213",
+  "baslik": "Vergi mükellefi olmayana yanlış/hatalı düzenlenen e-arşiv faturaya ilişkin kayıtların düzeltilmesini teminen alıcı adına gider pusulası düzenlenip düzenlenemeyeceği hk.",
+  "link": "https://gib.gov.tr/mevzuat/kanun/434/ozelge/26494",
+  "ilgililik": "orta",
+  "kategori": "smm-belge-duzeni",
+  "alt_konu": "Gerçekleşmeyen işlemde iade faturası ve gider pusulası",
+  "hukum": "Hosting ve sunucu yayın hizmeti veren firmaya verilmiştir. e-Arşiv Fatura sonradan değiştirilemez. İşlem gerçekleşmezse alıcı mükellefse alıcı iade faturası, mükellef değilse satıcı gider pusulası düzenler; belgede ayrıca gösterilen KDV indirim konusu yapılarak düzeltilir.",
+  "guncellik": "eskimis_olabilir",
+  "guncellik_notu": "İptale ilişkin açıklamalar 2021'den önceki düzene aittir; bugün iptal 8 gün içindedir (509 Sıra No.lu VUK GT V.10). İade belgesine ilişkin kısım kullanılabilir.",
+  "kaynak": "referanslarda atıf yapılan özelge"
+ },
+ {
   "id": 34347,
   "tarih": "2019-12-26",
   "no": "B.07.1.GİB.4.06.17.02-155[2455]-472115",
@@ -2593,6 +2638,21 @@
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "SMM artık e-SMM olarak düzenleniyor (509 Sıra No.lu VUK GT, 2020). KDV %20. Tevkifat sınırı değişti.",
   "kaynak": "ek-arama"
+ },
+ {
+  "id": 25587,
+  "tarih": "2017-12-29",
+  "no": "B.07.1.GİB.4.16.17.02-105[VUK.ÖZLG-16-41]-148185",
+  "kanun": "213",
+  "baslik": "Mal alımlarına ilişkin olarak imzalanan sözleşmenin feshinden dolayı teslim alınamayan mallar için iade amaçlı düzenlenecek  fatura hk.",
+  "link": "https://gib.gov.tr/mevzuat/kanun/434/ozelge/25587",
+  "ilgililik": "orta",
+  "kategori": "smm-belge-duzeni",
+  "alt_konu": "Sözleşmenin feshinde düzeltme faturası",
+  "hukum": "Mal alan mükellefe verilmiştir. Sözleşme ihtilaf nedeniyle bozulunca teslim alınamayan mallar için düzeltme faturası düzenlenir; faturada tutar ve KDV ayrı ayrı gösterilir ve düzeltme amaçlı olduğu yazılır.",
+  "guncellik": "muhtemelen_guncel",
+  "guncellik_notu": "Mal alımına ilişkindir; hizmet ve e-SMM için kıyastır.",
+  "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
   "id": 30328,
@@ -2934,7 +2994,7 @@
   "ilgililik": "orta",
   "kategori": "giderler",
   "alt_konu": "perakende satış fişi",
-  "hukum": "Fatura düzenleme sınırını aşmayan kırtasiye, mutfak ve temizlik alımlarında perakende satış veya yazar kasa fişi gider belgesi olur.",
+  "hukum": "Yalnız iş yerinde kullanıp tüketmek için alınan ve bedeli fatura düzenleme sınırını aşmayan kırtasiye, büro, mutfak ve temizlik malzemesi ile gıdada perakende satış veya yazar kasa fişi gider belgesi olur. Bunların dışında kalan alış ve giderler fişle belgelenemez.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "Güncel fatura sınırı ayrıca kontrol edilir.",
   "kaynak": "ek-arama"
@@ -3270,6 +3330,21 @@
   "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
+  "id": 29197,
+  "tarih": "2015-04-06",
+  "no": "25947440-130-7",
+  "kanun": "3065",
+  "baslik": "SGK'na olan borcun KDV iade alacağı ile mahsuben ödenip ödenemeyeceği hk.",
+  "link": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/29197",
+  "ilgililik": "orta",
+  "kategori": "kdv",
+  "alt_konu": "KDV iadesinin 4/b prim borcuna mahsubu",
+  "hukum": "İhraç kaydıyla satış yapan mükellefe verilmiştir. KDV iade alacağının, çiftçilerden kesilen Bağ-Kur (4/b) primi borcuna mahsubu mümkün değildir.",
+  "guncellik": "eskimis_olabilir",
+  "guncellik_notu": "Dayandığı İşveren Uygulama Tebliği 07.01.2022'de kaldırıldı (RG 31712). İade ihraç kaydıyla satıştan doğmaktadır.",
+  "kaynak": "referanslarda atıf yapılan özelge"
+ },
+ {
   "id": 20776,
   "tarih": "2015-02-16",
   "no": "11395140-105[236-2015/VUK-1/18096-260",
@@ -3444,7 +3519,7 @@
   "ilgililik": "orta",
   "kategori": "kdv",
   "alt_konu": "5018 s.K. kapsamındaki idareye verilen hizmette 5/10 tevkifat; yansıtılan konaklama bedeli",
-  "hukum": "Araç kiralama firmasına verilmiştir. 5018 sayılı Kanuna ekli (I) sayılı cetveldeki TÜİK'e verilen hizmetler 5/10 KDV tevkifatına tabidir. Sözleşme bedeline dahil olup idareye fatura edilen konaklama ücreti indirimli orana değil genel orana tabidir ve 5/10 tevkifata girer.",
+  "hukum": "Araç kiralama firmasına verilmiştir. 5018 sayılı Kanuna ekli cetvellerdeki idarelere (olayda (I) sayılı cetveldeki TÜİK) verilen ve Tebliğde ayrıca belirtilmeyen diğer hizmetler 5/10 KDV tevkifatına tabidir. Sözleşme bedeline dahil olup idareye fatura edilen konaklama ücreti indirimli orana değil genel orana tabidir ve 5/10 tevkifata girer.",
   "guncellik": "eskimis_olabilir",
   "guncellik_notu": "Metindeki %18 ve %8 oranları eskidir (10.07.2023'ten itibaren %20 ve %10). Alıcı listesi sonradan genişledi (01.03.2021 ve 01.07.2021; KİT'ler 01.03.2024). Tutar sınırı artık VUK 232'ye bağlıdır.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -3549,7 +3624,7 @@
   "ilgililik": "orta",
   "kategori": "giderler",
   "alt_konu": "İlama bağlı gecikme faizi, icra inkar tazminatı, yargı harcı ve dava masrafının gider yazılması",
-  "hukum": "Şirkete verilmiştir. Mahkeme kararına istinaden ödenen gecikme faizi, icra inkar tazminatı, yargı harcı ve diğer dava masrafları işle ilgili olmak, ilama bağlı bulunmak ve kurumun kendisinin, yöneticilerinin ve çalışanlarının kusurundan doğmamak şartıyla fiilen ödendikleri tarih itibarıyla gider yazılabilir.",
+  "hukum": "Şirkete verilmiştir. Mahkeme kararına istinaden ödenen gecikme faizi, icra inkar tazminatı, yargı harcı ve diğer dava masrafları işle ilgili olmak, ilama bağlı bulunmak ve kurumun kendisinin, yöneticilerinin ve çalışanlarının (genel açıklamaya göre ortaklarının da) kusurundan doğmamak şartıyla fiilen ödendikleri tarih itibarıyla gider yazılabilir.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "KVK 11/1-g 'suçlarından' der; özelge 'kusurlarından' ifadesini kullanır. Bu genişletme tartışmalıdır.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -3609,7 +3684,7 @@
   "ilgililik": "orta",
   "kategori": "mukellefiyet-istisna",
   "alt_konu": "Almanya mukiminin Türkiye'de icra ettiği serbest meslek; TR-Almanya ÇVÖA md. 14",
-  "hukum": "Talep eden Almanya mukimi mühendistir. Belli iş için altı aydan fazla kalsa da Türkiye'de yerleşmiş sayılmaz; Türkiye'de icra ettiği işin kazancı dar mükellef olarak Türkiye'de vergilenir. Türkiye'de tevkifat yapılmışsa beyanname verilmez, kesinti yalnız Almanya'da yapılmışsa Türkiye'de beyan gerekir.",
+  "hukum": "Talep eden Almanya mukimi mühendistir. Belli iş için altı aydan fazla kalsa da Türkiye'de yerleşmiş sayılmaz. Türkiye'de icra ettiği işin kazancı, ÇVÖA md. 14'ün verdiği yetkiyle (Türkiye'de sürekli kullanabileceği sabit yer veya 12 aylık kesintisiz dönemde toplam 183 gün ya da daha uzun kalış) dar mükellef olarak Türkiye'de vergilenir. Türkiye'de tevkifat yapılmışsa beyanname verilmez, kesinti yalnız Almanya'da yapılmışsa Türkiye'de beyan gerekir.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "Dayandığı ÇVÖA RG 24.01.2012'de yayımlandı, 01.01.2011'den itibaren uygulanır.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -3628,6 +3703,21 @@
   "guncellik": "eskimis_olabilir",
   "guncellik_notu": "2014 tarihli. Tevkifat yükümlüsü ve SMM'nin borçlu adına düzenlenmesi GVK 94/3 ve 311 Seri No.lu GVGT ile netleştirildi. Avukatlar arası ödemede SMM düzenleme mantığı hâlâ geçerli. e-SMM zorunlu.",
   "kaynak": "avukat"
+ },
+ {
+  "id": 30460,
+  "tarih": "2014-04-08",
+  "no": "93767041-130[9-2013/118]-36",
+  "kanun": "3065",
+  "baslik": "Tevkifattan doğan iade alacağının yargı harçlarına mahsubu",
+  "link": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/30460",
+  "ilgililik": "orta",
+  "kategori": "kdv",
+  "alt_konu": "Kısmi tevkifat iadesinin yargı harcına mahsubu",
+  "hukum": "Servis taşımacısına verilmiştir. Tevkifattan doğan KDV iade alacağının yargı harcı borcuna mahsubu mümkün değildir; Tebliğde sayılan borçlar arasında yargı harcı yoktur.",
+  "guncellik": "eskimis_olabilir",
+  "guncellik_notu": "117 Seri No.lu KDV Genel Tebliği dönemine aittir. Güncel GUT IV/A-2.1.1/a vergi dairesince takip edilen bütün amme alacaklarına mahsuba izin verir; harç için sonuç teyit edilmedi.",
+  "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
   "id": 24259,
@@ -3778,6 +3868,21 @@
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "",
   "kaynak": "avukat"
+ },
+ {
+  "id": 30497,
+  "tarih": "2013-09-02",
+  "no": "39044742-KDV.9-1398",
+  "kanun": "3065",
+  "baslik": "Kısmi KDV tevkifat uygulamasından kaynaklanan iade alacaklarının Bağkur prim borçlarına mahsubu",
+  "link": "https://gib.gov.tr/mevzuat/kanun/436/ozelge/30497",
+  "ilgililik": "orta",
+  "kategori": "kdv",
+  "alt_konu": "Kısmi tevkifat iadesinin Bağ-Kur borcuna mahsubu",
+  "hukum": "Servis taşımacısına verilmiştir. Kısmi tevkifattan doğan KDV iadesinin kişinin kendi Bağ-Kur (4/b) prim borcuna mahsubu mümkün değildir; mahsup sigortalı (4/a) çalıştıran işverenin prim borçları için öngörülmüştür.",
+  "guncellik": "eskimis_olabilir",
+  "guncellik_notu": "Dayandığı İşveren Uygulama Tebliği 07.01.2022'de kaldırıldı (RG 31712); 5510 md. 88 ve KDV GUT IV/A-2.1.1/c 4/b'yi açıkça dışlamaz.",
+  "kaynak": "referanslarda atıf yapılan özelge"
  },
  {
   "id": 23263,
@@ -3954,9 +4059,9 @@
   "ilgililik": "orta",
   "kategori": "kdv",
   "alt_konu": "toplu taşıma kartı",
-  "hukum": "İşte kullanılan kent kartı dolumunun KDV'si iç yüzdeyle ayrılarak indirilebilir.",
+  "hukum": "Kent kartı dolumu, işle ilgili olması ve belgelendirilmesi kaydıyla gider yazılır (GVK 68/1); KDV'si faturadaki toplam bedel üzerinden iç yüzdeyle hesaplanarak indirilebilir.",
   "guncellik": "muhtemelen_guncel",
-  "guncellik_notu": null,
+  "guncellik_notu": "81 ve 89 Seri No.lu KDV Genel Tebliğlerine dayanır; güncel tebliğdeki karşılığı teyit edilmedi (kdv.md §8).",
   "kaynak": "ek-arama"
  },
  {
@@ -4029,7 +4134,7 @@
   "ilgililik": "orta",
   "kategori": "kdv",
   "alt_konu": "5018 idarelerine verilen hizmetlerde (avukatlık dahil) 5/10 tevkifat (117 Seri No.lu Tebliğ)",
-  "hukum": "Binasını Kredi Yurtlar Kurumuna kiralayan şirkete verilmiştir. 5018 sayılı Kanuna ekli cetvellerdeki idarelerin avukatlık dahil her türlü hizmet alımları ile KDV'ye tabi taşınmaz kiralamaları 5/10 KDV tevkifatına tabidir. Kiraya verenin başka faaliyetinden dolayı KDV mükellefi olması bunu değiştirmez.",
+  "hukum": "Binasını Kredi Yurtlar Kurumuna kiralayan şirkete verilmiştir. 5018 sayılı Kanuna ekli cetvellerdeki idarelerin, 117 Seri No.lu Tebliğin kısmi tevkifat bölümünde 12 başlıkta ayrıca düzenlenenler dışında kalan her türlü hizmet alımları (avukatlık dahil) ile KDV'ye tabi taşınmaz kiralamaları 5/10 KDV tevkifatına tabidir. Kiraya verenin başka faaliyetinden dolayı KDV mükellefi olması bunu değiştirmez.",
   "guncellik": "eskimis_olabilir",
   "guncellik_notu": "Dayanağı 117 Seri No.lu KDV GT 01.05.2014'te yürürlükten kalktı; kural KDV GUT I/C-2.1.3.2.13'te sürüyor. Alıcı listesi sonradan genişledi (01.03.2021 ve 01.07.2021; KİT'ler 01.03.2024).",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -4329,7 +4434,7 @@
   "ilgililik": "yuksek",
   "kategori": "giderler",
   "alt_konu": "geçmiş yıl primleri",
-  "hukum": "Bağ-Kur ve topluluk sigortası primleri hangi yıla ait olursa olsun ödendiği yılda indirilir; gecikme zammı gider yazılamaz.",
+  "hukum": "Bağ-Kur ve topluluk sigortası primleri, ödendiği belgelenmek kaydıyla hangi yıla ait olursa olsun fiilen ödendiği yılda indirilir; gecikme zammı gider yazılamaz. Mesleki kazanç yetersizse veya zarar varsa indirilemeyen prim, geçmiş yıl zararı olarak sonraki yıllara devredilemez.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": null,
   "kaynak": "ek-arama"
@@ -4509,7 +4614,7 @@
   "ilgililik": "orta",
   "kategori": "vekalet-karsi-taraf",
   "alt_konu": "bankanın tahsil ettiği karşı vekalet ücreti",
-  "hukum": "Bankanın karşı taraftan tahsil ettiği vekalet ücretinin tamamı BSMV matrahına girer; avukata aktarılması bunu değiştirmez.",
+  "hukum": "Bankanın karşı taraftan tahsil edip gelir hesaplarına aktardığı vekalet ücretinin tamamı BSMV matrahına girer; ücretin bankanın kadrolu avukatlarına aktarılması bunu değiştirmez.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "Yükümlü bankadır; avukat için bilgi amaçlıdır.",
   "kaynak": "ek-arama"
@@ -4689,7 +4794,7 @@
   "ilgililik": "orta",
   "kategori": "ek-faaliyetler",
   "alt_konu": "GVK 18 istisnası ve eser niteliğinin tevsiki",
-  "hukum": "Talep eden Fransa'da ikamet eden heykeltıraştır. Bakanlık yazısıyla eser niteliği anlaşılan heykellerden elde edilen hasılat GVK 18 istisnasından yararlanır, GVK 94 sorumlularına satışta tevkifat yapılır. GVK 94 dışındakilere de satış yapılırsa işe başlama bildirimi, defter ve SMM zorunludur.",
+  "hukum": "Talep eden Fransa'da ikamet eden heykeltıraştır. Bakanlık yazısıyla eser niteliği anlaşılan heykellerden elde edilen hasılat GVK 18 istisnasından yararlanır, GVK 94 sorumlularına satışta tevkifat yapılır. Faaliyet mutad meslek hâlinde yürütülür ve GVK 94 dışındakilere de satış yapılırsa işe başlama bildirimi, defter ve SMM zorunludur.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "GVK 18'e sonradan eklenen dördüncü dilim sınırı özelgede yoktur.",
   "kaynak": "referanslarda atıf yapılan özelge"
@@ -4899,7 +5004,7 @@
   "ilgililik": "yuksek",
   "kategori": "kdv",
   "alt_konu": "tarifenin altında ücret",
-  "hukum": "Gelir vergisinde gerçek bedel esas alınır; KDV matrahı meslek tarifesindeki tutarın altında olamaz.",
+  "hukum": "Gelir vergisinde gerçek bedel esas alınır; ancak bedel iktisadi, ticari ve teknik icaplara uymuyorsa ya da normal ve mutat değilse ispat yükü mükelleftedir. KDV matrahı meslek tarifesindeki tutarın altında olamaz.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "Özelge mühendislik tarifesi içindir; AAÜT için çıkarımdır.",
   "kaynak": "ek-arama"
@@ -5499,7 +5604,7 @@
   "ilgililik": "orta",
   "kategori": "diger",
   "alt_konu": "Değersiz alacakta (VUK 322) avukat yazısı, aciz vesikası ve derkenar",
-  "hukum": "Şirkete (alacaklı) verilmiştir. Aciz vesikası, icra derkenarı ve şirket avukatının takibin sonuçsuz kaldığına dair görüş yazısı VUK 322 anlamında kanaat verici vesika değildir; bu belgelerle değersiz alacak yazılamaz. Israrla takip edilmediği için zamanaşımına uğrayan alacaklar ile belirli tutarın altındaki alacaklar da belge aranmadan değersiz alacak sayılamaz.",
+  "hukum": "Şirkete (alacaklı) verilmiştir. Aciz vesikası, icra derkenarı ve şirket avukatının takibin sonuçsuz kaldığına dair görüş yazısı VUK 322 anlamında kanaat verici vesika değildir; bu belgelerle değersiz alacak yazılamaz. Israrla takip edilmediği için zamanaşımına uğrayan alacaklar değersiz alacak yazılamaz. Belirli tutarın altındaki alacaklar da belge aranmadan değersiz alacak sayılamaz.",
   "guncellik": "muhtemelen_guncel",
   "guncellik_notu": "2009 tarihli; atıf yapılan Borçlar Kanunu md. 133 mülga 818 sayılı Kanuna aittir.",
   "kaynak": "referanslarda atıf yapılan özelge"
