@@ -43,7 +43,7 @@
 
 | Faaliyet | Gelir türü | Belge | KDV | Gelir vergisi kesintisi | Avukatın yıllık beyanına girer mi | Ana dayanak |
 |---|---|---|---|---|---|---|
-| Arabuluculuk (ihtiyari veya dava şartı) | Serbest meslek | e-SMM, ödeyen adına | %20; belirlenmiş alıcıda 5/10 tevkifat | Ödeyen GVK 94 sorumlusuysa %20 | Evet, avukatlık kazancıyla birlikte (geçici vergi dahil) | 25542, 25237, 32244 |
+| Arabuluculuk (ihtiyari veya dava şartı) | Serbest meslek | e-SMM, ödeyen adına | %20; ödeyen KDV GUT I/C-2.1.3.2.13 listesindeyse (ör. Başsavcılık, banka) ve sınır aşılırsa 5/10 tevkifat | Ödeyen GVK 94 sorumlusuysa %20 | Evet, avukatlık kazancıyla birlikte (geçici vergi dahil) | 25542, 25237, 32244 |
 | CMK müdafi/vekil | Serbest meslek | e-SMM, Başsavcılık adına | %20 (çocuk mahkemesi işleri %10); sınır aşılırsa 5/10 tevkifat | %20 (Başsavcılık) | Evet | 31985, 30273, 32149 |
 | Adli yardım (HMK, Av.K.) | Serbest meslek | e-SMM, baro adına | %10; sınır aşılırsa 5/10 tevkifat (01.03.2021'den itibaren) | %20 beklenir; baro dökümünü kontrol et | Evet | 38775, 30273; stopaj için 23551 (yalnız ayrılma sonrası ödeme) |
 | Tahkim hakemliği | Serbest meslek (GVK 65/3); arızi ise arızi serbest meslek | e-SMM (mükellefse) | %20 (arızi hakemlikte KDV yok) | Ödeyen GVK 94 sorumlusuysa %20 | Evet | 21182, 23273 |
@@ -77,7 +77,7 @@
   - Seri 35 (RG 16.02.2021/31397, yürürlük 01.03.2021) alıcı listesini baro, bankalar ve benzerleriyle genişletti. Seri 36 ile 58 arasındaki tebliğler (sonuncusu RG 16.06.2026) oranı değiştirmedi.
   - Sonuç olarak Başsavcılığın ödediği CMK ve arabuluculuk ücretlerinde tevkifat 01.03.2021'den önce de gerekiyordu. Baronun ödediği adli yardım ücretlerinde ise tevkifat 01.03.2021'den itibaren gerekir.
 - **Listede olmayan alıcıya tevkifat yok:** Örneğin kendi kuruluş kanunu olmayan, özel hukuka tabi bir spor federasyonu bu listede değildir. Böyle bir alıcıya verilen arabuluculuk hizmetinde tevkifat yapılmaz; KDV'nin tamamını avukat beyan eder. [Özelge: 05.05.2025, E-84974990-130[KDV-2/İ/9-2025/26]-245593 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/38680]
-  - Belediyelerin kendisi de listede yoktur; 5018'e ekli cetvellerde yer almazlar ve KDV GUT I/C-2.1.3.1/b'deki belirlenmiş alıcılar arasında sayılmazlar. Belediyenin ödediği arabuluculuk veya avukatlık ücretinde 5/10 tevkifat yapılmaz; belediye GVK 94 uyarınca %20 GV stopajını yine keser. Belediye birliklerine ve büyükşehir belediyelerinin su ve kanalizasyon idarelerine verilen hizmette ise tevkifat vardır (ayrıntı `kdv.md`). [Özelge: 10.11.2021, E-76464994-130[KDV.2021/114]-177070 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252]
+  - Belediyelerin kendisi de listede yoktur; 5018'e ekli cetvellerde yer almazlar ve KDV GUT I/C-2.1.3.1/b'deki belirlenmiş alıcılar arasında sayılmazlar. Belediyenin ödediği arabuluculuk veya avukatlık ücretinde 5/10 tevkifat yapılmaz; belediye GVK 94 uyarınca %20 GV stopajını yine keser. Belediye birlikleri ile büyükşehir belediyelerinin su ve kanalizasyon idareleri belirlenmiş alıcıdır; onlara verilen danışmanlıkta 9/10 uygulanır. Arabuluculuk ile dava ve icra hizmetinde 5/10 ise yalnız alıcı I/C-2.1.3.2.13 listesindeyse uygulanır: kendi kuruluş kanunu olan su idaresinde (İSKİ, 23533) var, olmayanında yok (30251). Belediye birlikleri o listede sayılmaz (ayrıntı `kdv.md` §4). [Özelge: 10.11.2021, E-76464994-130[KDV.2021/114]-177070 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252]
 - **Tutar sınırı:** Sınıra bakılırken KDV dahil bedel esas alınır. Bedel sınırı aşmazsa tevkifat yapılmaz; aşarsa tevkifat bedelin tamamı üzerinden yapılır. (Dayanak: KDV GUT I/C-2.1.3.4.1; güncel metin için [Özelge: 19.11.2025, E-93996897-130-211856 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/38780])
 
 | Dönem | Sınır (KDV dahil, işlem başına) | Dayanak |
@@ -171,7 +171,7 @@
 - **Masraf satırları:**
   - Zorunlu yol gideri, Yönetmelik md. 4/1-e'deki "ücret" tanımına girer. Bu nedenle serbest meslek kazancıdır; %20 stopaja ve KDV'ye tabidir. [Özelge: 26.05.2014, 39044742-130-1439 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/31985]
   - Yol giderinin tevkifat sınırı hesabında işin bedeline eklenmesi, bu "ücret" tanımından çıkarılmış bir sonuçtur.
-  - Avukatın yatırdığı temyiz, istinaf ve itiraz harçlarının iadesi kazanç sayılmaz; dayanak GVK 67/4'tür. Yönetmelik md. 11/6'daki "kesintisiz iade" ibaresi Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 kararıyla iptal edilmiştir (`damga-harc.md` §4). e-SMM'de tarife ücreti ve yol gideri ile harç iadesini ayır; harç iadesini hasılat olarak yazma.
+  - Avukatın yatırdığı temyiz, istinaf ve itiraz harçlarının iadesi kazanç sayılmaz; dayanak GVK 67/4'tür (çıkarım). Yönetmelik md. 11/6'nın kesintisiz ödenecek harçlara ilişkin ibaresi Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 kararıyla iptal edilmiştir (`damga-harc.md` §4). e-SMM'de tarife ücreti ve yol gideri ile harç iadesini ayır; harç iadesini hasılat olarak yazma.
 - **KDV oranı:**
   - Genel kural %20'dir.
   - Çocuk mahkemelerinin görev alanındaki işlerde oran %10'dur (özelge tarihinde %8). Buna, suça sürüklenen çocuk müdafiliğinin savcılık ve kolluk önündeki soruşturma evresi de dahildir. [Özelge: 16.02.2022, E-62902401-130[2020-701-75]-22832 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/32149]

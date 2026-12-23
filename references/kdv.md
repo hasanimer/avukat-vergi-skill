@@ -55,7 +55,7 @@
 | Alıcı | Dava ve icra takibi (yargı mercileri nezdinde) | Hukuki danışmanlık |
 |---|---|---|
 | 5018 s.K. cetvellerindeki idareler (bakanlıklar, Cumhuriyet başsavcılıkları, devlet üniversiteleri, özel bütçeli idareler) | 5/10 (2021 öncesinde de) | 9/10 |
-| Kendi özel kuruluş kanunu veya CBK'si olan kamu kurumları (ör. 2560 s.K. ile kurulan İSKİ), döner sermayeli kuruluşlar | 5/10 (CBK ile kurulanlar 01.07.2021'den) | 9/10 |
+| Kendi özel kuruluş kanunu veya CBK'si olan kamu kurumları (ör. 2560 s.K. ile kurulan İSKİ), döner sermayeli kuruluşlar | 5/10 (kanunla kurulanlar ve döner sermayeli kuruluşlar 01.03.2021'den, Seri 35; CBK ile kurulanlar 01.07.2021'den, Seri 36) | 9/10 |
 | KİT'ler (kamu iktisadi kuruluşları, iktisadi devlet teşekkülleri) | 5/10 (01.03.2024'ten, Seri 50; öncesinde yok) | 9/10 |
 | Kamu kurumu niteliğindeki meslek kuruluşları (baro ve birimleri, TSO, diğer odalar) | 5/10 (01.03.2021'den) | 9/10 |
 | Bankalar; sigorta ve reasürans şirketleri; emekli ve yardım sandıkları; kalkınma ajansları | 5/10 (01.03.2021'den) | 9/10 |
@@ -250,7 +250,8 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
   - GİB bunu üç özelgede açıkça söyler: yapım işi ve personel taşıma (30252), yapım işi (30268), ticari reklam (30257, "büyükşehir belediyeleri dahil").
   - Alıcının statüsü hizmet türünden bağımsız belirlenir. Bu yüzden belediyeye verilen dava, icra ve danışmanlık hizmetinde de KDV tevkifatı (5/10 veya 9/10) yoktur. Karşı taraf vekalet ücretinde borçlu belediye ise de sonuç aynıdır (aşağıda).
   - Belediye GVK 94 sorumlusudur; %20 GV stopajını keser.
-  - Belediye birlikleri ve büyükşehir su ve kanalizasyon idareleri belirlenmiş alıcıdır; danışmanlıkta 9/10 uygulanır. Dava ve icrada 5/10 için alıcının 2.1.3.2.13'te de bulunması gerekir: su idaresinin kendi kuruluş kanunu varsa evet (İSKİ, 23533), yoksa hayır (30251). Belediye birlikleri 2.1.3.2.13'te adıyla sayılmaz (teyit edilmedi).
+  - Belediye birlikleri ve büyükşehir su ve kanalizasyon idareleri belirlenmiş alıcıdır; danışmanlıkta 9/10 uygulanır. Dava ve icrada 5/10 için alıcının 2.1.3.2.13'te de bulunması gerekir: su idaresinin kendi kuruluş kanunu varsa evet (İSKİ, 23533), yoksa hayır (30251).
+  - Belediye birlikleri 2.1.3.2.13 listesinde sayılmaz (Tebliğin güncel metni; 38680'de de aktarılmıştır). Birlik, özel bir kanunla değil, 5355 s.K. md. 4 uyarınca tüzüğünün kesinleşmesinden sonra Cumhurbaşkanının izniyle kurulur. Bu yüzden "kanunla veya Cumhurbaşkanlığı Kararnamesiyle kurulan" kuruluş sayılmaması ve dava ile icrada 5/10 uygulanmaması beklenir (çıkarım; 30251'deki özel kuruluş kanunu ölçütü). Birliğe ilişkin doğrudan özelge bulunamadı.
   - Bu dosyanın önceki sürümünde belediyelerin belirlenmiş alıcı olarak sayılması hatalıydı.
 
   [Özelge: 10.11.2021, E-76464994-130[KDV.2021/114]-177070 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252] [Özelge: 01.11.2021, E-16432732-130[14-2021-14]-50118 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30257] [Özelge: 03.06.2021, E-36062021-130[2021-KDV-ÖZE/27]-37017 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30268]
@@ -318,7 +319,7 @@ Tevkifat yalnız **KDV dahil bedel** işlem yılının VUK 232 fatura sınırın
 - **CMK "masraf" satırı.**
   - **Zorunlu yol gideri ücrete dahildir.** CMK Ücret Yönetmeliği md.4/1'deki "ücret" tanımı zorunlu yol giderini kapsar. 2014 tarihli özelgede bu (d) bendidir; güncel metinde (e) bendidir (Yönetmelik, mevzuat.gov.tr MevzuatNo 11156).
   - GİB, Başsavcılıkça ödenen müdafilik ücreti ile zorunlu yol giderini birlikte serbest meslek kazancı ve KDV'ye tabi saymıştır. Bu yüzden yol gideri KDV'ye (%20; çocuk mahkemesi işinde %10) ve stopaja tabidir ve tevkifat sınırı hesabında bedele eklenir (GVK 67/2; KDVK 24/b).
-  - **Harç iadesi kesintisizdir.** Avukatın ödediği istinaf, temyiz ve itiraz harçları güncel tanımda ücret kapsamında sayılsa da Yönetmelik md.11/6 uyarınca "herhangi bir kesintiye tabi olmaksızın" ödenir ve kazanç sayılmaz. e-SMM'de tarife ücreti ve yol gideri ile harç iadesini ayrı göster (doğrulanmış araştırma notu).
+  - **Harç iadesinin Yönetmelikteki dayanağı iptal edildi.** Avukatın ödediği istinaf, temyiz ve itiraz harçları md.4/1-e'deki ücret tanımında sayılmaya devam eder. Bunların "herhangi bir kesintiye tabi olmaksızın" ödenmesini öngören md.11/6'nın harçlara ilişkin ibaresi ise md.8/2-3 ve 11/3'teki harç ibareleriyle birlikte Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 kararıyla iptal edilmiştir (mevzuat.gov.tr dipnotu; kararın kesinleşip kesinleşmediği teyit edilmedi). Avukat harcı yine de kendisi ödeyip iade alırsa iadenin kazanç sayılmaması GVK 67/4'ten çıkarımdır. e-SMM'de tarife ücreti ve yol gideri ile harç iadesini ayrı göster (`damga-harc.md` §4).
   - **Danıştay iptali.** Md.11/3 ve 4/1-b'deki "büro" (birden fazla barolu illerdeki adli yardım bürosu) ibareleri Danıştay 8. Dairesinin 24.12.2025 tarihli, E.2025/1380, K.2025/10316 sayılı kararıyla iptal edilmiştir.
 
   [Özelge: 26.05.2014, 39044742-130-1439 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/31985]
@@ -414,7 +415,7 @@ KDVK 6/b'ye göre hizmet ya Türkiye'de yapılmışsa ya da hizmetten Türkiye'd
   - Türk müvekkilin yurt dışı davasında SMM ödemeyi yapan adına düzenlenir. Ödeyen GVK 94'te sayılan bir sorumluysa (örnekte yurt içinde vergi mükellefi müvekkil) %20 stopaj uygular. [Özelge: 15.08.2013, 67854564-1741-492 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/23663]
   - **ÇVÖA.** Yurt dışında vergi ödenmişse sonuç ilgili ÇVÖA'ya göre değişir. Almanya ve Cezayir anlaşmaları Türkiye'de mahsup, Fas anlaşması istisna (artan oranlı hesap saklı) öngörür. "Sabit yer" ve "183 gün" ölçütleri anlaşmadan anlaşmaya farklıdır: Cezayir ÇVÖA md.14'te ikisi de vardır, Fas ÇVÖA'da yalnız sabit yer ölçütü vardır. Her ülke için ilgili anlaşma ayrıca okunmalıdır. [Özelge: 15.08.2013, 67854564-1741-492 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/23663] [Özelge: 20.11.2023, 39044742-130[Özelge]-1312115 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/23500]
   - GV yönünden yurt dışına verilen hizmet indirimi (GVK 89/1-13) avukatlığa uygulanmaz; bentteki kapalı listede avukatlık ve hukuki danışmanlık yoktur. GVK mük. 20/D yurt dışı kazanç istisnası da Türkiye'de verilen avukatlık hizmetinin kazancını kapsamaz (`parametreler.md`).
-  - **Dövizle tahsil edilen ücret.** GV yönünden yabancı parayla yapılan ödemeler "ödeme gününün borsa rayici ile", borsada rayici yoksa Bakanlıkça belirlenen kur üzerinden TL'ye çevrilir (GVK 67). KDV matrahında ve e-SMM'de hangi tarihin kurunun kullanılacağı bu dosyada teyit edilmedi; belge düzeni için `smm-belge-duzeni.md`'ye bak.
+  - **Dövizle tahsil edilen ücret.** GV yönünden yabancı parayla yapılan ödemeler "ödeme gününün borsa rayici ile", borsada rayici yoksa Bakanlıkça belirlenen kur üzerinden TL'ye çevrilir (GVK 67). KDV'de dövizle hesaplanan bedel, vergiyi doğuran olayın meydana geldiği günkü Resmî Gazete'de yayımlanan TCMB döviz alış kuruyla TL'ye çevrilir; Resmî Gazete'de ilan edilmeyen dövizde cari kur esas alınır (KDVK 26; KDV GUT III/A-1.1). KDV doğduktan sonra tahsil edilen dövizli bedelde avukat lehine oluşan kur farkı matraha dahildir (KDV GUT III/A-5.3). e-SMM'deki gösterim için `smm-belge-duzeni.md` §8.
 - **Avukatın yurt dışından hizmet alması (sorumlu sıfatıyla KDV).**
   - Türkiye'de yararlanılan yurt dışı hizmetlerinin KDV'sini avukat 2 No.lu beyannameyle beyan eder ve öder, sonra 1 No.lu beyannamede indirir (KDVK 9/1; KDVK 29/1-ç). İndirim dönemi §8'dedir.
   - Hizmeti veren yabancı firmanın Türkiye'de işyeri varsa KDV'yi firma faturada hesaplar; avukat bunu 1 No.lu beyannamede indirir ve 2 No.lu beyan gerekmez.
@@ -623,7 +624,7 @@ Bu bölüm avukatın kendi vergisi değil, müvekkilin sorabileceği konulardır
 - **KDV iadesi:** 9582 s. CB Kararı (RG 15.03.2025/32842; asgari 10.000 TL); 429 Sıra No.lu VUK GT (RG 10.10.2013/28791; iade dilekçesi).
 - **VUK 232 fatura sınırı:** VUK GT 556 (2024), 577 (RG 30.12.2024/32768 2. Mük.; 2025), 588 (RG 31.12.2025/33124 5. Mük.; 2026).
 - **311 Seri No.lu GVGT** (RG 27.05.2020/31137): md.13/3, 14, 25 (25/2-c, 25/5, 25/6), 26 (26/2-3, 26/5, 26/6). GVK 94/3 (7194 s.K.). 2009/14592 BKK (%20 stopaj).
-- **CMK:** CMK Ücret Yönetmeliği (mevzuat.gov.tr MevzuatNo 11156): md.4/1-e, 10/3, 10/4, 10/11, 11/3-6, 11/8. CMK Ücret Tarifesi 2025 (RG 01.02.2025/32800) ve 2026 (RG 08.01.2026/33131). Danıştay 8. D. 24.12.2025, E.2025/1380, K.2025/10316.
+- **CMK:** CMK Ücret Yönetmeliği (mevzuat.gov.tr MevzuatNo 11156): md.4/1-e, 10/3, 10/4, 10/11, 11/3-6, 11/8. CMK Ücret Tarifesi 2025 (RG 01.02.2025/32800) ve 2026 (RG 08.01.2026/33131). Danıştay 8. D. 24.12.2025, E.2025/1380, K.2025/10316. Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 (md.8/2-3, 11/3 ve 11/6'daki harç ibarelerinin iptali).
 - **AAÜT** md.1/2 ve md.21 (`references/kaynak/aaut-2025-metin.txt`).
 - **Diğer:** 6325 s.K. md.18/A(13); 2026 Arabuluculuk Asgari Ücret Tarifesi (RG 26.12.2025/33119); 60 No.lu KDV Sirküleri md.1.1.1 ve 8.1.1.1; 509 Sıra No.lu VUK GT (e-SMM); 221 Seri No.lu GV Tebliği (arızi serbest meslek).
 
