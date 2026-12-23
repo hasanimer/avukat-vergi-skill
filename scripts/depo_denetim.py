@@ -185,7 +185,8 @@ def tutarlar() -> None:
             if g and sayi(g) not in a_md:
                 hatalar.append(f"aaut_hesap.py TARIFELER[{tarih}] nispi dilim {sayi(g)} aaut.md'de geçmiyor")
     for anahtar in TARIFELER[anahtarlar[-1]]["maktu"]:
-        beklenen = " | ".join(sayi(TARIFELER[k]["maktu"][anahtar][1]) for k in reversed(anahtarlar))
+        tutar = [TARIFELER[k]["maktu"][anahtar][1] for k in reversed(anahtarlar)]
+        beklenen = " | ".join("—" if u is None else sayi(u) for u in tutar)
         if not re.search(rf"\| {re.escape(anahtar)} \| {re.escape(beklenen)} \|", a_md):
             hatalar.append(f"aaut.md: maktu tablosunda '{anahtar}' satırı betikle uyuşmuyor (beklenen: {beklenen})")
 

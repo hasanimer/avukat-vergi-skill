@@ -3,24 +3,26 @@
 Son kapsamlı kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün tarihli doğrulama paketiyle tek tek karşılaştırıldı.
 - **09/11/2026 ara kontrolü (kısmi):** Yeni AAÜT yayımlandı (RG 03/11/2026-33419, bkz. `aaut.md`).
 - **10/11/2026 eki:** 597 Sıra No.lu VUK GT yayımlandı (RG 10/11/2026-33426). Konusu vergi borçlularının açıklanmasıdır; yeniden değerleme oranını ilan etmez ve bu dosyadaki tutarları değiştirmez (aşağıda "2026'da avukatı etkileyen değişiklikler").
-- **11/11/2026 eki:** Dijital Vergi Dairesi "KDV Beyannamesinde Değişiklikler" duyurusu işlendi (1 No.lu beyannamede 511 satırı; kümülatif bedel alanının kaldırılması; Ekim/2026 dönemi). Beyanname biçimine ilişkindir; bu dosyadaki oran ve tutarları değiştirmez (`diger.md` §2).
+- **11/11/2026 eki:** Dijital Vergi Dairesi "Katma Değer Vergisi Beyannamesinde Değişiklik" duyurusu işlendi (1 No.lu beyannamede 511 satırı; kümülatif bedel alanının kaldırılması; Ekim/2026 dönemi). Beyanname biçimine ilişkindir; bu dosyadaki oran ve tutarları değiştirmez (`diger.md` §2).
+- **23/12/2026 ara kontrolü (kısmi):** 11/11–23/12/2026 arasındaki Resmî Gazete fihristleri (33469 sayısına kadar) ile GİB duyuru, sirküler ve tebliğ listeleri tarandı. Tecil faizi, gecikme zammı, yeni taksitlendirme, KDV iade hadleri, SGDP ve beyan sürelerinin dayanakları eklendi. Bu aralıkta serbest meslek stopajını, KDV oranını veya AAÜT'yi değiştiren düzenleme görülmedi. Bu 43 günün hiçbirinde mükerrer sayı yok (her günün mükerrer sayfası resmî sitede tek tek denendi, 404).
 - 2026 tutarlarının çoğu 31/12/2025 tarihli Resmî Gazete'nin 5. mükerrer sayısındaki (33124) tebliğlere dayanır:
   - 332 Seri No.lu GVGT
   - 588 Sıra No.lu VUK GT
   - 71 Seri No.lu DVK GT
 - 2025 VUK tutarları 577 Sıra No.lu VUK GT'dedir (RG 30/12/2024-32768, 2. Mük.).
-- 2025 yeniden değerleme oranı %25,49'dur (VUK GT 585, RG 27/11/2025-33090). Harç ve damga vergisinin maktu tutarları CBK 10783 (30/12/2025) ile %18,95 artırıldı. 12/10/2026'ya kadar bu tutarları değiştiren bir ara düzenleme yayımlanmadı.
+- 2025 yeniden değerleme oranı %25,49'dur (VUK GT 585, RG 27/11/2025-33090). Harç ve damga vergisinin maktu tutarları CBK 10783 (30/12/2025) ile %18,95 artırıldı. 12/10/2026 kontrolünde ve 11/11–22/12/2026 taramasında bu tutarları değiştiren bir ara düzenleme görülmedi.
 - "Gelir yılı" ile beyan yılını karıştırma. 2026 kazancı Mart 2027'de beyan edilir.
-- GİB'in 26/09/2026 tarihli yayın kataloğunda Şubat 2026 tarihli Serbest Meslek Kazancı Rehberi'nin (Yayın 590) yeni sürümü yok. 2026 değişiklikleri ayrı yayınlarda: 603 (işe yeni başlayan serbest meslek erbabı), 610 (tecil), 611–612 (uzlaşma), 613 (varlık barışı), 615 (cezalarda indirim), 616 (yurt dışı kazanç istisnası).
-- **2027 için ilgili düzenlemelerden ayrıca doğrulanacak tutarlar**
+- GİB'in 26/09/2026 tarihli yayın kataloğunda Şubat 2026 tarihli Serbest Meslek Kazancı Rehberi'nin (Yayın 590) yeni sürümü yok. 2026 değişiklikleri ayrı yayınlarda: 603 (işe yeni başlayan serbest meslek erbabı), 610 (tecil), 611–612 (uzlaşma), 613 (varlık barışı), 615 (cezalarda indirim), 616 (yurt dışı kazanç istisnası). Aralık 2026'da 622 (yıllık %18 faizli taksitlendirme) eklendi.
+- **2027 için ilgili düzenlemelerden ayrıca doğrulanacak tutarlar** (22/12/2026 itibarıyla hiçbiri Resmî Gazete'de yayımlanmadı; yıl sonundaki sayıları kontrol et)
   - Mart 2027'de verilecek beyannamenin damga vergisi
   - Mük. 121 azami indirim tutarı (01/01/2027'den itibaren verilecek beyannameler)
   - 2027 nakden iade hadleri
   - 2027 GVK, VUK ve DVK tutarları; 2027'de KDV tevkifat sınırı 2027 VUK 232 sınırı olacak
-  - 2027 asgari ücreti ve Bağ-Kur sınırları
+  - 2027 arabuluculuk, bilirkişilik ve CMK tarifeleri; harçlar
+  - 2027 asgari ücreti ve Bağ-Kur sınırları. Net asgari ücret aylık 36.521,10 TL olarak [Bakanlıkça açıklandı](https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/) (22/12/2026). Komisyon kararının Resmî Gazete'de yayımlanması bekleniyor; brüt tutarı ve prim sınırlarını bu karardan al, netten türetme
 
-  **2026 yılı yeniden değerleme oranı %27,83’tür.** [599 Sıra No.lu Vergi Usul Kanunu Genel Tebliği hakkında GİB bilgi notu](https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2026%2FVUKTeb599_abn.pdf) (Resmî Gazete, 24/11/2026, sayı 33440). Bu oranı 2026 tutarlarına doğrudan uygulayarak 2027 hadlerini hesaplama. Her kalem için ilgili yılın resmî düzenlemesindeki tutarı ve yürürlük tarihini kontrol et. 2026 kazancına 2026 tarifesini uygula.
-- **"(teyit edilmedi)"** yazan değer 12/10/2026 doğrulamasında birincil kaynaktan teyit edilemedi. Kullanmadan önce doğrula.
+  **2026 yılı yeniden değerleme oranı %27,83’tür.** Aynı oran 2026'nın son geçici vergi döneminde de uygulanır. Kaynak: [599 Sıra No.lu VUK GT](https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm) (RG 24/11/2026-33440). Bu oranı 2026 tutarlarına doğrudan uygulayarak 2027 hadlerini hesaplama. Her kalem için ilgili yılın resmî düzenlemesindeki tutarı ve yürürlük tarihini kontrol et. 2026 kazancına 2026 tarifesini uygula.
+- **"(teyit edilmedi)"** yazan değer son kontrolde birincil kaynaktan teyit edilemedi. Kullanmadan önce doğrula.
 
 > Bu tablodaki bir değer `scripts/smm_hesap.py` içindeki `PARAMS` sözlüğünden farklıysa betiği düzelt. Her Ocak ayında yeni tebliğlerle güncelle.
 
@@ -33,7 +35,7 @@ Son kapsamlı kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün 
 | %35 | 4.300.000 TL'ye kadar; sabit 185.000 TL (ücrette 293.000) | 5.300.000 TL'ye kadar; sabit 232.500 TL (ücrette 367.500) |
 | %40 | Fazlası; sabit 1.410.000 TL (ücrette 1.378.000) | Fazlası; sabit 1.737.500 TL (ücrette 1.697.500) |
 
-Serbest meslek kazancına **ücret dışı** tarife uygulanır. 12/10/2026'ya kadar GVK 103'ü değiştiren kanun çıkmadı; 7582, 7587, 7590 ve 7594 sayılı Kanunlar bu maddeye dokunmuyor.
+Serbest meslek kazancına **ücret dışı** tarife uygulanır. 12/10/2026'ya kadar GVK 103'ü değiştiren kanun çıkmadı; 7582, 7587, 7590 ve 7594 sayılı Kanunlar bu maddeye dokunmuyor. 11/11–22/12/2026 taramasında da değişiklik görülmedi.
 
 ## Kazanç, istisna ve indirimler
 | Kalem | 2025 | 2026 | Dayanak |
@@ -136,7 +138,8 @@ Amortisman sınırında aracın **alındığı tarihteki** tutar uygulanır. Kay
 | Uzlaşmaya konu usulsüzlük ve özel usulsüzlük cezası eşiği | 40.000 TL'nin üzeri (VUK GT 588 listesi; VUK GT 592 md.4/3, RG 28/03/2026-33207). Kapsamın tespitinde ihbarnamenin tebliğ tarihindeki tutar esas alınır. 40.000 TL ve altındaki cezalarda VUK 376 indirimi %50 artırımlı uygulanır |
 | VUK 343 en az ceza haddi | Damga vergisinde 150 TL, diğer vergilerde 300 TL |
 
-## İade (252 Seri No.lu GVGT)
+## İade
+### Gelir vergisi (252 Seri No.lu GVGT)
 | | 2025 | 2026 |
 |---|---|---|
 | Tevkifat nakden iadesi: inceleme raporu ve teminat aranmayan sınır (1A dilekçesi) | 340.000 | 426.000 |
@@ -147,24 +150,42 @@ Amortisman sınırında aracın **alındığı tarihteki** tutar uygulanır. Kay
 - Mahsup için kesintinin beyannameye dahil edilen gelire ait olması gerekir. Stopaj önce o dönemin geçici vergisinden, sonra yıllık beyannamede hesaplanan vergiden düşülür.
 - Tutarlar Rehber s.26–27'den doğrulandı. 2025 hadlerinin %25,49 ile artırılıp 1.000 TL altı kesirlerin atılmasıyla bulundukları hesapla tutarlı. Hadleri yeniden değerleme oranına bağlayan 252 Seri No.lu GVGT bölümü ve GİB'in 20/01/2026 tarihli duyurusu açılamadı (teyit edilmedi).
 
+### KDV: kısmi tevkifattan doğan iade
+Şartlar, belgeler, dilekçe ve beyan adımları `kdv.md` §8'dedir. Tutarlar yıllık değerlemeyle değil, tebliğ veya kararla değişir.
+
+| Kalem | Had veya süre | Dayanak |
+|---|---|---|
+| Dava ve icra vekilliği (5/10): mahsuben veya nakden iade | 50.000 TL'yi aşmayan talep raporsuz ve teminatsız yerine getirilir | KDV GUT I/C-2.1.5.2.1 ve 2.1.5.2.2 (52 Seri; 31/10/2024'ten itibaren) |
+| Hukuki danışmanlık (9/10) | 50.000 TL'yi aşmayan **mahsup** talebi raporsuzdur. **Nakden** iade tutara bakılmaksızın teminat veya inceleme raporu ister; süresinde tam tasdik sözleşmesi varsa YMM raporu kullanılabilir | KDV GUT I/C-2.1.5.2.1 ve 2.1.5.2.2 |
+| Asgari iade tutarı | 10.000 TL (01/04/2025'ten itibaren yapılan işlemler; öncesi 2.000 TL). Altında kalan tutar sonraki dönemlerin talepleriyle birlikte değerlendirilir | CBK 9582 (RG 15/03/2025-32842); KDV GUT IV/A |
+| Talep süresi | İşlemin gerçekleştiği dönemi izleyen ikinci takvim yılının sonu: 2024 işlemleri → **31/12/2026**; 2025 işlemleri → 31/12/2027 (hesap). Beyan, dilekçe ve belgeler bu sürede tamamlanmalıdır | KDV GUT IV/A-8.3 |
+
+Kaynak: [KDV GUT, GİB konsolide metni (Haziran 2026)](https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER/UNIVERSAL/2026/kdv_genteb.pdf). 50.000 TL'lik haddin Haziran–Kasım 2026 arasında değişip değişmediği ayrıca kontrol edilmedi (teyit edilmedi).
+
 ## SGK 4/1-b (Bağ-Kur) 2026
 - **Prime esas kazanç:**
   - Alt sınır günlük 1.101 TL, aylık 33.030 TL.
   - Üst sınır alt sınırın **9 katıdır** (5510 md.82; 7566 s.K. md.24 ile 7,5 kattan çıkarıldı, yürürlük 01/01/2026): günlük 9.909 TL, aylık 297.270 TL.
-- **Prim oranı:** %35,75 (MYÖ %21, kısa vadeli sigorta %2,25, GSS %12,5). MYÖ oranı 7566 s.K. md.23 ile %20'den %21'e çıktı. Primini süresinde ödeyen ve borcu olmayana MYÖ priminin 5 puanı Hazinece karşılanır ve oran %30,75'e düşer (5510 md.81/1-j; isteğe bağlı sigortalı ve muhtar hariç). 7590 s.K. md.15 ayrı bir Devlet katkısı fıkrasını kaldırdı; 5 puan indirimi yürürlükte. SGK'nın 2026 oran tablosu birincil metinden görülmedi (orta güven).
+- **Prim oranı:** %35,75 (MYÖ %21, kısa vadeli sigorta %2,25, GSS %12,5). MYÖ oranı 7566 s.K. md.23 ile %20'den %21'e çıktı. Primini süresinde ödeyen ve borcu olmayana MYÖ priminin 5 puanı Hazinece karşılanır ve oran %30,75'e düşer (5510 md.81/1-j; isteğe bağlı sigortalı ve muhtar hariç). 7590 s.K. md.15 ayrı bir Devlet katkısı fıkrasını kaldırdı; 5 puan indirimi yürürlükte.
   - Alt sınırda aylık 11.808,23 TL, indirimle 10.156,73 TL.
   - Üst sınırda aylık 106.274,03 TL, indirimle 91.410,53 TL.
+  - Kaynak: 5510 md.81/1-a, c, f, g ve j; indirimsiz tutarlar için SGK Genelgesi 2026/2 (07/01/2026; [İSMMMO kopyası](https://www.ismmmo.org.tr/dosya/5846/Mevzuat-Dosya/09012026-2026-2-prime-esas-kazanclar.pdf)). İndirimli tutarlar ikincil kaynaklıdır.
+- **Genç girişimci prim desteği (5510 md.81/1-k) kalktı:** 7566 s.K. md.23 ile 2026 Ocak başından itibaren yok. Bkz. `mukellefiyet-istisna.md` §6.
+- **SGDP (aylığı kesilmeden bordrolu çalışan emekli):** toplam %32,25; işçi payı %7,5, işveren payı %24,75 (22,5 + 2,25; paylar hesap). Dayanak 5510 geçici md.14 ve md.81/1-c; SGK Genelgesi 2026/2 toplam oranı ev hizmetleri tablosunda aynı verir. Serbest çalışan emekli avukattan SGDP kesilmez. Kimlere uygulandığı için `mukellefiyet-istisna.md` §8.
 - Bağ-Kur primi GİB'e göre gider değildir: yıllık beyannamede beyan edilen serbest meslek kazancından ayrı satırda indirilir. Kazanç primi karşılamazsa kalan kısım diğer gelirlerden düşülmez, zarar doğurmaz ve sonraki yıla devretmez. Geçici vergide kümülatif olarak düşülebilir (özelge 23610; 110 Seri No.lu GVGT). Rehber Örnek 7 "gider" ifadesini kullandığı için nitelendirme ⚖️ tartışmalıdır; GİB'in indirim yöntemini esas al (`uygulama-notlari.md` §8).
 - Yalnız fiilen ödenen prim indirilir (5510 md.88). Hazinece karşılanan 5 puan indirilemez (5510 md.81/1-j). Bkz. `giderler.md`.
 
 ## Takvim
 | Yükümlülük | Süre |
 |---|---|
-| Yıllık gelir vergisi beyanı | 1–31 Mart (2025 kazancı için 31/03/2026, bu süre uzatılmadı; 2026 kazancı için 31/03/2027) |
+| Yıllık gelir vergisi beyanı | 1–31 Mart (VUK-115/2019-5). 2026 kazancı için 31/03/2027. 2025 kazancı için 31/03/2026 idi, uzatılmadı |
 | Yıllık gelir vergisi ödemesi | 1. taksit 31 Mart (damga vergisiyle birlikte), 2. taksit 31 Temmuz. Hafta sonuna veya resmî tatile denk gelirse izleyen ilk iş günü (VUK 18/4). 2026 kazancı: 1. taksit 31/03/2027 Çarşamba; 2. taksit 31/07/2027 Cumartesi olduğundan **02/08/2027 Pazartesi** |
-| Geçici vergi (beyan ve ödeme) | 17 Mayıs (2026'da Pazar olduğundan 18 Mayıs'a kaydı; VUK 18/4 hesabı, ayrı GİB duyurusu görülmedi), 17 Ağustos, **17/11/2026 Salı** (Ocak–Eylül dönemi; kayma yok), 17/02/2027 Çarşamba (4. dönem; kayma yok). 4. dönem 7566 s.K. md.2 ile 1/1/2025'ten itibaren başlayan dönemlerde yeniden verilir; 2025/IV'ün son günü 17/02/2026 idi. 2026 dönemleri için genel süre uzatımı bulunamadı |
-| KDV beyannamesi (aylık) | İzleyen ayın 28'i (beyan ve ödeme). KDVK 41/1'in konsolide metni hâlâ "yirmidördüncü günü" der; 28'i idari düzenlemedir ve dayanağının künyesi teyit edilmedi. Süre sonu VUK-199/2026-5'teki tarihlerle tutarlı. Son gün hafta sonuna veya resmî tatile denk gelirse izleyen ilk iş günü (VUK 18/4). 2026'nın kalan dönemleri (hesap): Eylül → **28/10/2026 Çarşamba**; Ekim → 28/11/2026 Cumartesi olduğundan **30/11/2026 Pazartesi**; Kasım → **28/12/2026 Pazartesi**; Aralık → **28/01/2027 Perşembe**. 28 Ekim'de saat 13.00'ten sonrası Cumhuriyet Bayramı tatilidir (2429 s.K. md.1). Yarım günlük tatilin süreyi VUK 18/4 uyarınca kaydırıp kaydırmadığına dair GİB görüşü bulunamadı; uzatma duyurusu yoksa beyanı 28/10 öğleden önce ver |
-| Muhtasar / MUHSGK (kira stopajı, personel) | İzleyen ayın 26'sı. Doğrudan teyit edilmedi; VUK-199/2026-5'teki süre sonlarıyla tutarlı. Son gün hafta sonuna veya resmî tatile denk gelirse izleyen ilk iş günü (VUK 18/4). 2026'nın kalan dönemleri (hesap): Eylül → 26/10/2026 Pazartesi; Ekim → 26/11/2026 Perşembe; Kasım → 26/12/2026 Cumartesi olduğundan **28/12/2026 Pazartesi**; Aralık → 26/01/2027 Salı |
+| Geçici vergi (beyan ve ödeme) | Dayanak VUK-115/2019-5 ve GİB süre tablosu. 17 Mayıs (2026'da Pazar olduğundan 18 Mayıs'a kaydı; VUK 18/4 hesabı, ayrı GİB duyurusu görülmedi), 17 Ağustos, **17/11/2026 Salı** (Ocak–Eylül dönemi; kayma yok), 17/02/2027 Çarşamba (4. dönem; kayma yok). 4. dönem 7566 s.K. md.2 ile 1/1/2025'ten itibaren başlayan dönemlerde yeniden verilir; 2025/IV'ün son günü 17/02/2026 idi. 2026 dönemleri için genel süre uzatımı bulunamadı |
+| 1 No.lu KDV beyannamesi (aylık) | İzleyen ayın 28'i (beyan ve ödeme; VUK-149/2022-12, 01/12/2022'den itibaren). Son gün hafta sonuna veya resmî tatile denk gelirse izleyen ilk iş günü (VUK 18/4). Hesap: Kasım 2026 → **28/12/2026 Pazartesi**; Aralık 2026 → **28/01/2027 Perşembe**. 28 Ekim'de saat 13.00'ten sonrası tatildir (2429 s.K. md.1); yarım günlük tatilin süreyi kaydırdığına dair GİB görüşü bulunamadı. Eylül dönemini 28 Ekim öğleden önce ver |
+| 2 No.lu KDV beyannamesi (sorumlu sıfatıyla) | İzleyen ayın 25'i (beyan ve ödeme; VUK-164/2024-2, 01/02/2024'ten itibaren verilecek beyannameler). Hafta sonu ve tatil kuralı aynı. Hesap: Kasım 2026 → **25/12/2026 Cuma**; Aralık 2026 → 25/01/2027 Pazartesi |
+| Muhtasar / MUHSGK (kira stopajı, personel) | İzleyen ayın 26'sı (VUK-115/2019-5). Hafta sonu ve tatil kuralı aynı. Hesap: Kasım 2026 → 26/12/2026 Cumartesi olduğundan **28/12/2026 Pazartesi**; Aralık 2026 → 26/01/2027 Salı |
+| Kısmi tevkifattan doğan KDV iadesi talebi | 2024 işlemleri için son gün **31/12/2026** (yukarıda "İade") |
+| Yıllık %18 faizli taksitlendirme başvurusu | **05/02/2027** Cuma, bu tarih dahil (aşağıda 2026 değişiklikleri) |
 | İşe başlama bildirimi | 10 gün (Rehber 19.1.1) |
 | Defter-Beyan başvurusu | İşe başlama bildirimini izleyen 7. iş günü |
 | e-SMM'ye geçiş | İşe başlanan ayı izleyen 3. ayın sonu (509 Sıra No.lu VUK GT IV.4.5) |
@@ -175,10 +196,11 @@ Amortisman sınırında aracın **alındığı tarihteki** tutar uygulanır. Kay
 | Geçici vergi iadesi (beyannamede gösterilmemişse) | Beyannamenin verildiği yılın sonu (1B dilekçesi) |
 | Uyum indirimi devri | Beyannamenin verilmesi gereken tarihi izleyen 1 tam yıl; bu sürede mahsup edilemeyen kısım iade edilmez |
 
-> Kanun metinleriyle uygulama arasında farklar var:
-> - GVK 92'nin konsolide metni yıllık beyan için "25 Mart" diyor; Rehber ve uygulama 31 Mart.
-> - GVK mük. 120/3 geçici vergi beyanı için "14'ü", ödeme için "17'si" diyor; uygulamada beyan da 17'sinde yapılıyor.
-> - İki uygulamanın da dayanak düzenlemesinin künyesi bulunamadı (teyit edilmedi). Tarihleri GİB'in "Beyanname Verme ve Ödeme Süreleri" belgesine (Ocak 2026) bağla.
+> Kanun metinlerindeki günler uygulamadan farklıdır: GVK 92 yıllık beyan için "25 Mart", GVK mük. 120/3 geçici vergi beyanı için "14'ü", KDVK 41/1 KDV için "24'ü" der. Süreler VUK mük. 28'deki yetkiyle sirkülerle uzatıldı:
+> - [VUK-115/2019-5](https://gib.gov.tr/mevzuat/kanun/434/sirkuler/726) (29/03/2019): muhtasar, damga vergisi, yıllık gelir vergisi ve geçici vergi. Yeni bir belirleme yapılıncaya kadar geçerlidir.
+> - [VUK-149/2022-12](https://gib.gov.tr/mevzuat/kanun/434/sirkuler/692) (22/12/2022): 1 No.lu KDV.
+> - [VUK-164/2024-2](https://gib.gov.tr/mevzuat/kanun/434/sirkuler/677) (10/02/2024): 2 No.lu KDV.
+> - GİB'in [Beyanname Verme ve Ödeme Süreleri](https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Fyararli-bilgiler%2FBeyannameVermeveOdemeSureleri.pdf) tablosu (15/01/2026) bu tarihleri birlikte verir. 7566 s.K. ile geri gelen 4. dönem geçici verginin 17 Şubat tarihi de tablodadır.
 >
 > Son günü her yıl GİB duyurusu ve sirkülerlerinden teyit et. Uzatmalar VUK sirküleriyle yapılır:
 > - **VUK-199/2026-5 (15/05/2026):** 26/05/2026'da biten muhtasar ve prim hizmet, konaklama vergisi ve damga vergisi beyannameleri 03/06/2026'ya; 01/06/2026'da biten KDV beyannameleri 05/06/2026'ya uzatıldı. Bunlar Nisan 2026 dönemine aittir.
@@ -194,8 +216,20 @@ Amortisman sınırında aracın **alındığı tarihteki** tutar uygulanır. Kay
   - Aynı Kanunun 10. maddesi mük. 257/1-(8)'deki "iki katına" ibaresini "beş katına" çevirdi; kapsamı teyit edilmedi.
 - **Tecil:** 7582 s.K. md.1 (RG 04/06/2026-33270) ile 6183 md.48 kapsamında azami süre 36 aydan 72 aya çıktı.
   - Kanundaki teminatsız tecil sınırı 50.000 TL'den 1.000.000 TL'ye yükseldi. CBK 11414 (RG 13/06/2026-33279) bu sınırı 10.000.000 TL olarak uygular. Sınır, tahsil dairesi itibarıyla tecil edilen borçların toplamına bakar; aşan kısmın yarısı kadar teminat istenir.
-  - Olağan tecil faizi 16/06/2026'dan itibaren yıllık %39'dur.
-  - Düşük faizli yapılandırma (Tahsilat GT Seri B Sıra 20, RG 16/06/2026-33282; faiz %29) için başvuru süresi 31/08/2026'da sona erdi. Serbest meslek kazanç defteri tutan avukat 48 taksit grubundadır. Başvuranların taksitleri ve ihlal kuralları sürüyor.
+  - Olağan tecil faizi: 16/06–26/11/2026 arası yıllık %39; **27/11/2026'dan itibaren yıllık %29** ([Tahsilat GT Seri C Sıra 10](https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm), RG 27/11/2026-33443). Geçiş: 27/11/2026'dan önceki başvuruda bu tarihe kadar o dönemin oranı, sonrası için %29 uygulanır. Daha önce tecil edilmiş borcun sonraki taksitlerinde Seri A Sıra 1 Tahsilat GT (A/11) esas alınır; şartlarına uygun süren tecillerde 03/12/2026'dan sonrası için aşağıdaki %18 geçerlidir.
+  - Önceki düşük faizli taksitlendirme (Seri B Sıra 20, RG 16/06/2026-33282; %29) için başvuru 31/08/2026'da bitti. Ayrıntı `mukellefiyet-istisna.md` §12'de.
+- **Yıllık %18 faizli taksitlendirme** ([Tahsilat GT Seri B Sıra 21](https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm), RG 03/12/2026-33449, aynı gün yürürlükte; GİB Yayın 622):
+  - **Kapsam:** vadesi 30/11/2026 (dahil) itibarıyla geçtiği hâlde 03/12/2026'ya kadar ödenmemiş, vergi dairelerince takip edilen borçlar. ÖTV, BSMV ve 2026 gelir veya kurumlar vergisine mahsup edilecek geçici vergi (ceza, gecikme zammı, gecikme faizi ve damga vergisiyle) kapsam dışıdır (md.3).
+  - **Başvuru:** 05/02/2027'ye kadar (dahil); GİB sitesi, Dijital Vergi Dairesi, e-Devlet veya vergi dairesi. Vergi dairesine olan borçların tümü için istenir; birden fazla daireye borç varsa her birine ayrı başvurulur (md.4).
+  - **Taksit:** aylık eşit taksit, ilki Şubat 2027. Bilanço veya işletme hesabı esasına göre defter tutmayanlar 60 taksit grubundadır; serbest meslek kazanç defteri tutan avukat bu gruptadır (çıkarım). KDV borcu (ceza, gecikme ve beyanname damga vergisi dahil) 36 taksittir. Daha az taksit istenebilir (md.5, 13/5).
+  - **Teminat:** 10.000.000 TL'ye kadar (dahil) aranmaz; aşan kısmın yarısı kadar istenir (md.8).
+  - **Süren teciller (Sıra 20 dahil):** şartlara uygun ödeniyorsa 03/12/2026'dan sonraki taksitler için başvuru gerekmez. Başvuru tarihinden 03/12/2026'ya kadar o dönemin oranı, 03/12/2026'dan itibaren %18 uygulanır. Yeni taksit sürelerinden yararlanmak için 05/02/2027'ye kadar başvurulur; toplam süre ilk başvurudan itibaren 6183 md.48'deki azami süreyi aşamaz (md.10).
+  - **Değerlendirmedeki talepler** kendiliğinden geçmez; 05/02/2027'ye kadar ayrıca başvurulur (md.11).
+  - **İhlal:** bir takvim yılında en fazla iki taksit süresinde ödenmez veya eksik ödenirse, izleyen taksit süresinde tamamlanması şartıyla ihlal sayılmaz. Son taksit izleyen ayın sonuna kadar ödenebilir (md.12).
+  - **Borç durum belgesi:** borcun belgede yer almaması için tecil edilen tutarın (tecil faizi hariç) en az %10'u ödenmiş olmalıdır; hiç ödeme yoksa tamamı, daha az ödenmişse kalanı yazılır (md.13/3).
+  - Özel kanunla yapılandırılmış ve ihlal olmamış borcun ödenmemiş taksitleri buraya alınamaz (md.13/2). Vadesi 30/11/2026'dan sonra olan borçlar ile süresinden sonraki başvurular olağan tecile tabidir (md.13/6).
+- **Gecikme zammı (6183 md.51):** 13/11/2025–26/11/2026 arası aylık %3,7; **27/11/2026'dan itibaren aylık %3,2** ([CBK 12028](https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf), RG 27/11/2026-33443).
+- **7440 s.K. yapılandırması:** 48 taksit seçip 2026'da üç taksiti aksatan borçlu, Aralık 2026'daki 43. taksiti 31/12/2026'ya kadar ödemezse yapılandırmayı ihlal eder (GİB duyurusu, 09/12/2026).
 - **Varlık barışı (KVK geçici 19; 7582 md.10):** Bildirim 31/07/2027'ye kadar yapılır.
   - Vergi %5'tir; vade ve tutma taahhüdüne göre %0–4'e iner. 01/01–31/07/2027 arasındaki bildirimlerde oran yarım puan artar.
   - Türkiye'de olup kanuni defterlerde yer almayan varlıklar defter tutan mükellefler için kapsamdadır. Mükellefiyeti olmayanlar, defter tutmayanlar ve mükellefiyetiyle ilişkilendirmeden yararlanmak isteyen gelir vergisi mükellefleri de Türkiye'de olup bankada veya aracı kurumda bulunmayan para, altın, döviz ve menkul kıymetleri bildirebilir. Şart: varlıkları bildirim tarihinde banka veya aracı kurumdaki hesaba yatırıp belgelemek (Seri No 1 Genel Tebliğ, RG 04/07/2026-33300).
@@ -208,12 +242,16 @@ Amortisman sınırında aracın **alındığı tarihteki** tutar uygulanır. Kay
   - Kapsam: her bir vergi dairesine **5.000.000 TL** ve üzeri borcu olan veya bu tutar ve üzerinde kesinleşen vergi ve cezası bulunan mükellefler. Eşik vergi dairesi bazındadır.
   - Borç ölçütü: 31/12/2025 itibarıyla vadesi geldiği hâlde **20/11/2026** itibarıyla ödenmemiş olan ve nev'i itibarıyla 293 Sıra No.lu VUK GT kapsamındaki vergi ve cezalar. Çıkarım: 20/11/2026'ya kadar ödenen borç listeye girmez.
   - Tarhiyat ölçütü: 01/06/2025–31/05/2026 arasında kesinleşen ikmalen, re'sen veya idarece tarhiyatlar. Bu liste borç ödenmiş olsa da kesinleşmeye bakar (293 I-A; ayrıntısı teyit edilmedi).
-  - Açıklama: 01–15/12/2026 vergi dairelerinin ilan yerlerinde, 16–30/12/2026 GİB internet sitesinde (tarihler dahil).
-  - Kapsam dışı (md.3): 6736, 7020, 7143, 7256, 7326 ve 7440 sayılı Kanunlara göre yapılandırması devam eden alacaklar ile belediyelerin 5216 geçici 3, 5393 geçici 5 ve 6111 md.167 kapsamındaki 31/12/2004 ve öncesi vadeli borçları. 6183 md.48 tecili ve 2026 düşük faizli yapılandırması (Tahsilat GT Seri B Sıra 20) md.3'te sayılmamıştır; tecilli borcun listeye girip girmediği teyit edilmedi.
+  - Açıklama: 01–15/12/2026 vergi dairelerinin ilan yerlerinde, 16–30/12/2026 GİB internet sitesinde (tarihler dahil; GİB listelerin açıklandığını 16/12/2026'da duyurdu).
+  - Kapsam dışı (md.3): 6736, 7020, 7143, 7256, 7326 ve 7440 sayılı Kanunlara göre yapılandırması devam eden alacaklar ile belediyelerin 5216 geçici 3, 5393 geçici 5 ve 6111 md.167 kapsamındaki 31/12/2004 ve öncesi vadeli borçları. 6183 md.48 tecili ve 2026 düşük faizli yapılandırması (Tahsilat GT Seri B Sıra 20) md.3'te sayılmamıştır; tecilli borcun listeye girip girmediği teyit edilmedi. Sıra 21 taksitlendirmesi 20/11/2026'dan sonra çıktığı için bu yılki ölçütü değiştirmez (çıkarım).
   - Geçerliliğini koruyan yürütmenin durdurulması kararı bulunan borç açıklanmaz (293 I-B/f; ikincil kaynaktan okundu, güven orta).
   - Tahsil kabiliyeti olmayan alacaklar listede "Alacağın tahsil kabiliyeti bulunmamaktadır." notuyla gösterilir (md.2/1-d).
   - Serbest meslek kazancına, e-SMM'ye ve bu dosyadaki tutarlara etkisi yok. Avukat için önemi: kendi borcu veya müvekkil danışmanlığı (20/11/2026'dan önce ödeme, yürütmeyi durdurma).
-- **1 No.lu KDV beyannamesi (Ekim/2026 döneminden itibaren; Dijital Vergi Dairesi duyurusu):** "Matrah → Diğer İşlemler" tablosuna 511 "Vergiye Tabi Olmayan İşlemler" eklendi (matrahı toplam matrahı etkilemez; vergisi hesaplanan KDV'ye eklenir). "Teslim ve Hizmetlerin Karşılığını Teşkil Eden Bedel (Kümülatif)" alanı kaldırıldı. KDV oranı, tevkifat ve beyan süresi değişmedi. Bkz. `diger.md` §2.
+- **1 No.lu KDV beyannamesi (Ekim/2026 döneminden itibaren):** 511 "Vergiye Tabi Olmayan İşlemler" satırı eklendi, kümülatif bedel alanı kaldırıldı. GİB'in 26/11/2026 duyurusuna göre 511, vergiye tabi olmayan işlemlerle ilgili daha önce indirilmiş KDV varsa bu tutarın beyanı içindir. KDV oranı, tevkifat ve beyan süresi değişmedi. Ayrıntı `diger.md` §2'de.
+- **e-Belge ve ÖKC tebliğleri:**
+  - [VUK GT 598](https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-2.htm) (RG 24/11/2026-33440, yürürlük 01/01/2027) 509'u değiştirir: e-SMM bilgi fişi kalkar. YN ÖKC kullanmayan avukata yeni zorunluluk getirdiği görülmedi. Bkz. `smm-belge-duzeni.md` §1.
+  - [VUK GT 600](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm) (RG 16/12/2026-33462, yürürlük 01/01/2027): e-Belge de ödemesi de YN ÖKC'den yapılırsa kâğıt çıktı zorunludur. VUK GT 601 (aynı sayı, yayımı tarihinde yürürlükte) ÖKC servis ve bildirim kurallarını değiştirir. İkisi de YN ÖKC kullanmayan avukatı etkilemez.
+- **Yurt dışı ödemeleri:** [CBK 12107](https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf) (RG 10/12/2026-33456, yürürlük 01/01/2027) Bahamalar ve Curaçao'da yerleşik olan veya faaliyette bulunanlara yapılan ödemelerde, sayılan istisnalar dışında %30 kesinti öngörür. Bu yerlerdeki meslektaşa ödenen ücretin de %30'a girmesi çıkarımdır. Diğer ülkelerdeki kural için `diger.md` §3.
 - **AAÜT:** Yeni tarife RG 03/11/2026-33419 ile yayımlandı ve aynı gün yürürlüğe girdi (asliye maktu 62.000 TL; icra eşiği 78.125 TL; arabuluculuk eşiği 62.500 TL). 04/11/2025 tarifesi 02/11/2026'ya kadar verilen hükümlerde uygulanır; o tarifenin değişiklikleri RG 08/01/2026-33131 ve 28/03/2026-33207. Bkz. `aaut.md`.
 - **CMK Ücret Tarifesi 2026:** RG 08/01/2026-33131 (2025 tarifesi: RG 01/02/2025-32800). Hukuki yardımın yapıldığı tarihteki tarife uygulanır. Bkz. `ek-faaliyetler.md`.
 - **Arabuluculuk ve Bilirkişilik Asgari Ücret Tarifeleri 2026:** RG 26/12/2025-33119, yürürlük 01/01/2026. Arabuluculukta anlaşma halinde ücret 9.000 TL'den az olamaz; ticari uyuşmazlık ve ortaklığın giderilmesinde alt sınır 13.000 TL'dir. Saatlik tutarlar tebliğ ekindeki tablodadır. Bkz. `ek-faaliyetler.md`.
@@ -221,13 +259,17 @@ Amortisman sınırında aracın **alındığı tarihteki** tutar uygulanır. Kay
   - HMK 362/3-b: BAM'ın istinafı kabul ederek yeniden esas hakkında verdiği karar temyiz sınırının altındaysa ve yalnız vekalet ücreti veya yargılama giderine ilişkinse temyiz edilemez.
   - İYUK 46/2-f: 46/1 kapsamı dışındaki davalarda BİM'in kaldırma üzerine yeniden verdiği kararlardan yalnız vekalet ücreti ve yargılama giderine ilişkin olanlar temyiz edilemez. Yürürlükten sonra verilen BİM kararlarına uygulanır.
   - İdare ve vergi mahkemelerinde tek hakim sınırı 486.000 TL oldu (2576 md.7). Yürürlükten sonra açılan davalara uygulanır.
-  - Kanuni faiz TCMB kısa vadeli reeskont oranının %80'i oldu.
+  - Kanuni faiz (3095 md.1): önceki yılın 31 Aralık günü uygulanan TCMB kısa vadeli reeskont oranının %80'i. 30 Haziran'daki oran beş puan veya daha çok farklıysa yılın ikinci yarısında o oranın %80'i uygulanır. TCMB oranları [17/12/2026'dan itibaren](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf) reeskontta %36,75, avansta %37,75'tir (RG 17/12/2026-33463). 2027'nin ilk yarısı için 31/12/2026'da geçerli oranı teyit etmeden kanuni faiz hesaplama.
   - Vergi kanunlarını değiştiren hüküm yok.
 - **Diğer 2026 kanunları:** 7573–7595 arasında serbest meslek kazancını doğrudan etkileyen başka vergi hükmü yok. 7577, GVK 41/1-12'yi (şans oyunu reklam giderleri) ve KDVK 17/4-ğ'yi ekledi.
+  - 7596 (RG 27/10/2026-33413; tasfiye edilen yatırım fonları) ve 7597 (RG 14/11/2026-33430; uluslararası anlaşma) konuları itibarıyla ilgisiz; tam metinleri vergi hükmü yönünden okunmadı.
+  - 7598 (RG 28/11/2026-33444; Türk Kızılay): bağış indirimine ilişkin hüküm yok.
+  - [7599](https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm) (RG 10/12/2026-33456): GVK, KDVK ve VUK'u değiştirmez. 4447 geçici md.10'daki işveren teşvikinin süresi 31/12/2028'e uzadı (avukat bürosunu kapsadığı teyit edilmedi). 5510 md.60/1-(g) kapsamındaki 01/01/2017 öncesi ödenmemiş GSS primlerinin tahsilinden vazgeçildi; ödenmiş olan iade edilmez.
+- **İzlenecek taslaklar (22/12/2026 itibarıyla yürürlükte değil):** KDV GUT değişikliği (Seri 59; metninde serbest meslek veya kısmi tevkifat değişikliği yok), VUK GT 507 değişikliği ve YN ÖKC muafiyeti tebliği (görüş süresi 28/12/2026). Taslaktaki tutarları kullanma.
 - **Değişmeyenler:**
   - %20 serbest meslek stopajı.
   - GVK 94/3. AYM, E.2024/94, K.2025/179 (10/09/2025; RG 23/12/2025-33116) ile iptal talebini reddetti.
   - 311 GVGT md.25-26.
-  - e-SMM (509 Sıra No.lu VUK GT). 589 Sıra No.lu VUK GT yalnız e-Arşiv faturayı ilgilendiriyor.
+  - e-SMM düzenleme zorunluluğu (509 Sıra No.lu VUK GT; 598'in etkisi yukarıda). 589 Sıra No.lu VUK GT yalnız e-Arşiv faturayı ilgilendiriyor.
   - %5 uyum indirimi şartları.
   - GVK 69 hasılat tespiti (326 Seri No.lu GVGT).

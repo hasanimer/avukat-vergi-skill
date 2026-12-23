@@ -5,6 +5,8 @@ Tarifeler (Türkiye Barolar Birliği; her biri yayımı tarihinde yürürlüğe 
   2026-11-03  RG 03/11/2026, sayı 33419 (öntanımlı)
   2025-11-04  RG 04/11/2025, sayı 33067; değişiklikler RG 08/01/2026-33131 (md.10/2 mülga) ve
               RG 28/03/2026-33207 (md.14/5)
+  2024-10-03  RG 03/10/2024, sayı 32681
+  2023-09-21  RG 21/09/2023, sayı 32316 (en eski)
 Hükmün verildiği / hukuki yardımın tamamlandığı tarihteki tarife uygulanır (md.21): --hukum-tarihi
 GG.AA.YYYY ile tarife kendiliğinden seçilir, --tarife ile elle seçilir. Yeni tarife yayımlanınca
 TARIFELER sözlüğüne yeni anahtar ekleyin.
@@ -36,6 +38,104 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from smm_hesap import D, makbuz, oran_coz, r2, tarih_duzelt, tarih_gecerli, tl  # noqa: E402
 
 TARIFELER = {
+    "2023-09-21": {
+        "kunye": "AAÜT, RG 21/09/2023-32316",
+        "nispi": [(200000, "0.16"), (200000, "0.15"), (400000, "0.14"), (600000, "0.11"),
+                  (800000, "0.08"), (1000000, "0.05"), (1200000, "0.03"), (1400000, "0.02"),
+                  (None, "0.01")],
+        "icra_maktu_esik": 22500,
+        "icra_maktu_tavan": "asıl alacağı",
+        "arabuluculuk_maktu_esik": 28750,
+        "arabuluculuk_anlasmazlik": 4600,
+        "maktu": {
+            "icra-dairesi": (1, 3600), "icra-mahkemesi": (2, 4200), "icra-mahkemesi-durusmali": (3, 6800),
+            "tahliye-icra": (4, 7400), "icra-ceza": (5, 5600), "cocuk-teslimi": (None, None),
+            "sorusturma": (6, 5300), "sulh-hukuk": (7, 10700), "sulh-ceza": (8, 8000), "asliye": (9, 17900),
+            "tuketici": (10, 9000), "fsmh": (11, 25500), "agir-ceza": (12, 29800), "cocuk": (13, 17000),
+            "cocuk-agir-ceza": (14, 29800), "askerlik-disiplin": (15, 11700), "idare-durusmasiz": ("16a", 10500),
+            "idare-durusmali": ("16b", 20900), "bam-ilk-derece": ("17a", 16500),
+            "bam-istinaf-tek-durusma": ("17b", 10200), "bam-istinaf-cok-durusma": ("17c", 20400),
+            "sayistay-durusmasiz": ("18a", 17100), "sayistay-durusmali": ("18b", 32000),
+            "yargitay-ilk-derece": (19, 32000), "danistay-ilk-durusmasiz": ("20a", 17100),
+            "danistay-ilk-durusmali": ("20b", 34200), "temyiz-durusmasi": (21, 17100), "uyusmazlik": (22, 19800),
+            "aym-yuce-divan": ("23a", 67700), "aym-bireysel-durusmasiz": ("23b", 18800),
+            "aym-bireysel-durusmali": ("23b", 37600), "aym-diger": ("23c", 38800),
+        },
+        "diger": {
+            "Büroda sözlü danışma (ilk saat / sonraki her saat)": "2.300 / 1.300",
+            "Çağrı üzerine gidilen yerde sözlü danışma (ilk saat / sonraki)": "4.800 / 2.500",
+            "Yazılı danışma (ilk saat / sonraki)": "4.800 / 2.300",
+            "Dilekçe, ihbarname, ihtarname, protesto": "3.600",
+            "Kira sözleşmesi ve benzeri": "4.400",
+            "Tüzük, yönetmelik, miras sözleşmesi, vasiyetname, vakıf senedi": "19.000",
+            "Şirket ana sözleşmesi, devir/birleşme vb. ticari sözleşmeler": "11.400",
+            "Arabuluculuk anlaşmazlıkla sonuçlanırsa taraf vekili (md.16/2-c)": "4.600",
+            "İş takibi: belgelendirme, tahsil, örnek çıkarma": "3.800",
+            "İş takibi: hakkın doğumu/tespiti/tescili/nakli/sona ermesi": "6.300",
+            "İş takibi: ipotek tesis/fek vb. sürekli sözleşmeli bankalar için her işlem": "1.300",
+            "Tüzel kişi tacir ana sözleşmesinin onanması, ruhsat, imtiyaz, devir, vatandaşlık işleri": "31.900",
+            "Vergi uzlaşma komisyonlarında takip": "12.900",
+            "Uluslararası yargı yerleri (duruşmasız / duruşmalı)": "63.300 / 109.400",
+            "Tüketici hakem heyetleri (6502 s.K. 70/1 saklı; asıl alacağı geçemez)": "3.200",
+            "Yapı kooperatifi sözleşmeli avukat aylık (Av.K. 35)": "10.500",
+            "Anonim şirket sözleşmeli avukat aylık (Av.K. 35)": "15.800",
+            "Özel/tüzel kişi ve kamu kurumu sözleşmeli avukat aylık": "15.800",
+            "İhtiyati haciz/tedbir, delil tespiti vb. (duruşmasız / duruşmalı)": "4.700 / 5.900",
+            "Ortaklığın giderilmesi satış memurluğu işleri": "7.600",
+            "Ortaklığın giderilmesi ve taksim davaları": "17.400",
+            "Vergi mahkemelerinde dava (duruşmasız / duruşmalı) — ikinci kısım birinci bölüm 4": "10.500 / 20.900",
+            "Tüketici mahkemelerinde kredi taksit/faiz uyarlama davaları": "8.700",
+        },
+    },
+    "2024-10-03": {
+        "kunye": "AAÜT, RG 03/10/2024-32681",
+        "nispi": [(400000, "0.16"), (400000, "0.15"), (800000, "0.14"), (1200000, "0.11"),
+                  (1600000, "0.08"), (2000000, "0.05"), (2400000, "0.03"), (2800000, "0.02"),
+                  (None, "0.01")],
+        "icra_maktu_esik": 37500,
+        "icra_maktu_tavan": "asıl alacağı",
+        "arabuluculuk_maktu_esik": 43750,
+        "arabuluculuk_anlasmazlik": 7000,
+        "maktu": {
+            "icra-dairesi": (1, 6000), "icra-mahkemesi": (2, 7000), "icra-mahkemesi-durusmali": (3, 12000),
+            "tahliye-icra": (4, 13500), "icra-ceza": (5, 10000), "cocuk-teslimi": (6, 12000),
+            "sorusturma": (7, 8000), "sulh-hukuk": (8, 18000), "sulh-ceza": (9, 13500), "asliye": (10, 30000),
+            "tuketici": (11, 15000), "fsmh": (12, 40000), "agir-ceza": (13, 48000), "cocuk": (14, 30000),
+            "cocuk-agir-ceza": (15, 48000), "askerlik-disiplin": (16, 18000), "idare-durusmasiz": ("17a", 18000),
+            "idare-durusmali": ("17b", 36000), "bam-ilk-derece": ("18a", 25000),
+            "bam-istinaf-tek-durusma": ("18b", 16000), "bam-istinaf-cok-durusma": ("18c", 32000),
+            "sayistay-durusmasiz": ("19a", 24000), "sayistay-durusmali": ("19b", 46500),
+            "yargitay-ilk-derece": (20, 46500), "danistay-ilk-durusmasiz": ("21a", 28000),
+            "danistay-ilk-durusmali": ("21b", 56000), "temyiz-durusmasi": (22, 28000), "uyusmazlik": (23, 30000),
+            "aym-yuce-divan": ("24a", 90000), "aym-bireysel-durusmasiz": ("24b", 30000),
+            "aym-bireysel-durusmali": ("24b", 60000), "aym-diger": ("24c", 65000),
+        },
+        "diger": {
+            "Büroda sözlü danışma (ilk saat / sonraki her saat)": "3.500 / 1.500",
+            "Çağrı üzerine gidilen yerde sözlü danışma (ilk saat / sonraki)": "6.000 / 3.000",
+            "Yazılı danışma (ilk saat / sonraki)": "6.000 / 3.000",
+            "Dilekçe, ihbarname, ihtarname, protesto": "4.500",
+            "Kira sözleşmesi ve benzeri": "6.000",
+            "Tüzük, yönetmelik, miras sözleşmesi, vasiyetname, vakıf senedi": "24.000",
+            "Şirket ana sözleşmesi, devir/birleşme vb. ticari sözleşmeler": "16.000",
+            "Arabuluculuk anlaşmazlıkla sonuçlanırsa taraf vekili (md.16/2-c)": "7.000",
+            "İş takibi: belgelendirme, tahsil, örnek çıkarma": "5.000",
+            "İş takibi: hakkın doğumu/tespiti/tescili/nakli/sona ermesi": "9.000",
+            "İş takibi: ipotek tesis/fek vb. sürekli sözleşmeli bankalar için her işlem": "2.250",
+            "Tüzel kişi tacir kuruluş, ruhsat, imtiyaz, devir, vatandaşlık işleri": "45.000",
+            "Vergi uzlaşma komisyonlarında takip": "18.000",
+            "Uluslararası yargı yerleri (duruşmasız / duruşmalı)": "80.000 / 150.000",
+            "Tüketici hakem heyetleri (6502 s.K. 70/1 saklı; asıl alacağı geçemez)": "5.000",
+            "Yapı kooperatifi sözleşmeli avukat aylık (Av.K. 35)": "19.200",
+            "Anonim şirket sözleşmeli avukat aylık (Av.K. 35)": "32.000",
+            "Özel/tüzel kişi ve kamu kurumu sözleşmeli avukat aylık": "25.000",
+            "İhtiyati haciz/tedbir, delil tespiti vb. (duruşmasız / duruşmalı)": "7.500 / 9.500",
+            "Ortaklığın giderilmesi satış memurluğu işleri": "12.500",
+            "Ortaklığın giderilmesi ve taksim davaları": "28.500",
+            "Vergi mahkemelerinde dava (duruşmasız / duruşmalı) — ikinci kısım birinci bölüm 4": "18.000 / 36.000",
+            "Tüketici mahkemelerinde kredi taksit/faiz uyarlama davaları": "14.000",
+        },
+    },
     "2025-11-04": {
         "kunye": "AAÜT, RG 04/11/2025-33067 (değ. RG 08/01/2026-33131, RG 28/03/2026-33207)",
         # Üçüncü kısım: (dilim genişliği, oran); son dilim sınırsız
@@ -167,17 +267,35 @@ def nispi(deger, tarife=VARSAYILAN) -> Decimal:
     return r2(toplam)
 
 
+def nispi_notu(deger, tarife) -> str | None:
+    """2023 tarifesinin üçüncü kısmındaki iç tutarsızlık için uyarı."""
+    if tarife == "2023-09-21" and deger is not None and D(deger) > D(5600000):
+        return ("⚖️ 2023 tarifesinde dilim genişliklerinin toplamı 5.800.000 TL, son satır ise '5.600.000 TL'dan yukarısı' "
+                "der (RG ekinin iç tutarsızlığı). Betik dilim genişliklerini esas alır (çıkarım); son satıra göre sonuç "
+                "en çok 2.000 TL daha düşük olur.")
+    return None
+
+
+def maktu_kalem(tarife, anahtar) -> tuple:
+    """(sıra, tutar). Anahtar geçersizse veya o tarifede ayrı sıra yoksa ValueError."""
+    m = TARIFELER[tarife]["maktu"]
+    if anahtar not in m:
+        raise ValueError(f"Bilinmeyen mahkeme anahtarı: '{anahtar}'. Geçerli anahtarlar: {', '.join(m)}")
+    if m[anahtar][1] is None:
+        raise ValueError(f"'{anahtar}' için {TARIFELER[tarife]['kunye']} ekinde ayrı sıra yok; "
+                         "tarifede yazılı olmayan işte benzer işin ücreti esas alınır (md.20).")
+    return m[anahtar]
+
+
 def karsi_taraf(deger=None, mahkeme="asliye", tur="dava", odeme_suresinde=False, tarife=VARSAYILAN,
                 asil_alacak=None) -> dict:
     """tur: dava | icra | arabuluculuk-anlasma | maddi-tazminat-red | para-disi"""
     t = TARIFELER[tarife]
     notlar = []
-    if mahkeme not in t["maktu"]:
-        raise ValueError(f"Bilinmeyen mahkeme anahtarı: '{mahkeme}'. Geçerli anahtarlar: {', '.join(t['maktu'])}")
+    maktu = D(maktu_kalem(tarife, mahkeme)[1])
     if tur not in ("para-disi", "maddi-tazminat-red") and (deger is None or D(deger) <= 0):
         raise ValueError("Dava/takip değeri verilmedi. Konusu para olan işte değeri yazın (ör. karsi-taraf 250000), "
                          "konusu para olmayan işte --tur para-disi, kararda yazan ücret için --hukmedilen kullanın.")
-    maktu = D(t["maktu"][mahkeme][1])
     if tur == "para-disi":
         ucret = maktu
         notlar.append(f"Konusu para olmayan iş: {mahkeme} maktu ücreti (ikinci kısım ikinci bölüm).")
@@ -208,7 +326,7 @@ def karsi_taraf(deger=None, mahkeme="asliye", tur="dava", odeme_suresinde=False,
     elif tur == "arabuluculuk-anlasma":
         if D(deger) <= D(t["arabuluculuk_maktu_esik"]):
             ucret = r2(D(t["arabuluculuk_anlasmazlik"]) * D("1.25"))
-            notlar.append(f"≤ {tl(t['arabuluculuk_maktu_esik'])} TL: birinci kısım birinci bölüm 6 maktu ücreti "
+            notlar.append(f"≤ {tl(t['arabuluculuk_maktu_esik'])} TL: md.16/2-c maktu ücreti "
                           f"({tl(t['arabuluculuk_anlasmazlik'])}) + 1/4 fazlası (md.16/2-a).")
         else:
             ucret = r2(nispi(deger, tarife) * D("1.25"))
@@ -223,6 +341,11 @@ def karsi_taraf(deger=None, mahkeme="asliye", tur="dava", odeme_suresinde=False,
         if ucret > D(deger):
             ucret = D(deger)
             notlar.append("Ücret kabul/red edilen miktarı geçemez (md.13/2).")
+    if (tur == "dava" or (tur == "icra" and D(deger) > D(t["icra_maktu_esik"]))
+            or (tur == "arabuluculuk-anlasma" and D(deger) > D(t["arabuluculuk_maktu_esik"]))):
+        uyari = nispi_notu(deger, tarife)
+        if uyari:
+            notlar.append(uyari)
     if tur == "icra":
         notlar.append("İcra dairesinde ücret tarifeye göre hesaplanır; md.3/1'deki 3 kata kadar artırma "
                       "yargı yerlerinin hükmettiği ücret içindir.")
@@ -295,10 +418,31 @@ def test() -> int:
     esit("2026 62.000 kamu idaresi 5/10 → ödenecek", vergi_karsiligi(62000, kdv_tevkifat="5/10")["tahsil_edilecek"], 46500)
     esit("2026 arabuluculuk 60.000 anlaşma", karsi_taraf(60000, tur="arabuluculuk-anlasma", tarife=y)["ucret"], 12500)
     esit("2026 para dışı asliye", karsi_taraf(mahkeme="asliye", tur="para-disi", tarife=y)["ucret"], 62000)
-    dogru("İki tarifede aynı maktu anahtarları", set(TARIFELER[e]["maktu"]) == set(TARIFELER[y]["maktu"]))
+    b, c = "2023-09-21", "2024-10-03"   # RG 21/09/2023-32316, RG 03/10/2024-32681
+    esit("2023 nispi 200.000", nispi(200000, b), 32000)
+    esit("2023 nispi 400.000", nispi(400000, b), 62000)
+    esit("2023 icra eşiği × %16 = icra maktu", nispi(22500, b), 3600)
+    esit("2023 arabuluculuk eşiği × %16 = anlaşmazlık maktu", nispi(28750, b), 4600)
+    esit("2023 asliye para dışı", karsi_taraf(tur="para-disi", tarife=b)["ucret"], 17900)
+    dogru("2023, 5.600.000 TL üstü → tutarsızlık notu", any("5.800.000" in n for n in karsi_taraf(6000000, tarife=b)["notlar"]))
+    dogru("2023, 5.600.000 TL → not yok", not any("5.800.000" in n for n in karsi_taraf(5600000, tarife=b)["notlar"]))
+    reddeder("2023 çocuk teslimi → ayrı sıra yok hatası", lambda: karsi_taraf(tur="para-disi", mahkeme="cocuk-teslimi", tarife=b))
+    esit("2024 nispi 400.000", nispi(400000, c), 64000)
+    esit("2024 nispi 800.000", nispi(800000, c), 124000)
+    esit("2024 nispi 11.600.000", nispi(11600000, c), 724000)
+    esit("2024 icra eşiği × %16 = icra maktu", nispi(37500, c), 6000)
+    esit("2024 arabuluculuk eşiği × %16 = anlaşmazlık maktu", nispi(43750, c), 7000)
+    esit("2024 asliye 100.000 → maktu 30.000", karsi_taraf(100000, tarife=c)["ucret"], 30000)
+    esit("2024 çocuk teslimi", karsi_taraf(tur="para-disi", mahkeme="cocuk-teslimi", tarife=c)["ucret"], 12000)
+    dogru("Bütün tarifelerde aynı maktu anahtarları", len({frozenset(t["maktu"]) for t in TARIFELER.values()}) == 1)
     dogru("Hüküm 02.11.2026 → 2025 tarifesi", tarife_sec("02.11.2026") == e)
     dogru("Hüküm 03.11.2026 → 2026 tarifesi", tarife_sec("03.11.2026") == y)
-    reddeder("Hüküm 01.10.2025 → tarife yok hatası", lambda: tarife_sec("01.10.2025"))
+    dogru("Hüküm 03.11.2025 → 2024 tarifesi", tarife_sec("03.11.2025") == c)
+    dogru("Hüküm 04.11.2025 → 2025 tarifesi", tarife_sec("04.11.2025") == e)
+    dogru("Hüküm 03.10.2024 → 2024 tarifesi", tarife_sec("03.10.2024") == c)
+    dogru("Hüküm 02.10.2024 → 2023 tarifesi", tarife_sec("02.10.2024") == b)
+    dogru("Hüküm 21.09.2023 → 2023 tarifesi", tarife_sec("21.09.2023") == b)
+    reddeder("Hüküm 20.09.2023 → tarife yok hatası", lambda: tarife_sec("20.09.2023"))
     reddeder("Değersiz dava → hata (0 TL değil)", lambda: karsi_taraf(None, "asliye"))
     reddeder("Değersiz icra → hata", lambda: karsi_taraf(D(0), tur="icra"))
     reddeder("Bilinmeyen mahkeme → hata", lambda: karsi_taraf(100000, "yok-boyle"))
@@ -331,7 +475,7 @@ def main(argv=None) -> int:
     k.add_argument("--tur", default="dava", choices=["dava", "icra", "arabuluculuk-anlasma", "maddi-tazminat-red", "para-disi"])
     k.add_argument("--odeme-suresinde", action="store_true")
     k.add_argument("--asil-alacak", "--kesinlesen", dest="asil_alacak", type=D,
-                   help="Ücretin üst sınırı: icrada 2026 tarifesinde takipte kesinleşen miktar, 2025 tarifesinde asıl alacak; "
+                   help="Ücretin üst sınırı: icrada 2026 tarifesinde takipte kesinleşen miktar, önceki tarifelerde asıl alacak; "
                    "arabuluculukta asıl alacak")
     k.add_argument("--hukmedilen", type=D, help="Kararda yazan ücret (verilirse tarife hesabı atlanır)")
     k.add_argument("--kdv-haric", action="store_true", help="Kararda 'KDV hariç' ibaresi varsa")
@@ -359,16 +503,17 @@ def calistir(a) -> int:
     t = TARIFELER[a.tarife]
     if a.komut == "nispi":
         print(f"{t['kunye']} üçüncü kısım: {tl(a.deger)} → {tl(nispi(a.deger, a.tarife))} TL")
+        if nispi_notu(a.deger, a.tarife):
+            print(f"NOT: {nispi_notu(a.deger, a.tarife)}")
     elif a.komut == "maktu":
         if a.mahkeme:
-            if a.mahkeme not in t["maktu"]:
-                raise ValueError(f"Bilinmeyen mahkeme anahtarı: '{a.mahkeme}'. Geçerli anahtarlar: {', '.join(t['maktu'])}")
-            sira, u = t["maktu"][a.mahkeme]
+            sira, u = maktu_kalem(a.tarife, a.mahkeme)
             print(f"{a.mahkeme} (ikinci kısım ikinci bölüm sıra {sira}): {tl(u)} TL")
         else:
             print(f"{t['kunye']} — ikinci kısım ikinci bölüm")
             for k_, (sira, u) in t["maktu"].items():
-                print(f"{k_:<28} sıra {str(sira):<4} {tl(u):>12} TL")
+                print(f"{k_:<28} sıra {str(sira):<4} {tl(u):>12} TL" if u is not None else
+                      f"{k_:<28} bu tarifede ayrı sıra yok (md.20)")
             print("\nDiğer kalemler:")
             for k_, u in t["diger"].items():
                 print(f"  {k_}: {u} TL")

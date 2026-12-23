@@ -11,7 +11,7 @@
 [![Paket kontrolü](https://img.shields.io/github/actions/workflow/status/hasanimer/avukat-vergi-skill/validate.yml?branch=main&style=flat-square&label=paket%20kontrol%C3%BC&labelColor=0f1b33)](https://github.com/hasanimer/avukat-vergi-skill/actions/workflows/validate.yml)
 ![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-D97757?style=flat-square&labelColor=0f1b33)
 ![Python](https://img.shields.io/badge/Python-3.9%2B%20%C2%B7%20yaln%C4%B1z%20stdlib-3776AB?style=flat-square&labelColor=0f1b33)
-![Güncellik](https://img.shields.io/badge/g%C3%BCncellik-11.11.2026-c99a3b?style=flat-square&labelColor=0f1b33)
+![Güncellik](https://img.shields.io/badge/g%C3%BCncellik-23.12.2026-c99a3b?style=flat-square&labelColor=0f1b33)
 [![Lisans](https://img.shields.io/badge/lisans-MIT-2ea44f?style=flat-square&labelColor=0f1b33)](LICENSE)
 
 **[Kurulum](#-kurulum)** · **[Örnekler](#-örnekler)** · **[Ne sorabilirsiniz?](#-ne-sorabilirsiniz)** · **[Kaynaklar](#-kaynaklar)** · **[Yol haritası](#-yol-haritası)**
@@ -31,9 +31,9 @@ Her cevap bir **GİB rehberi sayfasına, özelgeye ya da mevzuat maddesine** day
 <table>
 <tr>
 <td align="center" width="25%"><h3>590</h3><sub>GİB Serbest Meslek Kazancı Rehberi<br/>(Şubat 2026), sayfa referanslı</sub></td>
-<td align="center" width="25%"><h3>450+</h3><sub>avukatlıkla ilgili GİB özelgesi tarandı;<br/>256'sı tam metniyle pakette</sub></td>
+<td align="center" width="25%"><h3>450+</h3><sub>avukatlıkla ilgili GİB özelgesi tarandı;<br/>381'i tam metniyle pakette</sub></td>
 <td align="center" width="25%"><h3>2026</h3><sub>tarife, had ve cezalar<br/>332 GVGT · 588 VUK GT · 71 DVK GT</sub></td>
-<td align="center" width="25%"><h3>113 ✓</h3><sub>öz-sınama + 12 senaryo testi<br/>(bağımsız hakem: 9,1/10)</sub></td>
+<td align="center" width="25%"><h3>143 ✓</h3><sub>öz-sınama + 12 senaryo testi<br/>(bağımsız hakem: 9,1/10)</sub></td>
 </tr>
 </table>
 
@@ -236,7 +236,7 @@ scripts/smm_hesap.py parametre    --yil 2026
 scripts/aaut_hesap.py karsi-taraf <değer> --mahkeme asliye [--tur dava|icra|arabuluculuk-anlasma] [--odeme-suresinde]
 scripts/aaut_hesap.py karsi-taraf --hukmedilen 45000 [--kdv 10] [--kdv-haric] [--odeyen-gercek-kisi] [--kdv-tevkifat 5/10]
 scripts/aaut_hesap.py maktu | nispi <değer>
-scripts/ozelge_guncelle.py        [--terim avukat] [--sadece-yeni]
+scripts/ozelge_guncelle.py        [--terim avukat] [--sadece-yeni] | --tara ["süzgeç"] [--metinde] | --id 23645,26485
 ```
 
 </details>
@@ -247,7 +247,7 @@ scripts/ozelge_guncelle.py        [--terim avukat] [--sadece-yeni]
 |:---:|---|---|
 | 📘 | GİB, *Serbest Meslek Kazancı Elde Eden Mükellefler İçin Vergi Rehberi*, Şubat 2026, Yayın No 590 | [`rehber-590-avukat.md`](references/rehber-590-avukat.md) |
 | 🧮 | 332 Seri No.lu GVGT · 588 Sıra No.lu VUK GT · 71 Seri No.lu DVK GT (RG 31.12.2025, 33124 5. Mük.) | [`parametreler.md`](references/parametreler.md) |
-| ⚖️ | Avukatlık Asgari Ücret Tarifesi: RG 03.11.2026, 33419 (güncel) ve RG 04.11.2025, 33067 (02.11.2026'ya kadarki hükümler; değişiklikler 08.01.2026 ve 28.03.2026) | [`aaut.md`](references/aaut.md) |
+| ⚖️ | Avukatlık Asgari Ücret Tarifesi: RG 03.11.2026, 33419 (güncel) ve RG 04.11.2025, 33067 (02.11.2026'ya kadarki hükümler; değişiklikler 08.01.2026 ve 28.03.2026); önceki hükümler için RG 03.10.2024, 32681 ve RG 21.09.2023, 32316 | [`aaut.md`](references/aaut.md) |
 | 🧾 | KDV GUT I/C-2.1.3.2.13 ve I/C-2.1.3.4.1 · Seri 36 ve 50 · 2007/13033 BKK (II) 32 | [`kdv.md`](references/kdv.md) |
 | 📄 | GVK 94/3 · 311 Seri No.lu GVGT md. 25–26 · GİB özelgeleri | [`vekalet-ucreti.md`](references/vekalet-ucreti.md) |
 | 🧾 | e-SMM, akdi ücret, masraf avansı, tahsil zamanı · 509 Sıra No.lu VUK GT | [`smm-belge-duzeni.md`](references/smm-belge-duzeni.md) |
@@ -256,7 +256,7 @@ scripts/ozelge_guncelle.py        [--terim avukat] [--sadece-yeni]
 | 🪪 | Mükellefiyet, genç girişimci (GVK mük. 20), arızi kazanç, iade ve mahsup | [`mukellefiyet-istisna.md`](references/mukellefiyet-istisna.md) |
 | 🔏 | Damga vergisi (71 Seri No.lu DVK GT) ve harçlar | [`damga-harc.md`](references/damga-harc.md) |
 | 🧩 | Özel durumlar: TBB munzam emeklilik, yurt dışı meslektaş, tazminat, ortaklık | [`diger.md`](references/diger.md) |
-| 🗂 | 256 GİB özelgesinin tam metni ve dizini | [`ozelgeler/DIZIN.md`](references/ozelgeler/DIZIN.md) |
+| 🗂 | 381 GİB özelgesinin tam metni ve dizini | [`ozelgeler/DIZIN.md`](references/ozelgeler/DIZIN.md) |
 | 🎓 | TBB Eğitim Merkezi, *Avukatın Vergilendirilmesi* çevrim içi eğitimi (Av. Oğuzhan Aslan, 2025). Uygulama notları, güncel mevzuatla karşılaştırmalı | [`uygulama-notlari.md`](references/uygulama-notlari.md) |
 
 <details>
@@ -278,7 +278,7 @@ scripts/ozelge_guncelle.py        [--terim avukat] [--sadece-yeni]
 Ayrıca şunlar sınanır:
 - 2026 tarifesinin sabit tutarları (332 GVGT)
 - UHAP CMK dökümü (iç yüzde ve 5/10 tevkifat)
-- AAÜT nispi ve maktu hesapları (2025 ve 2026 tarifeleri), hüküm tarihine göre tarife seçimi
+- AAÜT nispi ve maktu hesapları (2023, 2024, 2025 ve 2026 tarifeleri), hüküm tarihine göre tarife seçimi
 - Girdi hataları: değersiz dava, bilinmeyen mahkeme, belirsiz oran, bozuk belge tarihi
 - Alıcı sınıflaması: banka, sigorta, belediye, şirketin bölge müdürlüğü
 
@@ -300,8 +300,9 @@ CI bu testleri ve `scripts/depo_denetim.py` tutarlılık denetimini her push'ta 
 - [x] Gerçekçi avukat senaryolarıyla değerlendirme seti ve dosyalar arası tutarlılık denetimi
 - [x] Kasım 2026 AAÜT güncellemesi (RG 03.11.2026-33419)
 - [x] Depo tutarlılık denetimi (`scripts/depo_denetim.py`): atıflar, özelge sayısı, betik–referans tutar uyumu, README örnek çıktıları
+- [x] Aralık 2026 güncellemesi: e-SMM iptal ve düzeltme usulü, kısmi tevkifattan doğan KDV iadesi, emekli avukatın SGDP durumu, binek araç MTV'si, 2023 ve 2024 AAÜT tarifeleri, atıf yapılan bütün özelgelerin arşive alınması
 - [ ] Ocak 2027 parametre güncellemesi için 2027 hadlerini ilgili tebliğlerden doğrula. 2026 yeniden değerleme oranı [parametreler dosyasına](references/parametreler.md) işlendi.
-- [ ] Açık konular: e-SMM iptal ve düzeltme usulü, kısmi tevkifattan doğan KDV iadesi, emekli avukatın SGDP'si, binek araç MTV'si, 2023 ve 2024 AAÜT tarifelerinin tabloları, yerel metni olmayan özelgelerin arşive alınması
+- [ ] Açık konular: vergi mükellefi olmayan müvekkilde e-SMM iptalinin onayı ve mükellef müvekkile ücret iadesinin belgesi için e-SMM'ye özgü GİB görüşü (şimdilik fatura özelgelerinden kıyas), serbest meslek erbabı müvekkile iadede düzenlenecek belge, 2025'te başlayan genç girişimcilerin Bağ-Kur desteği, avukata özgü KDV iadesi özelgesi
 
 ## ⚠️ Uyarı
 
