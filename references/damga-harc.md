@@ -259,7 +259,7 @@ DVK m.3'e göre mükellef kağıdı imzalayanlardır. Bu belgelerde vergi yükü
   - [Özelge: 03.10.2011, B.07.1.GİB.4.34.18.01-003.01-1699 — https://gib.gov.tr/mevzuat/kanun/439/ozelge/35851; yerel: references/ozelgeler/35851.txt]
 - **CMK görevinde avukatın ödediği kanun yolu harçları.**
   - CMK Ödemeleri Yönetmeliği md.4/1-e'deki "ücret" tanımı, müdafi veya vekilin ödediği temyiz, istinaf ve itiraz harçlarını da sayar.
-  - md.11/6'ya göre bu harçlar "herhangi bir kesintiye tabi olmaksızın" ödenir. Fıkra GVK 67'nin "ikinci fıkrasına" atıf yapar. Harç için alınıp tamamen harcanan paranın kazanç sayılmamasının maddi dayanağı ise GVK 67/4'tür.
+  - md.11/6, bu harçların "herhangi bir kesintiye tabi olmaksızın" ödeneceğini öngörüyordu; fıkranın bu harçlara ilişkin ibaresi aşağıdaki Danıştay kararıyla iptal edildi. Fıkra GVK 67'nin "ikinci fıkrasına" atıf yapar. Harç için alınıp tamamen harcanan paranın kazanç sayılmamasının maddi dayanağı ise GVK 67/4'tür.
   - **Dikkat:** Danıştay 10. Dairesinin 26.05.2015 tarihli, E.2011/8240, K.2015/2572 sayılı kararı, md.8/2-3, md.11/3 ve md.11/6'daki, müdafi veya vekilin karşıladığı temyiz, istinaf ve itiraz harçlarına ilişkin ibareleri iptal etmiştir. md.4/1-e'deki tanım iptal edilen ibareler arasında gösterilmemiştir. Bu nedenle kesintisiz harç iadesinin Yönetmelikteki dayanağı iptal edilmiştir (mevzuat.gov.tr dipnotu, 12.10.2026'da okundu; kararın kesinleşip kesinleşmediği teyit edilmedi).
   - Avukat harcı yine de kendisi ödeyip iade alırsa e-SMM'de tarife ücreti ve yol gideri ile harç iadesini ayrı göster. İadenin kazanç ve IV/1-a DV matrahı dışında kalması GVK 67/4'ten çıkarımdır.
   - Kaynak: Yönetmeliğin güncel metni ve dipnotları, https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11156&MevzuatTur=7. Ayrıca bkz. `kdv.md` §5 ve `ek-faaliyetler.md` (CMK).
@@ -306,9 +306,9 @@ Bu bölümdeki vergi ve harçları müvekkil öder. Bilgiler danışmanlık ve m
 - **CMK ödemeleri (35082):**
   - Vergi dairesinin IV/1-b (ücret) görüşü GİB Başkanlığınca düzeltildi; IV/1-a uygulanır ve zorunlu yol gideri de dahildir. IV/1-a hükmünün 2025'te de aynı içerikle uygulandığını 38832 gösterir.
   - IV/1-b yalnızca bilirkişi ve uzlaştırmacı gibi GVK 61'e göre ücret sayılan ödemeler için geçerlidir (34740, 23157).
-  - `uygulama-notlari.md` §14 #16a'da yer alan "harcırah niteliğindeki yol gideri tabi değildir" ifadesi 35082'nin metniyle uyuşmuyor. Özelge, mutat ve mutat dışı taşıtla yapılan zorunlu yol giderlerini açıkça IV/1-a kapsamına alır.
+  - Özelge, mutat ve mutat dışı taşıtla yapılan zorunlu yol giderlerini açıkça IV/1-a kapsamına alır; `uygulama-notlari.md` §14 #16a da bu yöndedir. "Harcırah niteliğindeki yol gideri damga vergisine tabi değildir" görüşü 35082'ye dayandırılamaz.
   - ⚖️ Kesintinin haksız olduğu görüşü için `uygulama-notlari.md` §14 #16a.
-- **CMK harç iadesi:** Yönetmelik md.11/6'daki kesintisiz harç iadesi ibaresi Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 kararıyla iptal edilmiştir. Kazanç sayılmama kuralının maddi dayanağı GVK 67/4'tür; Yönetmelik 67'nin ikinci fıkrasına atıf yapıyordu (§4).
+- **CMK harç iadesi:** Yönetmelik md.11/6'nın kesintisiz ödenecek harçlara ilişkin ibaresi Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 kararıyla iptal edilmiştir. Kazanç sayılmama kuralının maddi dayanağı GVK 67/4'tür; Yönetmelik 67'nin ikinci fıkrasına atıf yapıyordu (§4).
 - **34278 ile 34890 ve 34330 arasında gerçek bir çelişki yoktur.**
   - 34278 (2022) yalnızca IV/1-a'yı dışlar ve resmi dairenin doğrudan yaptığı ödemeye ilişkindir.
   - 34890 ve 34330 ise icra dairesinin resmi daire namına yaptığı ödemelerde ayrı bir pozisyon olan IV/1-d'yi uygular.
