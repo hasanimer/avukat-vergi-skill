@@ -294,7 +294,9 @@
 
   [Özelge: 18.06.2015, B.07.4.DEF.0.53.10.00-120[2015-2]-12 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/37788]
 - **Kira stopajı:** Yalnız bilirkişilik yapan kişi GVK 94'te sayılmadığı için kiraladığı yerin kirasından stopaj yapmaz. Serbest meslek erbabı avukat ise GVK 94 kapsamındadır ve kira stopajı yapar (`giderler.md`). [Özelge: 19.07.2013, 62030549-120[94-2013/162]-1063 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24487]
-- **Tarife:** 2026 Bilirkişilik Asgari Ücret Tarifesi RG 26.12.2025/33119'da yayımlandı (tutarlar bu dosyada aktarılmadı).
+- **Tarife:** Görevlendirmenin yapıldığı tarihte yürürlükte olan tarife uygulanır (2027 Tarifesi md.15). Tutarlar bu dosyada aktarılmadı.
+  - 2026'daki görevlendirmeler: 2026 Bilirkişilik Asgari Ücret Tarifesi (RG 26.12.2025/33119).
+  - 01.01.2027 ve sonrasındaki görevlendirmeler: 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi (RG 26.12.2026/33472 — https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm).
 
 ## 7. Kayyım, tereke temsilcisi, iflas idaresi ve konkordato komiserliği
 - **Kayyımlık ücreti (TMK 458):** Serbest meslek faaliyeti dışında mahkemece kayyım atanan avukatın ücreti ücrettir ve GVK 61, 94, 103, 104 uyarınca vergilenir; SMM düzenlenmesine gerek yoktur. Özelgedeki olayda ödeyen kurum (Aile, Çalışma ve Sosyal Hizmetler İl Müdürlüğü), avukat olduğu gerekçesiyle %20 stopajlı ve KDV'li SMM ile damga vergisi istemişti. GİB ödemeyi ücret saydı ve SMM gerekmediğini belirtti. [Özelge: 12.08.2020, 84098128-120.03[61-2019/2]-226854 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23186]

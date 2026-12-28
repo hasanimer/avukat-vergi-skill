@@ -5,6 +5,7 @@ Son kapsamlı kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün 
 - **10/11/2026 eki:** 597 Sıra No.lu VUK GT yayımlandı (RG 10/11/2026-33426). Konusu vergi borçlularının açıklanmasıdır; yeniden değerleme oranını ilan etmez ve bu dosyadaki tutarları değiştirmez (aşağıda "2026'da avukatı etkileyen değişiklikler").
 - **11/11/2026 eki:** Dijital Vergi Dairesi "Katma Değer Vergisi Beyannamesinde Değişiklik" duyurusu işlendi (1 No.lu beyannamede 511 satırı; kümülatif bedel alanının kaldırılması; Ekim/2026 dönemi). Beyanname biçimine ilişkindir; bu dosyadaki oran ve tutarları değiştirmez (`diger.md` §2).
 - **23/12/2026 ara kontrolü (kısmi):** 11/11–23/12/2026 arasındaki Resmî Gazete fihristleri (33469 sayısına kadar) ile GİB duyuru, sirküler ve tebliğ listeleri tarandı. Tecil faizi, gecikme zammı, yeni taksitlendirme, KDV iade hadleri, SGDP ve beyan sürelerinin dayanakları eklendi. Bu aralıkta serbest meslek stopajını, KDV oranını veya AAÜT'yi değiştiren düzenleme görülmedi. Bu 43 günün hiçbirinde mükerrer sayı yok (her günün mükerrer sayfası resmî sitede tek tek denendi, 404).
+- **28/12/2026 ara kontrolü (kısmi):** 24–28/12/2026 Resmî Gazete fihristleri (33470–33474) tarandı; bu günlerde mükerrer sayı görülmedi. 2027 asgari ücreti (RG 25/12/2026-33471) ve 2027 Bilirkişilik Asgari Ücret Tarifesi (RG 26/12/2026-33472) işlendi. 2027 gelir vergisi tarifesi, VUK ve DVK tutarları, harçlar ile arabuluculuk ve CMK tarifeleri bu tarihte henüz yayımlanmamıştı.
 - 2026 tutarlarının çoğu 31/12/2025 tarihli Resmî Gazete'nin 5. mükerrer sayısındaki (33124) tebliğlere dayanır:
   - 332 Seri No.lu GVGT
   - 588 Sıra No.lu VUK GT
@@ -13,15 +14,18 @@ Son kapsamlı kontrol: **12/10/2026**. Tutarlar, oranlar ve tarihler aynı gün 
 - 2025 yeniden değerleme oranı %25,49'dur (VUK GT 585, RG 27/11/2025-33090). Harç ve damga vergisinin maktu tutarları CBK 10783 (30/12/2025) ile %18,95 artırıldı. 12/10/2026 kontrolünde ve 11/11–22/12/2026 taramasında bu tutarları değiştiren bir ara düzenleme görülmedi.
 - "Gelir yılı" ile beyan yılını karıştırma. 2026 kazancı Mart 2027'de beyan edilir.
 - GİB'in 26/09/2026 tarihli yayın kataloğunda Şubat 2026 tarihli Serbest Meslek Kazancı Rehberi'nin (Yayın 590) yeni sürümü yok. 2026 değişiklikleri ayrı yayınlarda: 603 (işe yeni başlayan serbest meslek erbabı), 610 (tecil), 611–612 (uzlaşma), 613 (varlık barışı), 615 (cezalarda indirim), 616 (yurt dışı kazanç istisnası). Aralık 2026'da 622 (yıllık %18 faizli taksitlendirme) eklendi.
-- **2027 için ilgili düzenlemelerden ayrıca doğrulanacak tutarlar** (22/12/2026 itibarıyla hiçbiri Resmî Gazete'de yayımlanmadı; yıl sonundaki sayıları kontrol et)
+- **2027 için ilgili düzenlemelerden ayrıca doğrulanacak tutarlar** (28/12/2026 itibarıyla aşağıdakilerin hiçbiri Resmî Gazete'de yayımlanmadı; yıl sonundaki sayıları kontrol et)
   - Mart 2027'de verilecek beyannamenin damga vergisi
   - Mük. 121 azami indirim tutarı (01/01/2027'den itibaren verilecek beyannameler)
   - 2027 nakden iade hadleri
   - 2027 GVK, VUK ve DVK tutarları; 2027'de KDV tevkifat sınırı 2027 VUK 232 sınırı olacak
-  - 2027 arabuluculuk, bilirkişilik ve CMK tarifeleri; harçlar
-  - 2027 asgari ücreti ve Bağ-Kur sınırları. Net asgari ücret aylık 36.521,10 TL olarak [Bakanlıkça açıklandı](https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/) (22/12/2026). Komisyon kararının Resmî Gazete'de yayımlanması bekleniyor; brüt tutarı ve prim sınırlarını bu karardan al, netten türetme
+  - 2027 arabuluculuk ve CMK tarifeleri; harçlar
+  - 2027 Bağ-Kur primleri için SGK genelgesi (sınırlar asgari ücretten hesaplandı, aşağıda "SGK 4/1-b")
 
   **2026 yılı yeniden değerleme oranı %27,83’tür.** Aynı oran 2026'nın son geçici vergi döneminde de uygulanır. Kaynak: [599 Sıra No.lu VUK GT](https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm) (RG 24/11/2026-33440). Bu oranı 2026 tutarlarına doğrudan uygulayarak 2027 hadlerini hesaplama. Her kalem için ilgili yılın resmî düzenlemesindeki tutarı ve yürürlük tarihini kontrol et. 2026 kazancına 2026 tarifesini uygula.
+- **2027 için yayımlananlar** (2026 kazancına ve 2026 işlemlerine uygulama)
+  - **Asgari ücret:** günlük brüt 1.432,20 TL; yürürlük 01/01/2027–31/12/2027. Dayanak: [Asgari Ücret Tespit Komisyonu Kararı 2026/1](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf) (22/12/2026; RG 25/12/2026-33471). Hesap: aylık brüt 42.966,00 TL (30 gün), yıllık brüt 515.592,00 TL, aylık net 36.521,10 TL (%15 işçi payı düşülerek; [Bakanlık açıklaması](https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/) ile aynı).
+  - **Bilirkişilik tarifesi:** RG 26/12/2026-33472 (aşağıda ve `ek-faaliyetler.md`).
 - **"(teyit edilmedi)"** yazan değer son kontrolde birincil kaynaktan teyit edilemedi. Kullanmadan önce doğrula.
 
 > Bu tablodaki bir değer `scripts/smm_hesap.py` içindeki `PARAMS` sözlüğünden farklıysa betiği düzelt. Her Ocak ayında yeni tebliğlerle güncelle.
@@ -170,6 +174,8 @@ Kaynak: [KDV GUT, GİB konsolide metni (Haziran 2026)](https://cdn.gib.gov.tr/ap
   - Alt sınırda aylık 11.808,23 TL, indirimle 10.156,73 TL.
   - Üst sınırda aylık 106.274,03 TL, indirimle 91.410,53 TL.
   - Kaynak: 5510 md.81/1-a, c, f, g ve j; indirimsiz tutarlar için SGK Genelgesi 2026/2 (07/01/2026; [İSMMMO kopyası](https://www.ismmmo.org.tr/dosya/5846/Mevzuat-Dosya/09012026-2026-2-prime-esas-kazanclar.pdf)). İndirimli tutarlar ikincil kaynaklıdır.
+- **2027 sınırları (hesap):** 01/01/2027'den itibaren alt sınır günlük 1.432,20 TL, aylık 42.966,00 TL; üst sınır (9 kat) günlük 12.889,80 TL, aylık 386.694,00 TL. Dayanak: [AÜTK Kararı 2026/1](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf) (RG 25/12/2026-33471) ve 5510 md.82.
+  - Yukarıdaki 2026 oranları değişmezse alt sınırda aylık prim 15.360,35 TL, indirimle 13.212,05 TL; üst sınırda 138.243,11 TL, indirimle 118.908,41 TL. 2027 oranları ve SGK genelgesi ayrıca doğrulanmadı.
 - **Genç girişimci prim desteği (5510 md.81/1-k) kalktı:** 7566 s.K. md.23 ile 2026 Ocak başından itibaren yok. Bkz. `mukellefiyet-istisna.md` §6.
 - **SGDP (aylığı kesilmeden bordrolu çalışan emekli):** toplam %32,25; işçi payı %7,5, işveren payı %24,75 (22,5 + 2,25; paylar hesap). Dayanak 5510 geçici md.14 ve md.81/1-c; SGK Genelgesi 2026/2 toplam oranı ev hizmetleri tablosunda aynı verir. Serbest çalışan emekli avukattan SGDP kesilmez. Kimlere uygulandığı için `mukellefiyet-istisna.md` §8.
 - Bağ-Kur primi GİB'e göre gider değildir: yıllık beyannamede beyan edilen serbest meslek kazancından ayrı satırda indirilir. Kazanç primi karşılamazsa kalan kısım diğer gelirlerden düşülmez, zarar doğurmaz ve sonraki yıla devretmez. Geçici vergide kümülatif olarak düşülebilir (özelge 23610; 110 Seri No.lu GVGT). Rehber Örnek 7 "gider" ifadesini kullandığı için nitelendirme ⚖️ tartışmalıdır; GİB'in indirim yöntemini esas al (`uygulama-notlari.md` §8).
@@ -255,6 +261,7 @@ Kaynak: [KDV GUT, GİB konsolide metni (Haziran 2026)](https://cdn.gib.gov.tr/ap
 - **AAÜT:** Yeni tarife RG 03/11/2026-33419 ile yayımlandı ve aynı gün yürürlüğe girdi (asliye maktu 62.000 TL; icra eşiği 78.125 TL; arabuluculuk eşiği 62.500 TL). 04/11/2025 tarifesi 02/11/2026'ya kadar verilen hükümlerde uygulanır; o tarifenin değişiklikleri RG 08/01/2026-33131 ve 28/03/2026-33207. Bkz. `aaut.md`.
 - **CMK Ücret Tarifesi 2026:** RG 08/01/2026-33131 (2025 tarifesi: RG 01/02/2025-32800). Hukuki yardımın yapıldığı tarihteki tarife uygulanır. Bkz. `ek-faaliyetler.md`.
 - **Arabuluculuk ve Bilirkişilik Asgari Ücret Tarifeleri 2026:** RG 26/12/2025-33119, yürürlük 01/01/2026. Arabuluculukta anlaşma halinde ücret 9.000 TL'den az olamaz; ticari uyuşmazlık ve ortaklığın giderilmesinde alt sınır 13.000 TL'dir. Saatlik tutarlar tebliğ ekindeki tablodadır. Bkz. `ek-faaliyetler.md`.
+- **Bilirkişilik Asgari Ücret Tarifesi 2027:** [RG 26/12/2026-33472](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm), yürürlük 01/01/2027. Görevlendirmenin yapıldığı tarihte yürürlükte olan tarife uygulanır (md.15); 2026'da yapılan görevlendirmede 2026 tarifesi geçerlidir. 2027 arabuluculuk tarifesi 28/12/2026 itibarıyla yayımlanmadı.
 - **7589 s.K. (yargı paketi, RG 31/07/2026-33326):**
   - HMK 362/3-b: BAM'ın istinafı kabul ederek yeniden esas hakkında verdiği karar temyiz sınırının altındaysa ve yalnız vekalet ücreti veya yargılama giderine ilişkinse temyiz edilemez.
   - İYUK 46/2-f: 46/1 kapsamı dışındaki davalarda BİM'in kaldırma üzerine yeniden verdiği kararlardan yalnız vekalet ücreti ve yargılama giderine ilişkin olanlar temyiz edilemez. Yürürlükten sonra verilen BİM kararlarına uygulanır.

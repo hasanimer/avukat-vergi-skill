@@ -301,7 +301,7 @@ CI bu testleri ve `scripts/depo_denetim.py` tutarlılık denetimini her push'ta 
 - [x] Kasım 2026 AAÜT güncellemesi (RG 03.11.2026-33419)
 - [x] Depo tutarlılık denetimi (`scripts/depo_denetim.py`): atıflar, özelge sayısı, betik–referans tutar uyumu, README örnek çıktıları
 - [x] Aralık 2026 güncellemesi: e-SMM iptal ve düzeltme usulü, kısmi tevkifattan doğan KDV iadesi, emekli avukatın SGDP durumu, binek araç MTV'si, 2023 ve 2024 AAÜT tarifeleri, atıf yapılan bütün özelgelerin arşive alınması
-- [ ] Ocak 2027 parametre güncellemesi için 2027 hadlerini ilgili tebliğlerden doğrula. 2026 yeniden değerleme oranı [parametreler dosyasına](references/parametreler.md) işlendi.
+- [ ] Ocak 2027 parametre güncellemesi için 2027 hadlerini ilgili tebliğlerden doğrula. 2026 yeniden değerleme oranı, 2027 asgari ücreti ve 2027 bilirkişilik tarifesinin künyesi [parametreler dosyasına](references/parametreler.md) işlendi.
 - [ ] Açık konular: vergi mükellefi olmayan müvekkilde e-SMM iptalinin onayı ve mükellef müvekkile ücret iadesinin belgesi için e-SMM'ye özgü GİB görüşü (şimdilik fatura özelgelerinden kıyas), serbest meslek erbabı müvekkile iadede düzenlenecek belge, 2025'te başlayan genç girişimcilerin Bağ-Kur desteği, avukata özgü KDV iadesi özelgesi
 
 ## ⚠️ Uyarı
