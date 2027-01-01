@@ -33,7 +33,7 @@ Her cevap bir **GİB rehberi sayfasına, özelgeye ya da mevzuat maddesine** day
 <td align="center" width="25%"><h3>590</h3><sub>GİB Serbest Meslek Kazancı Rehberi<br/>(Şubat 2026), sayfa referanslı</sub></td>
 <td align="center" width="25%"><h3>450+</h3><sub>avukatlıkla ilgili GİB özelgesi tarandı;<br/>381'i tam metniyle pakette</sub></td>
 <td align="center" width="25%"><h3>2027</h3><sub>tarife, had ve cezalar<br/>337 GVGT · 602 VUK GT · 72 DVK GT</sub></td>
-<td align="center" width="25%"><h3>156 ✓</h3><sub>öz-sınama + 12 senaryo testi<br/>(bağımsız hakem: 9,1/10)</sub></td>
+<td align="center" width="25%"><h3>158 ✓</h3><sub>öz-sınama + 12 senaryo testi<br/>(bağımsız hakem: 9,1/10)</sub></td>
 </tr>
 </table>
 

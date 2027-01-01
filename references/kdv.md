@@ -628,7 +628,7 @@ Bu bölüm avukatın kendi vergisi değil, müvekkilin sorabileceği konulardır
 - **VUK 232 fatura sınırı:** VUK GT 556 (2024), 577 (RG 30.12.2024/32768 2. Mük.; 2025), 588 (RG 31.12.2025/33124 5. Mük.; 2026), 602 (RG 31.12.2026/33477 5. Mük.; 2027).
 - **311 Seri No.lu GVGT** (RG 27.05.2020/31137): md.13/3, 14, 25 (25/2-c, 25/5, 25/6), 26 (26/2-3, 26/5, 26/6). GVK 94/3 (7194 s.K.). 2009/14592 BKK (%20 stopaj).
 - **CMK:** CMK Ücret Yönetmeliği (mevzuat.gov.tr MevzuatNo 11156): md.4/1-e, 10/3, 10/4, 10/11, 11/3-6, 11/8. CMK Ücret Tarifesi 2025 (RG 01.02.2025/32800), 2026 (RG 08.01.2026/33131) ve 2027 (RG 31.12.2026/33477 6. Mük.). Danıştay 8. D. 24.12.2025, E.2025/1380, K.2025/10316. Danıştay 10. D. 26.05.2015, E.2011/8240, K.2015/2572 (md.8/2-3, 11/3 ve 11/6'daki harç ibarelerinin iptali).
-- **AAÜT** md.1/2 ve md.21 (`references/kaynak/aaut-2025-metin.txt`).
+- **AAÜT** md.1/2 ve md.21 (`references/kaynak/aaut-2026-metin.txt`; önceki tarifelerde aynı metin).
 - **Diğer:** 6325 s.K. md.18/A(13); 2026 Arabuluculuk Asgari Ücret Tarifesi (RG 26.12.2025/33119) ve 2027 tarifesi (RG 29.12.2026/33475); 60 No.lu KDV Sirküleri md.1.1.1 ve 8.1.1.1; 509 Sıra No.lu VUK GT (e-SMM); 221 Seri No.lu GV Tebliği (arızi serbest meslek).
 
 ### Bu dosyada kullanılan özelgeler
