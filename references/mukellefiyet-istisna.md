@@ -38,7 +38,7 @@
 > - "⚖️ Tartışmalı" işaretli konularda önce GİB görüşü verilir, diğer görüş ardından gelir (`uygulama-notlari.md` ile aynı işaret).
 > - "(teyit edilmedi)" ibaresi, birincil kaynaktan doğrulanamamış bilgiyi gösterir.
 >
-> **Mevzuat kontrolü (12.10.2026):**
+> **Mevzuat kontrolü (12.10.2026; 2027 güncellemesi 01.01.2027):**
 > - Kanun metinleri: GVK mük. 20, mük. 20/A, mük. 20/D, 82, 86, 94, 103 ve mük. 121; VUK 155 ve 161; Av.K. 43 ve 44; 2464 s.K. md. 14; 3218 s.K. md. 6; 7194 s.K. md. 52; 7440 s.K. md. 24.
 > - Resmî Gazete'den: VUK 107/A ve geçici 38 (7587 s.K. md. 9 ve 11, RG 01.07.2026/33297); 7582 s.K. md. 1, 2, 4, 6 ve 10 (kabul 21.05.2026, RG 04.06.2026/33270); 333 Seri No.lu GVGT ve Bazı Varlıkların Ekonomiye Kazandırılması Hakkında Genel Tebliğ (Seri No: 1) (RG 04.07.2026/33300).
 > - 2026 tutarları 332 Seri No.lu GVGT (RG 31.12.2025) ve GİB Serbest Meslek Kazancı Rehberi'nden (Yayın 590, Şubat 2026), 2027 tutarları 337 Seri No.lu GVGT ve 602 Sıra No.lu VUK GT'den (RG 31.12.2026/33477 5. Mük.) alındı.
@@ -239,6 +239,7 @@
   - Ödeme %20 stopaja ve KDV'ye tabidir. KDV oranı 10.07.2023'ten itibaren %20'dir; çocuk mahkemelerinin görev alanındaki CMK işlerinde %10'dur. Başsavcılık belirlenmiş alıcıdır; KDV dahil tutar işlem bazında 2027'de 15.000 TL'yi (2026: 12.000 TL; 2025: 9.900 TL) aşarsa 5/10 KDV tevkifatı yapılır (`kdv.md`).
   - İşveren avukat bu tutarı geçici vergi ve yıllık beyanına dahil eder; kesilen stopajı yıllık beyannamede mahsup eder. Özelgede aktarılan "altışar aylık" geçici vergi ifadesi güncel değildir (Bölüm 1).
   - Ücretin çalışan avukata bırakılan kısmı, çalışan için ücret sayılır.
+  - ⚖️ **Adalet Bakanlığı ve Danıştay uygulaması (TBB Duyuru 2026/46, 19.11.2026; CİGM 09.11.2026/81845; Danıştay 3. D. E.2010/205, K.2011/5144):** Sigortalı çalışan müdafi/vekil CMK ücretinin hak sahibidir; ücret müdafi/vekilin bildireceği banka hesabına ödenir ve e-SMM'si kullanılan işveren avukatın/büronun/ortaklığın vergi borcuna mahsup edilmez. GİB özelgeleriyle (31985, 23310) oluşan gerilim için `ek-faaliyetler.md` §4'e bakın.
 
   [Özelge: 26.05.2014, 39044742-130-1439 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/31985] [Kaynak: `parametreler.md` (KDV oranı ve tevkifat sınırı)]
 - **Şirkette sigortalı çalışırken sürekli CMK görevi:** Serbest avukatlığını sonlandırıp bir şirkette sigortalı çalışan, ancak baroya kayıtlı kalıp CMK kapsamında sürekli görev alan avukatın faaliyeti mutat sayılır. Mükellefiyet kaydı yaptırması ve makbuz (bugün e-SMM) düzenlemesi, ödemeyi yapan kurumun da %20 tevkifat yapması gerekir. Av.K. 11–12'deki çalışma yasakları ayrıca değerlendirilmelidir. [Özelge: 09.06.2011, B.07.1.GİB.4.38.15.02-VUK-21-197-50 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23655] [Kaynak: GVK 66; VUK 155]
@@ -321,8 +322,8 @@
 ## 11. Serbest bölgedeki müvekkiller
 - Serbest bölgedeki bir müvekkile bölge dışından, Türkiye içinden verilen avukatlık ve danışmanlık hizmetinin kazancı serbest bölge muafiyetinden yararlanamaz ve yıllık beyannameyle beyan edilir. Özelgedeki "serbest bölge şirketi tevkifat yapmaz" sonucu, 2004'te değişen 3218 s.K. md. 6 karşısında genel kural olarak artık uygulanmaz. Güncel metin yalnız gümrük ve kambiyo mevzuatını dışarıda bırakır. Tevkifat genel hükümlere (GVK 94) göre değerlendirilmelidir. 06.02.2004'ten önce ruhsat almış kullanıcılar için geçiş hükümleri ayrıca kontrol edilmelidir. [Özelge: 24.01.2002, B.07.0.GEL.0.42/4217-14/3629 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24657]
 
-## 12. 2026'da mükellefiyeti etkileyen diğer değişiklikler
-Bunlar Rehber 590'da (Şubat 2026) yer almaz. Özet liste `parametreler.md` dosyasının "2026'da yapılan ve avukatı etkileyen değişiklikler" bölümündedir.
+## 12. 2026'da ve 2027 başında mükellefiyeti etkileyen diğer değişiklikler
+Bunlar Rehber 590'da (Şubat 2026) yer almaz. Özet liste `parametreler.md` dosyasının "2026'da ve 2027 başında yapılan, avukatı etkileyen değişiklikler" bölümündedir.
 - **e-tebligat:** Serbest avukat için kanuni zorunluluktur; tebliğ, iletiyi izleyen 5. günün sonunda yapılmış sayılır. Ayrıntı için Bölüm 2 ve 4. [Kaynak: VUK 107/A (7587 s.K. md. 9, RG 01.07.2026/33297)]
 - **Vergi borcunun tecili:** 6183 s.K. md. 48'deki azami tecil süresi 36 aydan **72 aya** çıkarıldı. Kanundaki teminatsız tecil sınırı 50.000 TL'den 1.000.000 TL'ye yükseltildi; CB Kararı 11414 bu tutarı **10.000.000 TL** olarak uygular. Sınırı aşan kısım için aşan tutarın yarısı kadar teminat istenir. [Kaynak: 7582 s.K. md. 1, RG 04.06.2026/33270; CB Kararı 11414, RG 13.06.2026/33279]
 - **Tecil faizi:** Olağan oran 27.11.2026'dan itibaren yıllık %29'dur (önceki %39). Geçiş kuralı ve gecikme zammı için `parametreler.md` "Tecil" ve "Gecikme zammı" maddelerine bakın. [Kaynak: Tahsilat GT (Seri C, Sıra No 10), RG 27.11.2026/33443 — https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm]
@@ -353,8 +354,8 @@ Bu bölüm avukatın kendi vergisiyle ilgili değildir; müvekkile verilecek dan
 
   [Kaynak: GVK mük. 20/D; 333 Seri No.lu GVGT md. 3, RG 04.07.2026/33300; 7582 s.K. md. 2, RG 04.06.2026/33270]
 - **Varlık barışı (KVK geçici 19):** Gerçek ve tüzel kişiler, yurt dışındaki ve Türkiye'de olup kanuni defterlerde yer almayan para, altın, döviz, menkul kıymet ve diğer sermaye piyasası araçlarını **31.07.2027'ye kadar** banka veya aracı kuruma bildirebilir. Mükellefiyeti bulunmayanlar ve defter tutmayanlar, Türkiye'de olup bankada veya aracı kurumda bulunmayan varlıkları için, bunları bildirim tarihinde bankaya veya aracı kuruma yatırmak şartıyla yararlanabilir.
-  - Vergi oranı %5'tir. Varlık vadeli hesapta, DİBS'te, kira sertifikasında veya girişim sermayesi yatırım fonunda tutulacağı taahhüt edilirse oran süreye göre düşer: 5 yıl %0, 4 yıl %1, 3 yıl %2, 2 yıl %3, 1 yıl %4.
-  - 01.01.2027–31.07.2027 arasındaki bildirimlerde oranlar yarım puan artar. Cumhurbaşkanı süreyi uzatabilir; uzatma halinde artış toplam 1 puandır.
+  - 2026'daki bildirimlerde genel oran %5'ti; varlık vadeli hesapta, DİBS'te, kira sertifikasında veya girişim sermayesi yatırım fonunda tutulacağı taahhüt edilirse süreye göre 5 yıl %0, 4 yıl %1, 3 yıl %2, 2 yıl %3, 1 yıl %4 olarak uygulandı.
+  - **01.01.2027–31.07.2027 arasındaki bildirimlerde oranlar yarım puan artarak uygulanır:** genel **%5,5**; taahhütlü tutmada 5 yıl **%0,5**, 4 yıl **%1,5**, 3 yıl **%2,5**, 2 yıl **%3,5**, 1 yıl **%4,5**. Cumhurbaşkanı süreyi uzatabilir; uzatma halinde artış toplam 1 puandır.
   - Bildirilen tutar için vergi incelemesi ve tarhiyat yapılmaz. Taahhüt ihlal edilirse bu güvenceden yararlanılamaz.
 
   [Kaynak: 7582 s.K. md. 10 (KVK geçici 19), RG 04.06.2026/33270; Seri No 1 Genel Tebliğ, RG 04.07.2026/33300; GİB Rehberi No 613]

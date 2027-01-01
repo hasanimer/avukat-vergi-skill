@@ -1,6 +1,6 @@
 # Avukatlık Asgari Ücret Tarifesi (AAÜT) ve vergisel sonuçları
 
-Son kontrol: 22/12/2026 (RG fihristi 01/09/2026–22/12/2026 tarandı, AAÜT değişikliği yok; tablolar RG eklerinden okundu).
+Son kontrol: 01/01/2027 (RG fihristi 01/09/2026–01/01/2027 tarandı, AAÜT değişikliği yok; tablolar RG eklerinden okundu).
 
 ## Hangi tarife uygulanır
 | Hüküm / hukuki yardımın tamamlandığı tarih | Tarife | Betik anahtarı | Madde metni |

@@ -329,11 +329,23 @@ def yillik(a: dict, yil: int) -> dict:
     iade = -sonuc if sonuc < 0 else D(0)
     if iade > 0:
         # Rehber s.26-27 hadleri "takvim yılı için" verir; talebin hangi yıla düştüğüne göre seçin.
-        hadler = "; ".join(f"{y}: {tl(PARAMS[y]['nakden_iade_siniri'])} TL'ye kadar raporsuz ve teminatsız, aşan kısım "
-                           f"{tl(PARAMS[y]['ymm_iade_siniri'])} TL'ye kadar YMM tam tasdik raporuyla"
-                           for y in (yil, yil + 1) if PARAMS.get(y, {}).get("ymm_iade_siniri"))
-        had_notu = (f"Nakden iade hadleri (takvim yılı; Rehber s.26-27): {hadler}; bunun üstü vergi inceleme raporuyla."
-                    if hadler else "Nakden iade hadleri: ilgili takvim yılı için GİB duyurusu bekleniyor (references/parametreler.md).")
+        tanimli = [y for y in (yil, yil + 1) if PARAMS.get(y, {}).get("ymm_iade_siniri")]
+        if tanimli:
+            had_parcalari = []
+            for y in (yil, yil + 1):
+                if y not in PARAMS:
+                    continue
+                py = PARAMS[y]
+                if py.get("nakden_iade_siniri") and py.get("ymm_iade_siniri"):
+                    had_parcalari.append(
+                        f"{y}: {tl(py['nakden_iade_siniri'])} TL'ye kadar raporsuz ve teminatsız, aşan kısım "
+                        f"{tl(py['ymm_iade_siniri'])} TL'ye kadar YMM tam tasdik raporuyla (bunun üstü vergi inceleme raporuyla)"
+                    )
+                else:
+                    had_parcalari.append(f"{y}: GİB duyurusu bekleniyor (references/parametreler.md)")
+            had_notu = f"Nakden iade hadleri (takvim yılı; Rehber s.26-27): {'; '.join(had_parcalari)}."
+        else:
+            had_notu = "Nakden iade hadleri: ilgili takvim yılı için GİB duyurusu bekleniyor (references/parametreler.md)."
         notlar.append("Mahsup edilemeyen tutar: geçici vergi kısmı yıl sonuna kadar talep halinde (beyannamede gösterilirse talep sayılır), "
                       f"tevkifat kısmı 1A dilekçesiyle iade/mahsup. {had_notu} "
                       "Teminat verilirse iade inceleme beklenmeden yapılır. Vergi borçlarına mahsupta tutar sınırı yok.")
@@ -655,7 +667,7 @@ def test() -> int:
     esit("Örnek 7 (avukat) %5 indirim", k["uyum_indirimi"], D("65729.50"))
     esit("Örnek 7 (avukat) ödenecek", k["odenecek"], D("273860.50"))
     # Makbuz aritmetiği (biçim örneği): KDV dahil 9.627 → KDV hariç 8.022,50; 5/10 oranı elle verilir, makbuz()
-    # sınırı denetlemez. 9.627 tek başına 2025 (9.900) ve 2026 (12.000) sınırının altındadır; tevkifat ancak aynı işleme
+    # sınırı denetlemez. 9.627 tek başına 2025 (9.900), 2026 (12.000) ve 2027 (15.000) sınırının altındadır; tevkifat ancak aynı işleme
     # ait KDV dahil toplam sınırı aşarsa gerekir (ör. 2025'te 3 × 200 yol gideriyle 10.227; kdv.md §5). CMK tutarının
     # KDV dahil kabulü uygulamadan gelir, tarife metninde KDV ibaresi yok (teyit edilmedi; ek-faaliyetler.md §4).
     m = makbuz(kdv_dahil=9627, kdv_tevkifat=D("0.5"))
@@ -688,6 +700,10 @@ def test() -> int:
     esit("2026 uyum indirimi (%5)", u26["uyum_indirimi"], D("11625.00"))
     u27 = yillik({"hasilat": 1000000, "uyum_indirimi": True, "uyum_indirimi_azami": D(10000)}, 2027)
     esit("2027 uyum indirimi komut satırı azamisiyle sınırlanır", u27["uyum_indirimi"], 10000)
+    i26 = yillik({"hasilat": 300000, "tevkifat": 100000}, 2026)
+    esit("2026 iade alacağı (300.000 matrah, 100.000 tevkifat)", i26["iade_mahsup_alacagi"], 49500)
+    dogru("2026 iade notu 2026 haddini ve 2027 duyuru beklentisini birlikte verir",
+          any("2026: 426.000,00" in n and "2027: GİB duyurusu bekleniyor" in n for n in i26["notlar"]))
     i27 = yillik({"hasilat": 400000, "tevkifat": 100000, "engellilik_derece": 1}, 2027)
     esit("2027 1. derece engellilik indirimi (15.000 × 12)", i27["indirimler"]["engellilik"], 180000)
     dogru("2027 iade notu duyuru bekler", any("GİB duyurusu bekleniyor" in n for n in i27["notlar"]))

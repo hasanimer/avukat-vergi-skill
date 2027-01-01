@@ -24,7 +24,7 @@
 > - Özelgeler VUK 413 uyarınca yalnız talep edeni bağlar ve somut olaya göre verilir.
 > - Bu dosyadaki özelgelerin çoğunu avukat değil başka bir mükellef istemiştir: şirket, SMMM, noter, TBB, sanatçı, eğitim firması. Her maddede avukatı ilgilendiren kısım ayrıca belirtildi.
 > - Özelgede yazmayan, ondan çıkarılan sonuçlar "çıkarım" diye işaretlidir. Bir kuralı başka bir olaya uygulamadan önce olguların benzer olup olmadığına ve sonradan değişen mevzuata bak.
-> - Tutarların hangi yıla ait olduğu yanlarında yazılıdır. Özelgedeki eski tutarların güncel karşılığı da verildi; güncel tutarlar `parametreler.md` ile uyumludur. Mevzuat kontrolleri Ekim 2026 itibarıyla yapılmıştır.
+> - Tutarların hangi yıla ait olduğu yanlarında yazılıdır. Özelgedeki eski tutarların güncel karşılığı da verildi; güncel tutarlar `parametreler.md` ile uyumludur. Kapsamlı mevzuat taraması Ekim 2026'da, 2027 yıl başı güncellemesi 01/01/2027'de yapılmıştır.
 > - ⚖️ işaretli konularda önce GİB görüşü verildi; diğer görüş "tartışmalı" diye belirtildi. Genel yaklaşım ve risk için `uygulama-notlari.md`.
 
 ---
@@ -115,7 +115,7 @@
     - Yabancı bir **gerçek kişiye** yapılan serbest meslek ödemesinde kesinti GVK 94/1-(2)-b'ye (kısaca 94/2-b) göre yapılır. Oran **%20**'dir ve 2009/14592 sayılı BKK'dan gelir (`parametreler.md`). 20767 sayılı özelge bu oran için 2009/14593 sayılı BKK'yı anıyor; ancak GVK 94 oranlarını 2009/14592 sayılı BKK belirler, 2009/14593 ise KVK 15 ve 30 oranlarına ilişkindir.
     - Yabancı bir **kuruma** yapılan ödemede (27613'teki BAE firması gibi) dayanak KVK 30/1-b'dir. Oran 2009/14593 sayılı BKK ile **%20**'dir.
   - **Bahamalar ve Curaçao: 01/01/2027'den itibaren %30.** CBK 12107 (RG 10/12/2026, 33456), GVK 94/2 ve KVK 30/7 uyarınca bu iki ülkede yerleşik olan veya faaliyette bulunanlara yapılan ödemelerde kesintiyi %30 yapar. Emsaline uygun mal ve iştirak hissesi alımında oran %0'dır; yurt dışı finans kuruluşu borçlanmaları ile sigorta ve reasürans ödemelerinde bu Karar uyarınca kesinti yapılmaz. Avukatlık ücretinin "diğer ödemeler" için öngörülen %30'a girmesi çıkarımdır. (Açıklayıcı not: https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU/UNIVERSAL/2026/CK12107_not.pdf)
-  - GİB'in Şubat 2026 rehberinde (s. 11) %20 hâlâ geçerli olarak gösteriliyor. CBK 11344 (RG 19/05/2026) GVK 94/2-b oranını değiştirmedi (`parametreler.md`). Ödeme tarihindeki oranı yine de teyit et.
+  - GİB'in Şubat 2026 rehberinde (s. 11) %20 hâlâ geçerli olarak gösteriliyor. CBK 11344 (RG 19/05/2026) ve 2026 yıl sonu düzenlemeleri GVK 94/2-b oranını değiştirmedi (**2027'de %20**; Bahamalar ve Curaçao için yukarıda %30; `parametreler.md`). Ödeme tarihindeki oranı yine de teyit et.
   - [Özelge: 18.02.2013, 38418978-125[30-12/14]-132 — https://gib.gov.tr/mevzuat/kanun/435/ozelge/27613] [Özelge: 06.08.2012, B.07.1.GİB.4.34.16.01-GVK 94-2448 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/20762]
 - **Yabancı serbest meslek erbabı Türkiye'ye gelip burada iş yaparsa ödeyici önce tevkifat yapar.**
   - Ödeme anında yabancı kişinin 183 günlük süreyi aşıp aşmayacağı bilinemez. Bu yüzden ödeyici tevkifat yapar. Oran GVK 94/1-(2)-b uyarınca **%20**'dir; özelge de bu oranı aktarıyor (GVK 18 kapsamındaki eser ödemelerinde %17; `parametreler.md`).
@@ -352,7 +352,7 @@ Aşağıdaki özelgeler avukatın kendi vergisini değil, müvekkilin ya da müv
 - **VİV ivazsız intikal istisnası:** 2016'da 3.918 TL, 2026'da 66.935 TL (57 Seri No.lu VİVK GT) iken **2027'de 85.563 TL**'dir (58 Seri No.lu VİVK GT). Tutar her yıl yeniden değerleme oranıyla güncellenir. İvazsız intikal tarifesi %10 ile %30 arasındadır.
 - **Mukimlik belgesi:** Özelgelerde 3 sayılı ÇVÖA Sirkülerine (2013) göre kâğıt başvuru anlatılıyor. Bugün başvuru elektronik ortamda yapılıyor; güncel usulü teyit et.
 - **Yurt dışı serbest meslek ödemelerinde kesinti oranı:** %20'dir. Gerçek kişiye yapılan ödemede oran 2009/14592 sayılı BKK'dan (GVK 94), kuruma yapılan ödemede 2009/14593 sayılı BKK'dan (KVK 30) gelir.
-  - GİB'in Şubat 2026 rehberinde %20 hâlâ geçerli. CBK 11344 (RG 19/05/2026) GVK 94/2-b oranını değiştirmedi.
+  - GİB'in Şubat 2026 rehberinde %20 hâlâ geçerli. CBK 11344 (RG 19/05/2026) ve 2026 yıl sonu düzenlemeleri GVK 94/2-b oranını değiştirmedi (2027'de %20; Bahamalar ve Curaçao'ya yapılan ödemelerde CBK 12107 ile 01/01/2027'den itibaren %30, §3).
   - Cumhurbaşkanının oranı değiştirme yetkisi olduğundan ödeme tarihinde teyit et.
   - 20767 sayılı özelgede GVK 94 oranı için 2009/14593 sayılı BKK'ya yapılan atıf hatalıdır; sonucu (%20) etkilemez.
 - **KDV genel oranı:** 10.07.2023'ten itibaren %20 (öncesi %18). Sorumlu sıfatıyla "beyan edilerek ödenen" KDV'nin indirimi, 7491 sayılı Kanunla eklenen KDVK 29/1-ç'de düzenlenir. Ocak 2024'ten itibaren ödendiği dönemde indirilir (KDV GUT III/C-1.1, Seri 50; `kdv.md` §8).
