@@ -100,7 +100,7 @@
   2. Aynı dönemde kesinleşmiş bir tarhiyat bulunmamalıdır. Yıllık indirim sınırının %1'ini aşmayan tarhiyat sayılmaz.
   3. Beyanname tarihinde tahakkuk eden vergiler ödenmiş olmalı ve **1.000 TL'yi aşan vadesi geçmiş borç** bulunmamalıdır.
   4. İçinde bulunulan yıl ve önceki **4 yılda VUK 359** kapsamında bir fiil işlenmemiş olmalıdır.
-- **Azami tutar:** 01/01/2026'dan itibaren verilecek beyannameler (2025 kazancı) için **12.000.000 TL**.
+- **Azami tutar:** 01/01/2026'dan itibaren verilecek beyannameler (2025 kazancı) için **12.000.000 TL** (Rehber s.16); 01/01/2027'den itibaren verilecek beyannameler (2026 kazancı) için **15.000.000 TL** (337 Seri No.lu GVGT md.3/4).
 - Mahsup edilemeyen indirim, beyanname süresini izleyen **1 tam yıl** içinde beyana dayalı diğer vergilerden mahsup edilir. İade edilmez.
 - Şart taşınmadığı sonradan anlaşılırsa vergi tarh edilir, ancak vergi ziyaı cezası kesilmez. Ayrıntı 301 ve 312 Seri No.lu GVGT'dedir.
 - **Avukat Örnek C** (s.16–17), 2025:
@@ -140,7 +140,7 @@
   - Fazlası %40
 - Sabit tutarlar: 23.700 / 58.100 / 185.000 / 1.410.000 TL.
 - Ücrette 3. dilim 1.200.000 TL'dir ve sabitler 293.000 / 1.378.000 TL'dir.
-- **2026 tarifesi 332 Seri No.lu GVGT ile belirlenmiştir.** Rehber dilimleri vermez. Bkz. `parametreler.md` ve `scripts/smm_hesap.py vergi --yil 2026`.
+- **2026 (332 GVGT) ve 2027 (337 GVGT) tarifeleri** Rehberde yer almaz. Bkz. `parametreler.md` ve `scripts/smm_hesap.py vergi --yil 2027`.
 
 ## 13. Yıllık beyannameye eklenecekler (s.22)
 - Doldurulacak tablolar:

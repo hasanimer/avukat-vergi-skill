@@ -70,14 +70,29 @@ PARAMS = {
         "telif_istisna_siniri": 5300000,
         "arizi_smk_istisna": 350000,
         "genc_girisimci_istisna": 400000,
-        "uyum_indirimi_azami": None,          # 2026 kazancı (Mart 2027 beyanı) için Aralık 2026 sonunda belirlenecek; henüz yayımlanmadı. 12.000.000 yalnız 2025 kazancı içindir (332 md.3/4). --uyum-azami ile verin
+        "uyum_indirimi_azami": 15000000,      # GVK mük. 121 — 01/01/2027'den itibaren verilen beyannameler (2026 kazancı) için (337 Seri No.lu GVGT md.3/4)
         "asgari_ucret_yillik_brut": "396360", # 33.030 x 12 (AÜTK 2025/1, RG 26/12/2025-33119)
         "engellilik_aylik": {1: 12000, 2: 7000, 3: 3000},  # 332 Seri No.lu GVGT md.3/(2)-d
         "nakden_iade_siniri": 426000,         # 2026 takvim yılı (Rehber s.26)
         "ymm_iade_siniri": 4266000,           # 2026 takvim yılı (Rehber s.27)
         "kdv_tevkifat_siniri": 12000,         # KDV dahil, işlem bazında (arabuluculukta dosya bazında: özelge 30159); VUK GT 588 (RG 31/12/2025-33124 5.Mük.) VUK 232 sınırı
         "mesken_istisnasi": 58000,
-        "dogrulandi": "332 Seri No.lu GVGT (RG 31/12/2025-33124 5.Mük.) tarife ve tutarlar; VUK GT 588 (VUK 232 = 12.000); Rehber 590",
+        "dogrulandi": "332 Seri No.lu GVGT (RG 31/12/2025-33124 5.Mük.) tarife ve tutarlar; 337 Seri No.lu GVGT md.3/4 (uyum indirimi azamisi 15.000.000); VUK GT 588 (VUK 232 = 12.000); Rehber 590",
+    },
+    2027: {
+        "tarife": [(240000, "0.15"), (500000, "0.20"), (1270000, "0.27"), (6700000, "0.35"), (None, "0.40")],
+        "tarife_ucret": [(240000, "0.15"), (500000, "0.20"), (1900000, "0.27"), (6700000, "0.35"), (None, "0.40")],
+        "telif_istisna_siniri": 6700000,      # GVK 18 — 4. dilim (337 Seri No.lu GVGT md.3/3)
+        "arizi_smk_istisna": 440000,          # GVK 82 — 337 Seri No.lu GVGT md.3/2-ı
+        "genc_girisimci_istisna": 500000,     # GVK mük. 20 — 2. dilim
+        "uyum_indirimi_azami": None,          # 2027 kazancı (Mart 2028 beyanı) için Aralık 2027 sonunda belirlenecek; 15.000.000 yalnız 2026 kazancı içindir (337 md.3/4). --uyum-azami ile verin
+        "asgari_ucret_yillik_brut": "515592", # 42.966 x 12 (AÜTK Kararı 2026/1, RG 25/12/2026-33471)
+        "engellilik_aylik": {1: 15000, 2: 8900, 3: 3800},  # 337 Seri No.lu GVGT md.3/2-d
+        "mesken_istisnasi": 74000,            # GVK 21 — 337 Seri No.lu GVGT md.3/2-b
+        "nakden_iade_siniri": None,           # 2027 takvim yılı için GİB duyurusu bekleniyor (252 Seri No.lu GVGT; teyit edilmedi)
+        "ymm_iade_siniri": None,              # 2027 takvim yılı için GİB duyurusu bekleniyor (252 Seri No.lu GVGT; teyit edilmedi)
+        "kdv_tevkifat_siniri": 15000,         # KDV dahil, işlem bazında (arabuluculukta dosya bazında: özelge 30159); VUK GT 602 (RG 31/12/2026-33477 5.Mük.) VUK 232 sınırı
+        "dogrulandi": "337 Seri No.lu GVGT (RG 31/12/2026-33477 5.Mük.) tarife ve tutarlar; VUK GT 602 (VUK 232 = 15.000); AÜTK Kararı 2026/1 (RG 25/12/2026-33471)",
     },
 }
 
@@ -317,10 +332,11 @@ def yillik(a: dict, yil: int) -> dict:
         hadler = "; ".join(f"{y}: {tl(PARAMS[y]['nakden_iade_siniri'])} TL'ye kadar raporsuz ve teminatsız, aşan kısım "
                            f"{tl(PARAMS[y]['ymm_iade_siniri'])} TL'ye kadar YMM tam tasdik raporuyla"
                            for y in (yil, yil + 1) if PARAMS.get(y, {}).get("ymm_iade_siniri"))
+        had_notu = (f"Nakden iade hadleri (takvim yılı; Rehber s.26-27): {hadler}; bunun üstü vergi inceleme raporuyla."
+                    if hadler else "Nakden iade hadleri: ilgili takvim yılı için GİB duyurusu bekleniyor (references/parametreler.md).")
         notlar.append("Mahsup edilemeyen tutar: geçici vergi kısmı yıl sonuna kadar talep halinde (beyannamede gösterilirse talep sayılır), "
-                      f"tevkifat kısmı 1A dilekçesiyle iade/mahsup. Nakden iade hadleri (takvim yılı; Rehber s.26-27): {hadler}; "
-                      "bunun üstü vergi inceleme raporuyla. Teminat verilirse iade inceleme beklenmeden yapılır. "
-                      "Vergi borçlarına mahsupta tutar sınırı yok.")
+                      f"tevkifat kısmı 1A dilekçesiyle iade/mahsup. {had_notu} "
+                      "Teminat verilirse iade inceleme beklenmeden yapılır. Vergi borçlarına mahsupta tutar sınırı yok.")
     return {
         "serbest_meslek_kazanci": smk, "bagkur_indirimi": bagkur_ind, "diger_gelir": diger_gelir, "beyan_edilen_gelir": beyan_edilen,
         "indirimler": ind, "gecmis_yil_zarari": zarar, "matrah": matrah, "hesaplanan_vergi": hesaplanan,
@@ -607,6 +623,13 @@ def test() -> int:
     esit("2026 sabit 5.300.000", gelir_vergisi(5300000, 2026), 1737500)
     esit("2026 ücret 1.500.000", gelir_vergisi(1500000, 2026, ucret=True), 367500)
     esit("2026 ücret 5.300.000", gelir_vergisi(5300000, 2026, ucret=True), 1697500)
+    # 2027 tarifesi — 337 Seri No.lu GVGT md.3/(3) sabit tutarları
+    esit("2027 sabit 240.000", gelir_vergisi(240000, 2027), 36000)
+    esit("2027 sabit 500.000", gelir_vergisi(500000, 2027), 88000)
+    esit("2027 sabit 1.270.000", gelir_vergisi(1270000, 2027), 295900)
+    esit("2027 sabit 6.700.000", gelir_vergisi(6700000, 2027), 2196400)
+    esit("2027 ücret 1.900.000", gelir_vergisi(1900000, 2027, ucret=True), 466000)
+    esit("2027 ücret 6.700.000", gelir_vergisi(6700000, 2027, ucret=True), 2146000)
     esit("Örnek C (avukat) hesaplanan", gelir_vergisi(8900000, 2025), 3250000)
     c = yillik({"hasilat": 8000000, "diger_gelir": 900000, "gecici_vergi": 1200000, "tevkifat": 1000000,
                 "uyum_indirimi": True}, 2025)
@@ -657,14 +680,22 @@ def test() -> int:
     b = yillik({"hasilat": 300000, "gider": 250000, "bagkur": 120000, "diger_gelir": 400000}, 2025)
     esit("Bağ-Kur indirimi kazançla sınırlı", b["bagkur_indirimi"], 50000)
     esit("Bağ-Kur fazlası diğer gelirden düşülmez", b["beyan_edilen_gelir"], 400000)
-    # %5 uyum indirimi azami tutarı 2026 kazancı için yayımlanmadı (parametreler.md; 332 md.3/4 yalnız 2025 kazancı)
-    dogru("2026 uyum azami tutarı teyitsiz (None)", PARAMS[2026]["uyum_indirimi_azami"] is None)
-    u26 = yillik({"hasilat": 1000000, "uyum_indirimi": True, "uyum_indirimi_azami": D(10000)}, 2026)
-    esit("Uyum indirimi komut satırı azamisiyle sınırlanır", u26["uyum_indirimi"], 10000)
-    # KDV tevkifat sınırı (KDV GUT I/C-2.1.3.4.1; Seri 36 ve 50; VUK GT 577, 588)
+    # %5 uyum indirimi azami tutarı: 2026 kazancı (Mart 2027 beyanı) için 15.000.000 TL (337 GVGT md.3/4);
+    # 2027 kazancı (Mart 2028 beyanı) için Aralık 2027 sonunda belirlenecek (None).
+    esit("2026 uyum azami tutarı (337 md.3/4)", PARAMS[2026]["uyum_indirimi_azami"], 15000000)
+    dogru("2027 uyum azami tutarı teyitsiz (None)", PARAMS[2027]["uyum_indirimi_azami"] is None)
+    u26 = yillik({"hasilat": 1000000, "uyum_indirimi": True}, 2026)
+    esit("2026 uyum indirimi (%5)", u26["uyum_indirimi"], D("11625.00"))
+    u27 = yillik({"hasilat": 1000000, "uyum_indirimi": True, "uyum_indirimi_azami": D(10000)}, 2027)
+    esit("2027 uyum indirimi komut satırı azamisiyle sınırlanır", u27["uyum_indirimi"], 10000)
+    i27 = yillik({"hasilat": 400000, "tevkifat": 100000, "engellilik_derece": 1}, 2027)
+    esit("2027 1. derece engellilik indirimi (15.000 × 12)", i27["indirimler"]["engellilik"], 180000)
+    dogru("2027 iade notu duyuru bekler", any("GİB duyurusu bekleniyor" in n for n in i27["notlar"]))
+    # KDV tevkifat sınırı (KDV GUT I/C-2.1.3.4.1; Seri 36 ve 50; VUK GT 577, 588, 602)
     esit("Tevkifat sınırı 2023", kdv_tevkifat_siniri("2023-06-01"), 2000)
     esit("Tevkifat sınırı 2025", kdv_tevkifat_siniri("2025-06-01"), 9900)
     esit("Tevkifat sınırı 2026", kdv_tevkifat_siniri("2026-02-10"), 12000)
+    esit("Tevkifat sınırı 2027", kdv_tevkifat_siniri("2027-01-15"), 15000)
     # Alıcı sınıfı: belediyenin kendisi belirlenmiş alıcı değil (özelge 30252); İSKİ/30251 ayrımı → kontrol
     dogru("Başsavcılık → liste", alici_sinifi("ÖRNEK CUMHURİYET BAŞSAVCILIĞI") == "liste")
     dogru("Baro → liste", alici_sinifi("ÖRNEK BAROSU BAŞKANLIĞI") == "liste")
@@ -682,6 +713,14 @@ def test() -> int:
     ornek.update(alici="ÖRNEK CUMHURİYET BAŞSAVCILIĞI", alici_sinifi="liste", kdv_tevkifat=D(0), tahsil=D(15000))
     dogru("Başsavcılık, sınır üstü, tevkifatsız → 5/10 uyarısı",
           any("5/10 KDV tevkifatı beklenirdi" in x for x in esmm_uyarilar(ornek)))
+    # 2027 sınırı 15.000 TL (VUK GT 602): 14.400 TL sınır altında (uyarı yok), 15.834 TL sınır üstünde (uyarı var)
+    cmk27_alt = {"brut": D(12000), "kdv": D(2400), "stopaj": D(2400), "kdv_tevkifat": D(0), "tahsil": D(12000),
+                 "alici_tur": "tuzel", "alici": "ÖRNEK CUMHURİYET BAŞSAVCILIĞI", "alici_sinifi": "liste",
+                 "kalemler": "", "kdv_orani": "20.00", "tarih": "2027-01-15", "ulke": ""}
+    dogru("2027 Başsavcılık, 14.400 ≤ 15.000, tevkifatsız → uyarı yok", esmm_uyarilar(cmk27_alt) == [])
+    cmk27_ust = dict(cmk27_alt, brut=D("13195.00"), kdv=D("2639.00"), stopaj=D("2639.00"), tahsil=D("13195.00"))
+    dogru("2027 Başsavcılık, 15.834 > 15.000, tevkifatsız → 5/10 uyarısı",
+          any("5/10 KDV tevkifatı beklenirdi" in x for x in esmm_uyarilar(cmk27_ust)))
     # Oran çözümü
     for girdi, beklenen in (("20", "0.20"), ("%20", "0.20"), ("0,20", "0.20"), ("0.20", "0.20"), ("5/10", "0.5"),
                             ("0", "0"), ("%1", "0.01"), ("100", "1")):
@@ -785,7 +824,7 @@ def main(argv=None) -> int:
 
     v = sub.add_parser("vergi", help="gelir vergisi tarifesi")
     v.add_argument("matrah", type=D)
-    v.add_argument("--yil", type=int, default=2026)
+    v.add_argument("--yil", type=int, default=2027)
     v.add_argument("--ucret", action="store_true")
 
     gv = sub.add_parser("gecici", help="kümülatif geçici vergi")
@@ -794,7 +833,7 @@ def main(argv=None) -> int:
                          "Her çeyrek için bir kez verin; sıra Ç1..Ç4")
 
     y = sub.add_parser("yillik", help="yıllık beyan simülasyonu")
-    y.add_argument("--yil", type=int, default=2025)
+    y.add_argument("--yil", type=int, default=2026)
     for a in ("hasilat", "gider", "bagkur", "diger_gelir", "egitim_saglik", "sigorta_primi", "bagis_sinirli",
               "bagis_tam", "diger_indirim", "gecmis_yil_zarari", "gecici_vergi", "tevkifat",
               "asgari_ucret_yillik_brut", "engellilik_aylik"):
@@ -811,7 +850,7 @@ def main(argv=None) -> int:
     e.add_argument("--csv")
 
     p = sub.add_parser("parametre")
-    p.add_argument("--yil", type=int, default=2026)
+    p.add_argument("--yil", type=int, default=2027)
 
     sub.add_parser("test")
     a = ap.parse_args(argv)

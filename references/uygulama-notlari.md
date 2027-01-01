@@ -1,6 +1,6 @@
 # Uygulama notları: TBB eğitiminden, güncel mevzuatla karşılaştırmalı
 
-**Kaynak:** Türkiye Barolar Birliği Eğitim Merkezi, çevrim içi eğitim *Avukatın Vergilendirilmesi*. Eğitimci Av. Oğuzhan Aslan (İzmir Barosu); eğitim 2025 başında, 2024 yılı beyan dönemi sırasında yapıldı. Aşağıdakiler eğitimdeki pratik bilgilerin **özetidir**; birebir alıntı değildir. §14'teki hata listesi ise kullanıcının paylaştığı, yazarı belirtilmemiş bir uygulama derlemesinden alındı. Her madde güncel mevzuat ve GİB özelgeleriyle karşılaştırıldı. 22/12/2026'da yalnız §3 (tahsilatsız işte makbuz), §5 (iptal ve iade), §8, §9 ve §14 #2, #8, #10, #11 yeniden kontrol edildi.
+**Kaynak:** Türkiye Barolar Birliği Eğitim Merkezi, çevrim içi eğitim *Avukatın Vergilendirilmesi*. Eğitimci Av. Oğuzhan Aslan (İzmir Barosu); eğitim 2025 başında, 2024 yılı beyan dönemi sırasında yapıldı. Aşağıdakiler eğitimdeki pratik bilgilerin **özetidir**; birebir alıntı değildir. §14'teki hata listesi ise kullanıcının paylaştığı, yazarı belirtilmemiş bir uygulama derlemesinden alındı. Her madde güncel mevzuat ve GİB özelgeleriyle karşılaştırıldı. 22/12/2026'da §3 (tahsilatsız işte makbuz), §5 (iptal ve iade), §8, §9 ve §14 #2, #8, #10, #11 yeniden kontrol edildi; 01/01/2027'de 2027 tutar ve sınırları (engellilik indirimi, KDV tevkifat sınırı, damga vergisi) güncellendi.
 
 İşaretler:
 - ✅ Mevzuat ve GİB uygulamasıyla uyumlu.
@@ -143,7 +143,7 @@ KDV dahil vekalet ücretinde iç yüzde %10'luk işlerde **1,10** ile hesaplanı
 - ✅ **Avukatlık ücret sözleşmesi** belli parayı içeren bir mukavelenamedir. **Binde 9,48** damga vergisine tabidir.
   - İmza tarihinden itibaren **15 gün içinde** damga vergisi beyannamesi verilir.
   - Ücret alacağı icraya veya davaya konu edilecekse önce **pişmanlıkla beyan** önerilir (VUK 371). İcra ve mahkemeler damga vergisini ihbar etmekle yükümlüdür; ihbar edilirse vergi ziyaı cezası da gelir.
-- ✅ Beyannamelerin maktu damga vergisi (2026 tutarları `parametreler.md`). Ayrıca:
+- ✅ Beyannamelerin maktu damga vergisi (2026 ve 2027 tutarları `parametreler.md`). Ayrıca:
   - Hiç kazanç olmasa da beyanname verilir ve bu tutarlar ödenir.
   - Sözleşmeler için ayrıca verilen damga vergisi beyannamesinden ayrıca maktu damga vergisi alınmaz.
 - ✅ **İş yeri kira sözleşmesi:** Sözleşme süresince toplam kira tutarı üzerinden **binde 1,89** ödenir; artışlar dikkate alınmaz. Genellikle işe başlamada veya taşınmada ödenir. **Konut** kira sözleşmesi damga vergisinden istisnadır.
@@ -192,7 +192,7 @@ Dayanak GVK 68 ve 89. Ayrıntı `giderler.md` dosyasında.
 - ✅ **Beyannamede indirimler (GVK 89):**
   - Şahıs ve hayat sigortası primi: gelirin %15'i ile yıllık brüt asgari ücretten düşük olanı.
   - Eğitim ve sağlık harcaması: %10, Türkiye'de yapılmış ve belgelenmiş olmalı.
-  - Engellilik indirimi: 2025 için aylık 9.900 / 5.700 / 2.400 TL, 2026 için 12.000 / 7.000 / 3.000 TL.
+  - Engellilik indirimi: 2025 için aylık 9.900 / 5.700 / 2.400 TL, 2026 için 12.000 / 7.000 / 3.000 TL, 2027 için 15.000 / 8.900 / 3.800 TL.
   - Bağışlar.
   - "Küçük çocuk" ifadesi 18 yaşından küçükleri kapsar.
 
@@ -202,7 +202,7 @@ Dayanak GVK 68 ve 89. Ayrıntı `giderler.md` dosyasında.
   - GVK mük. 20'deki gelir vergisi istisnası bundan ayrıdır ve **sürüyor**.
   - ⚖️ 2025'te başlayıp bir yılı dolmayanlar: Kanunda geçiş hükmü yok. SGK desteği 2026 başında kesti (çıkarım); TBB, desteğin 1 yıla tamamlanması için Çalışma ve Sosyal Güvenlik Bakanlığına ve SGK'ya başvurdu ([TBB, 14.01.2026](https://www.barobirlik.org.tr/Haberler/bag-kur-prim-muafiyetinin-kanun-koyucunun-iradesine-aykiri-sekilde-kaldirilmasi-kabul-edilemez-86218)). Konu iş mahkemelerinde tartışılıyor. Ayrıntı ve yapılabilecekler: `mukellefiyet-istisna.md` §6.
 - ✅ İstisna **stopajı etkilemez**; GVK 94 sorumlusu %20 kesmeye devam eder (Rehber 590 s.14).
-- ✅ Kesilen stopaj (CMK ve adli yardım dahil) yıllık beyannamede mahsup edilir. Fazlası KDV, damga vergisi ve diğer borçlara **mahsuben** (tutar sınırı yok) ya da **nakden** (2026: 426.000 TL'ye kadar inceleme raporu ve teminat aranmaz) iade edilir. İade için fark mükellefe tebliğ edildikten sonra 1 yıl içinde başvurulur (GVK 121; 252 Seri No.lu GVGT; Rehber 590 s.25–26).
+- ✅ Kesilen stopaj (CMK ve adli yardım dahil) yıllık beyannamede mahsup edilir. Fazlası KDV, damga vergisi ve diğer borçlara **mahsuben** (tutar sınırı yok) ya da **nakden** (2026: 426.000 TL'ye kadar inceleme raporu ve teminat aranmaz; 2027 tutarı için GİB duyurusu bekleniyor) iade edilir. İade için fark mükellefe tebliğ edildikten sonra 1 yıl içinde başvurulur (GVK 121; 252 Seri No.lu GVGT; Rehber 590 s.25–26).
   - Uygulamadaki güçlük: genel bütçeli idarelerin kestiği stopaj vergi dairesi ekranında görünmeyebilir; ödeme emri belgesi istenebilir (§12). Eğitimci mahsuben iadeyi önerir (§12).
 
 ## 10. ⚖️ Hizmet ihracı: yurt dışındaki müvekkil
@@ -234,7 +234,7 @@ Dayanak GVK 68 ve 89. Ayrıntı `giderler.md` dosyasında.
 - Artan kısım KDV, damga vergisi ve SGK prim borçlarına **mahsup edilebilir**. 1 yıl içinde talep etmek şartıyla ileride doğacak borçlara da mahsup edilebilir.
 - Eğitimcinin önerisi: nakden iade incelemeye yol açabildiği için mahsuben iadeyi tercih et.
 - ✅ **Genel bütçeli kamu idareleri** yaptıkları vergi tevkifatı için beyanname (muhtasar) vermez (GVK 100). Eğitimciye göre bu nedenle kestikleri stopaj vergi dairesi ekranında görünmez ve vergi dairesi "stopaj ödendi" belgesi isteyebilir.
-  - Mevzuata göre nakden iade sınırına kadar (2026: 426.000 TL) bilgiler YBS'den görülebiliyorsa belge aranmaz (Rehber s.26).
+  - Mevzuata göre nakden iade sınırına kadar (2026: 426.000 TL; 2027 tutarı için GİB duyurusu bekleniyor) bilgiler YBS'den görülebiliyorsa belge aranmaz (Rehber s.26).
   - Görülemiyorsa ödeme emri belgesi istenir.
 - Uygulamada en sık çıkan sorun budur. Ödeme yapan kurumdan ödeme emri belgesini yazılı talep et.
 
@@ -265,9 +265,9 @@ Bu liste, kullanıcının paylaştığı bir uygulama derlemesini GİB özelgele
 | 14 | **Vakıf üniversitesi** ve yurt dışı okul ücretini eğitim indirimi yapmak | GVK 89/1-2 belgenin gelir veya kurumlar vergisi mükellefinden alınmasını ve harcamanın Türkiye'de yapılmasını şart koşar. Vakıf üniversiteleri bu kapsamda kabul edilmiyor | ✅ GİB uygulaması |
 | 15 | Ücret sözleşmesinin **damga vergisini** ödememek | Binde 9,48 ödenir. İcra veya dava öncesi **pişmanlıkla beyan** (VUK 371) yapılırsa vergi ziyaı cezası kesilmez | ✅ |
 | 16 | Kamu kurumunun **karşı taraf vekalet ücretinden** damga vergisi kesmesi | Karşı taraf vekalet ücreti ödemesi kurumun mal veya hizmet alımı değildir. DVK (1) sayılı tablo IV/1-a uygulanmaz, **damga vergisi kesilmez** (özelge 08/04/2022, ID 34278). Kesildiyse düzeltme veya iade istenebilir, gerekirse dava açılır. Beraat vekalet ücreti için de aynı gerekçe ileri sürülebilir | ✅ |
-| 16a | **CMK ve adli yardım** ödemelerinden damga vergisi kesilmesi | GİB'in 2009 görüşüne göre Başsavcılığın CMK ödemesi **hizmet alımı** sayılır ve IV/1-a kapsamında damga vergisine tabidir. Harcırah Kanunu uyarınca ödenen **zorunlu yol gideri de dahildir** (özelge 27/08/2009, ID 35082). Oran 2026'da binde 9,48. IV/1-a 2025'te de uygulanıyor (38832). "Bu kesinti de haksızdır" görüşü tartışmalıdır. Bkz. `damga-harc.md` | ⚖️ (yalnız "kesinti haksızdır" görüşü) |
+| 16a | **CMK ve adli yardım** ödemelerinden damga vergisi kesilmesi | GİB'in 2009 görüşüne göre Başsavcılığın CMK ödemesi **hizmet alımı** sayılır ve IV/1-a kapsamında damga vergisine tabidir. Harcırah Kanunu uyarınca ödenen **zorunlu yol gideri de dahildir** (özelge 27/08/2009, ID 35082). Oran 2026 ve 2027'de binde 9,48. IV/1-a 2025'te de uygulanıyor (38832). "Bu kesinti de haksızdır" görüşü tartışmalıdır. Bkz. `damga-harc.md` | ⚖️ (yalnız "kesinti haksızdır" görüşü) |
 | 17 | **Karşı taraf vekalet ücretinde KDV tevkifatı** | **GİB görüşü: uygulanır.** Borçlu KDV GUT I/C-2.1.3.2.13 listesindeyse (5018'e ekli cetvellerdeki idareler, banka, sigorta şirketi, baro vb.; belirlenmiş alıcı olmak tek başına yetmez, özelge 30229) ve KDV dahil tutar sınırı aşıyorsa 5/10 tevkifat yapılır. **Belediyenin kendisi** listede yoktur; belediyeye verilen hizmette 5/10 tevkifat yapılmaz, %20 GV stopajı ise kesilir. Büyükşehir su ve kanalizasyon idareleri ile belediye birlikleri belirlenmiş alıcıdır (özelge 10/11/2021, ID 30252; KDV GUT I/C-2.1.3.1/b), ama dava ve icrada 5/10 için I/C-2.1.3.2.13 listesinde de bulunmaları gerekir: kendi kuruluş kanunu olan su idaresi (İSKİ; özelge 23533) listededir, olmayanı değildir (özelge 30251); belediye birlikleri bu listede sayılmaz, 5/10 uygulanmaması beklenir (çıkarım). Bkz. `kdv.md` §4. Aynı davanın ilam ve icra vekalet ücretleri sınır hesabında toplanır (özelgeler 06/06/2022 ID 30232; 09/06/2022 ID 30226). "Yargılama gideridir, tevkifat yapılmaz" görüşü GİB'in yerleşik özelgeleriyle çelişir | ⚖️ (GİB: uygulanır) |
-| 18 | 2026'da **12.000 TL** altı işlemde KDV tevkifatı yapmak ya da sınırın altında kalmak için bedeli bölmek | Sınır KDV dahil 12.000 TL'dir (2025: 9.900 TL) ve işlem bazında uygulanır. Bütünlük arz eden iş bölünemez. Başsavcılığa kesilen makbuzlarda sınır dosya bazında uygulanır (özelge 30159) | ✅ |
+| 18 | 2027'de **15.000 TL** (2026: 12.000 TL) altı işlemde KDV tevkifatı yapmak ya da sınırın altında kalmak için bedeli bölmek | Sınır KDV dahil 2027'de 15.000 TL'dir (2026: 12.000 TL; 2025: 9.900 TL) ve işlem bazında uygulanır. Bütünlük arz eden iş bölünemez. Başsavcılığa kesilen makbuzlarda sınır dosya bazında uygulanır (özelge 30159) | ✅ |
 
 ## Çapraz kontrol: TBB Hesaplama Araçları
 TBB'nin çevrim içi araçları ile bu skill'in komutlarının karşılıkları:
