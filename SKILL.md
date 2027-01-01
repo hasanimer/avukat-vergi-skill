@@ -1,6 +1,6 @@
 ---
 name: avukat-vergi
-description: Avukatın kendi vergi işleri için serbest meslek kazancı rehberi ve hesap aracı. Kapsadığı konular - e-SMM / serbest meslek makbuzu (brüt-net, KDV, %20 stopaj, KDV tevkifatı, kime düzenlenir), karşı taraf ve akdi vekalet ücreti, Avukatlık Asgari Ücret Tarifesi (AAÜT) ile ücret ve vergi hesabı, CMK/adli yardım, arabuluculuk, bilirkişilik, kayyımlık ve hakemlik ücretleri, geçici vergi, yıllık gelir vergisi beyannamesi (Defter-Beyan), giderler (ev-ofis, binek araç, baro aidatı, Bağ-Kur, stajyer), büro kirası stopajı ve muhtasar, damga vergisi ve harç, yurt dışı müvekkil, ortak büro, genç girişimci istisnası, %5 uyum indirimi, iade/mahsup, tevsik, yoklama, e-SMM XML arşivinin özetlenmesi. Kaynakları GİB Serbest Meslek Kazancı Rehberi (Yayın 590, Şubat 2026), avukatlarla ilgili GİB özelgeleri ve güncel AAÜT (03/11/2026). Kullanıcı avukatlık geliri, makbuz, vekalet ücreti, stopaj, KDV, CMK ücreti, geçici vergi, beyanname, gider, damga vergisi veya özelge sorduğunda ya da hesap istediğinde kullan.
+description: Avukatın kendi vergi işleri için serbest meslek kazancı rehberi ve hesap aracı. Kapsadığı konular - e-SMM / serbest meslek makbuzu (brüt-net, KDV, %20 stopaj, KDV tevkifatı, kime düzenlenir), karşı taraf ve akdi vekalet ücreti, Avukatlık Asgari Ücret Tarifesi (AAÜT) ile ücret ve vergi hesabı, CMK/adli yardım, arabuluculuk, bilirkişilik, kayyımlık ve hakemlik ücretleri, geçici vergi, yıllık gelir vergisi beyannamesi (Defter-Beyan), giderler (ev-ofis, binek araç, baro aidatı, Bağ-Kur, stajyer), büro kirası stopajı ve muhtasar, damga vergisi ve harç, yurt dışı müvekkil, ortak büro, genç girişimci istisnası, %5 uyum indirimi, iade/mahsup, tevsik, yoklama, e-SMM XML arşivinin özetlenmesi. Kaynakları GİB Serbest Meslek Kazancı Rehberi (Yayın 590, Şubat 2026), avukatlarla ilgili GİB özelgeleri, 2027 tebliğleri ve AAÜT (03/11/2026). Kullanıcı avukatlık geliri, makbuz, vekalet ücreti, stopaj, KDV, CMK ücreti, geçici vergi, beyanname, gider, damga vergisi veya özelge sorduğunda ya da hesap istediğinde kullan.
 ---
 
 # Avukat Vergi: Serbest Meslek Kazancı
@@ -96,13 +96,13 @@ Avukatın **kendi** vergi yükümlülükleri içindir. Müvekkil adına vergi uy
 # Makbuz: brüt, net, tahsil edilecek veya KDV dahil tutardan hesap; stopaj 20/17/0; KDV tevkifatı ör. 5/10
 python3 scripts/smm_hesap.py makbuz --net 10000
 python3 scripts/smm_hesap.py makbuz --tahsil 10000 --stopaj 0          # gerçek kişi müvekkil
-python3 scripts/smm_hesap.py makbuz --kdv-dahil 9627 --kdv-tevkifat 5/10 # biçim örneği: 5/10 yalnız listedeki alıcıda ve işlemin KDV dahil toplamı sınırı aşarsa (2025: 9.900; 2026: 12.000 TL); 9.627 tek başına aşmaz, bkz. kdv.md §4-5
+python3 scripts/smm_hesap.py makbuz --kdv-dahil 9627 --kdv-tevkifat 5/10 # biçim örneği: 5/10 yalnız listedeki alıcıda ve işlemin KDV dahil toplamı sınırı aşarsa (2025: 9.900; 2026: 12.000; 2027: 15.000 TL); 9.627 tek başına aşmaz, bkz. kdv.md §4-5
 # Tarife, geçici vergi, yıllık beyan
-python3 scripts/smm_hesap.py vergi 1500000 --yil 2026
+python3 scripts/smm_hesap.py vergi 1500000 --yil 2027
 python3 scripts/smm_hesap.py gecici --donem 400000,80000,30000 --donem 350000,70000,25000   # hasılat,gider,stopaj[,ödenen Bağ-Kur]
 python3 scripts/smm_hesap.py yillik --yil 2025 --hasilat 4875000 --gider 678600 --bagkur 143000 --bagis-tam 26000 --tevkifat 975000 --uyum-indirimi
 # e-SMM XML arşivi (klasör veya zip): ay/çeyrek toplamları ve tutarlılık uyarıları
-python3 scripts/smm_hesap.py esmm-ozet <e-SMM-XML-arsivi.zip veya klasör> --yil 2026 --csv /tmp/esmm.csv
+python3 scripts/smm_hesap.py esmm-ozet <e-SMM-XML-arsivi.zip veya klasör> --yil 2027 --csv /tmp/esmm.csv
 # AAÜT: nispi/maktu ücret ve vekalet ücretinin vergi karşılığı
 python3 scripts/aaut_hesap.py karsi-taraf 250000 --mahkeme asliye
 python3 scripts/aaut_hesap.py --hukum-tarihi 15.10.2026 karsi-taraf 250000   # hüküm tarihindeki tarife (md.21)
@@ -127,7 +127,7 @@ Betikler yalnızca Python standart kütüphanesini kullanır. Kullanıcı belgel
 - Kişisel kimlik ve hesap bilgilerini (TCKN, IBAN) yanıtlarda tekrar etme. Bunları profile yazma.
 
 ## Güncelleme
-- **Her yıl Aralık:** Kısmi tevkifatlı makbuzu olan kullanıcıya KDV iadesi süresini hatırlat: iade, işlemin yapıldığı yılı izleyen ikinci takvim yılının sonuna kadar istenir (2024 işlemleri için son gün 31/12/2026; `kdv.md` §8).
+- **Her yıl Aralık:** Kısmi tevkifatlı makbuzu olan kullanıcıya KDV iadesi süresini hatırlat: iade, işlemin yapıldığı yılı izleyen ikinci takvim yılının sonuna kadar istenir (2025 işlemleri için son gün 31/12/2027; `kdv.md` §8).
 - **Her yıl Ocak:**
   - Yeni GVGT tarifesini ve yeniden değerleme tutarlarını `parametreler.md` dosyasına ve `smm_hesap.py` içindeki `PARAMS` sözlüğüne işle.
   - VUK 232 fatura sınırını ve KDV tevkifat sınırını güncelle.

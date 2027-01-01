@@ -3,10 +3,10 @@
 **Kapsam**
 - Avukatın kendi serbest meslek kazancından indirebileceği ve indiremeyeceği giderler. Bunlara bağlı KDV indirimi, kira ve personel stopajı, Bağ-Kur ve sigorta indirimleri de bu dosyadadır. Müvekkile yönelik notlar sondaki "Müvekkile bilgi" başlığındadır.
 - Kaynaklar: GVK 68'in 2026 konsolide metni, GİB Serbest Meslek Kazancı Rehberi (Yayın 590, Şubat 2026) ve GİB özelgeleri. Özelgeler yalnız talep edeni bağlar (VUK 413).
-- Son kontrol 12.10.2026. 22.12.2026'da ek özelgeler (sondaki tabloda), MTVK 14 ve Av.K. 65 eklendi; diğer maddeler o tarihte yeniden taranmadı. Tutarların tek kaynağı `parametreler.md`'dir; bu dosyadaki tutarlar onunla aynıdır. Özelgenin yerel tam metni `references/ozelgeler/<ID>.txt` dosyasındadır. ID, linkin son sayısıdır. Hangi metnin yerelde bulunduğu en sondaki tabloda gösterilir.
+- Son kontrol 01.01.2027 (2027 tutarları 337 GVGT, 602 VUK GT ve 2027 asgari ücretinden işlendi; 22.12.2026'da ek özelgeler, MTVK 14 ve Av.K. 65 eklenmişti, diğer maddeler en son 12.10.2026'da tarandı). Tutarların tek kaynağı `parametreler.md`'dir; bu dosyadaki tutarlar onunla aynıdır. Özelgenin yerel tam metni `references/ozelgeler/<ID>.txt` dosyasındadır. ID, linkin son sayısıdır. Hangi metnin yerelde bulunduğu en sondaki tabloda gösterilir.
 
 **İlgili dosyalar**
-- `parametreler.md`: binek otomobil tavanları, VUK 313 haddi, stopaj oranları, asgari ücret, 2026 Bağ-Kur tutarları, muhtasar takvimi.
+- `parametreler.md`: binek otomobil tavanları, VUK 313 haddi, stopaj oranları, asgari ücret, 2026 ve 2027 Bağ-Kur tutarları, muhtasar takvimi.
 - `uygulama-notlari.md`: §1 (4/a ve Bağ-Kur), §5 (alt kira, ücret iadesi), §6 (kira sözleşmesinin damga vergisi), §7 (tabela), §8 (pratik gider testi; ⚖️ Bağ-Kur), §14 (sık hatalar 10–13).
 - `rehber-590-avukat.md` (§4 gider tablosu, §6 iş yeri kirası, §20 Örnek 7 ve B), `kdv.md` (KDV oranı ve indirimi), `smm-belge-duzeni.md` (masraf avansı, gider karşılığı, ücret iadesi), `vekalet-ucreti.md`, `damga-harc.md`.
 - `mukellefiyet-istisna.md` (işe başlama, ortak büro, avukatlık ortaklığı), `ek-faaliyetler.md` (CMK, arabuluculuk, bilirkişilik), `diger.md` (§6–§9: çalışan için ödenen ücret, Birlik bedelleri, tahsil edilemeyen ücret, tazminat), `ozelgeler/DIZIN.md`.
@@ -16,14 +16,14 @@
 | # | Soru | Kısa cevap | Dayanak |
 |---|---|---|---|
 | 1 | Evimi büro olarak da kullanıyorum. Ne yazarım? | Ev kiralıksa kiranın tamamını, ısıtma ve aydınlatma gibi giderlerin yarısını yazarsınız. Ev kendinizinse amortismanın yarısını yazarsınız. Kirayı gider yazıyor ve gerçek kişiye ödüyorsanız kiranın **tamamından** %20 stopaj yapıp muhtasar verirsiniz. | GVK 68/1; Rehber s.9 ve Örnek 7; 128 Seri No.lu GVGT; özelge 37726 |
-| 2 | Büro kirasında nelere dikkat etmeliyim? | Gerçek kişiye ya da dernek veya vakfa (mazbut vakıflar hariç) ödenen kiradan %20 stopaj yapılır; oran 2026'da da %20'dir. Gider olarak brüt kira yazılır. Kira, tutarı ne olursa olsun banka veya PTT ile ödenmelidir. Avukatlar Yardımlaşma Sandığı'ndan kiralanan yerde stopaj yapılmaz. | GVK 94/5-a ve 94/5-b; Rehber s.11; özelge 24566, 24483 |
-| 3 | Binek otomobil | Araç önce envantere kaydedilir (DBS Sabit Kıymet). Cari giderlerin %70'i yazılır. **2026 tavanları:** amortisman 1.380.000 TL (ÖTV ve KDV hariç; vergiler maliyete eklenmişse veya araç ikinci el ise 2.600.000 TL), aylık kira 46.000 TL, ÖTV+KDV gideri 1.200.000 TL. **2025 tavanları:** 1.100.000 / 2.100.000 / 37.000 / 990.000 TL. Amortismanda aracın alındığı yılın tutarı uygulanır. Alıştaki KDV indirilemez. **MTV gider yazılamaz.** | GVK 68/4-5; KDVK 30/b; MTVK 14; özelge 39030, 23646 |
+| 2 | Büro kirasında nelere dikkat etmeliyim? | Gerçek kişiye ya da dernek veya vakfa (mazbut vakıflar hariç) ödenen kiradan %20 stopaj yapılır; oran 2026 ve 2027'de de %20'dir. Gider olarak brüt kira yazılır. Kira, tutarı ne olursa olsun banka veya PTT ile ödenmelidir. Avukatlar Yardımlaşma Sandığı'ndan kiralanan yerde stopaj yapılmaz. | GVK 94/5-a ve 94/5-b; Rehber s.11; özelge 24566, 24483 |
+| 3 | Binek otomobil | Araç önce envantere kaydedilir (DBS Sabit Kıymet). Cari giderlerin %70'i yazılır. **2027 tavanları:** amortisman 1.700.000 TL (ÖTV ve KDV hariç; vergiler maliyete eklenmişse veya araç ikinci el ise 3.300.000 TL), aylık kira 58.000 TL, ÖTV+KDV gideri 1.500.000 TL. **2026 tavanları:** 1.380.000 / 2.600.000 / 46.000 / 1.200.000 TL. **2025 tavanları:** 1.100.000 / 2.100.000 / 37.000 / 990.000 TL. Amortismanda aracın alındığı yılın tutarı uygulanır. Alıştaki KDV indirilemez. **MTV gider yazılamaz.** | GVK 68/4-5; KDVK 30/b; MTVK 14; özelge 39030, 23646 |
 | 4 | Tek başıma çalışıyorum. İkinci aracın gideri yazılır mı? | Hayır. Gideri, amortismanı ve KDV'si indirilemez. Çalışanı olan büroda ise iş hacmiyle orantılı ikinci araç kabul edilir. | Özelge 39030, 25420, 23527 |
 | 5 | Bağ-Kur primim | İndirilir, ama GİB'e göre gider olarak değil: yıllık beyannamede serbest meslek kazancından ayrı satırda düşülür. Zarar doğurmaz, diğer gelirlerden düşülmez, sonraki yıla devretmez. Geçici vergide kümülatif düşülebilir. Yalnız fiilen ödediğiniz prim indirilir; Hazinenin karşıladığı 5 puan indirilmez. ⚖️ Nitelendirme tartışmalıdır (`uygulama-notlari.md` §8). | Özelge 23610; 110 Seri No.lu GVGT; 5510 md. 81/1-j ve 88; Rehber Örnek 2 ve 7 |
 | 6 | Baro aidatı ve Yardımlaşma Sandığı aidatı | Baro aidatı gider yazılır (68/8). Mesleğin ilk 5 yılında baro keseneği alınmaz. Avukatlar Yardımlaşma Sandığı aidatı gider yazılamaz, çünkü üyelik isteğe bağlıdır. Makbuzda ikisi birlikteyse ayırın. | GVK 68/8; Av.K. 65; özelge 38659 |
 | 7 | Kıyafet | Cübbe yazılabilir: Av.K. 49/1 uyarınca zorunludur ve yalnız işte kullanılır (çıkarım). Takım elbise, gömlek, kravat ve ayakkabı yazılamaz. | Özelge 23611, 23540; Av.K. 49 |
-| 8 | Bilgisayar, mobilya, yazılım | Değeri 2026'da 12.000 TL'yi (2025: 9.900 TL) aşmayan demirbaş doğrudan gider yazılır. Aşan demirbaş DBS'de aktifleştirilir ve amortismanla yazılır. Mevzuat ve içtihat veri tabanı, yazılım aboneliği ve e-imza doğrudan giderdir. | VUK 313; GVK 68/4, 68/6, 68/7; özelge 38863, 38942 |
-| 9 | Sigortalar ve BES | Mesleki sorumluluk sigortası gider yazılır (68/1). Kendi sağlık ve hayat sigortanız gider değildir; beyannamede indirim olarak düşülür. Sınır, beyan edilen gelirin %15'i ve yıllık brüt asgari ücrettir (2025: 312.066 TL; 2026: 396.360 TL). BES katkısı hiç indirilmez. | Özelge 23537; GVK 89/1-1; Rehber Örnek 2 |
+| 8 | Bilgisayar, mobilya, yazılım | Değeri 2027'de 15.000 TL'yi (2026: 12.000 TL; 2025: 9.900 TL) aşmayan demirbaş doğrudan gider yazılır. Aşan demirbaş DBS'de aktifleştirilir ve amortismanla yazılır. Mevzuat ve içtihat veri tabanı, yazılım aboneliği ve e-imza doğrudan giderdir. | VUK 313; GVK 68/4, 68/6, 68/7; özelge 38863, 38942 |
+| 9 | Sigortalar ve BES | Mesleki sorumluluk sigortası gider yazılır (68/1). Kendi sağlık ve hayat sigortanız gider değildir; beyannamede indirim olarak düşülür. Sınır, beyan edilen gelirin %15'i ve yıllık brüt asgari ücrettir (2025: 312.066 TL; 2026: 396.360 TL; 2027: 515.592 TL). BES katkısı hiç indirilmez. | Özelge 23537; GVK 89/1-1; Rehber Örnek 2 |
 | 10 | Yemek, ağırlama ve eğitim | Mesai saatinde iş yerinde yediğiniz kendi yemeğiniz belgeliyse yazılır. Temsil ve ağırlama için ayrı bir bent yoktur. İşle açık ve doğrudan bağ belgelenirse 68/1 gideri olur. Meslek odası seçimi yemeği gider değildir. Mesleki eğitim (ör. arabuluculuk) gider yazılır; bilirkişilik eğitimi yazılamaz. ⚖️ Online eğitimi hiç kabul etmeyen bir özelge de var. | Özelge 23543, 23548, 23512, 23718, 23538 |
 
 ## Okuma notu
@@ -65,7 +65,7 @@
 - **Fiş ne zaman yeter?** Yalnız iş yerinde kullanıp tükettiğiniz kırtasiye, büro, mutfak ve temizlik malzemesi ile gıda için, fatura düzenleme haddini aşmayan yazar kasa veya perakende satış fişi gider belgesi olur ve KDV'si indirilir. Güncel had `parametreler.md` dosyasındadır (VUK 232). Diğer alımlarda fatura isteyin. Özelge mali müşavire verildi (kıyas). [Özelge: 01.03.2016, B.07.4.DEF.0.52.10.00-002-5 (metinde: 25953680-002-5) — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23726]
 
 ## Büro kirası, ortak büro, sanal ofis
-- Kiralık büronun kirası GVK 68/1 kapsamında gider yazılır. Gerçek kişiye ödenen kiradan %20 stopaj yapılır (GVK 94/5-a, 2009/14592 s. BKK) ve muhtasar/MUHSGK ile beyan edilir. Oran 2026'da da %20'dir (GİB Kira Geliri Rehberi, Yayın 593, Şubat 2026).
+- Kiralık büronun kirası GVK 68/1 kapsamında gider yazılır. Gerçek kişiye ödenen kiradan %20 stopaj yapılır (GVK 94/5-a, 2009/14592 s. BKK) ve muhtasar/MUHSGK ile beyan edilir. Oran 2026 ve 2027'de de %20'dir (GİB Kira Geliri Rehberi, Yayın 593, Şubat 2026).
   - Konut olarak kiralanmış bir yerin odalarını kiracıdan büro olarak kiralıyorsanız (alt kira), kiracıya ödediğiniz kiradan da %20 stopaj yaparsınız. Kiracı bu geliri GMSİ olarak beyan eder.
   - Gider olarak stopaj dahil **brüt** kira yazılır. Stopaj kiraya veren adına ödenir (GVK 94/5-a).
   - Muhtasar, izleyen ayın 26'sına kadar verilir. Personel çalıştırmıyorsanız üç aylık verme seçilebilir (`parametreler.md` takvim; `uygulama-notlari.md` §2).
@@ -147,6 +147,7 @@
   - 2024: 6.900 TL (556 Sıra No.lu VUK GT; `parametreler.md`).
   - 2025: 9.900 TL (577 Sıra No.lu VUK GT). 38863 sayılı özelge aynı tutarı verir, ancak tebliği sehven "556" olarak anar; 556 Sıra No.lu tebliğ 2024 tutarlarına aittir. 38942 doğru tebliği (577) anar.
   - 2026: 12.000 TL (588 Sıra No.lu VUK GT; Bedesten'deki konsolide VUK 313 metni; `parametreler.md`).
+  - 2027: 15.000 TL (602 Sıra No.lu VUK GT, RG 31.12.2026/33477 5. Mük.; `parametreler.md`).
 
   [Özelge: 16.10.2020, 27575268-105[313-2019-458]-267580 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23545] [Özelge: 22.07.2025, E-11395140-105[VUK-3-5010]-903201 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/38863] [Özelge: 24.11.2025, E-39044742-130[Özelge]-1539454 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/38942]
 - **Yazılım, veri tabanı ve abonelikler:** Mesleki faaliyet için ödenen mal ve hizmet bedelleri (68/7) ile mesleki yayın bedelleri (68/6) hasılattan indirilir. Mevzuat ve içtihat veri tabanı abonelikleri, icra takip programı, yazılım güncellemeleri, e-imza ve temizlik hizmeti bu kapsamda doğrudan gider yazılır. Haddi aşan dizüstü bilgisayar gibi alımlar amortismanla gider yazılır. Avukata özgü özelge bulunamadı; dayanak kanun hükmü ve `uygulama-notlari.md` §8'dir. (GVK 68/4, 68/6, 68/7; VUK 313)
@@ -187,11 +188,12 @@
 | 2024 | 790.000 TL | 1.500.000 TL | 26.000 TL | 690.000 TL | 39030 sayılı özelge (kanun alıntısı); GİB Rehberi Yayın 506; 38632 sayılı özelge (324 Seri No.lu GVGT alıntısı: kira ve ÖTV+KDV) |
 | 2025 | 1.100.000 TL | 2.100.000 TL | 37.000 TL | 990.000 TL | GİB Rehberi Yayın 590; `parametreler.md` |
 | 2026 | 1.380.000 TL | 2.600.000 TL | 46.000 TL | 1.200.000 TL | GİB Rehberi Yayın 590; GVK 68 konsolide metni (332 Seri No.lu GVGT); `parametreler.md` |
+| 2027 | 1.700.000 TL | 3.300.000 TL | 58.000 TL | 1.500.000 TL | 337 Seri No.lu GVGT md. 3/2-ğ (RG 31.12.2026/33477 5. Mük.); `parametreler.md` |
 
 *Not:* 39030 sayılı özelgenin 311 Seri No.lu GVGT md. 13/8 alıntısında 2023-2024 ÖTV+KDV tavanı yanlışlıkla 500.000/790.000 TL olarak geçer; bunlar aslında amortisman tavanıdır. Doğru tutarlar 440.000/690.000 TL'dir. Bunları hem aynı özelgenin kanun alıntısı hem GİB Rehberi Yayın 506 (Şubat 2024) teyit eder. Eski özelgelerdeki 2020 tutarlarını (amortisman 160.000/300.000 TL, kira 5.500 TL, ÖTV+KDV 140.000 TL; ör. 23540) kullanmayın; tablodaki ilgili yılın tutarını kullanın.
 
 - **Kiralanan binek otomobil:**
-  - Aylık kira tavanı (2026: 46.000 TL) **KDV hariç** kira bedeline uygulanır (311 Seri No.lu GVGT md. 13/2). Tebliğ tavanı GVK 68/5 için de uygular (md. 13/1).
+  - Aylık kira tavanı (2026: 46.000 TL; 2027: 58.000 TL) **KDV hariç** kira bedeline uygulanır (311 Seri No.lu GVGT md. 13/2). Tebliğ tavanı GVK 68/5 için de uygular (md. 13/1).
   - Tavanı aşan kısma ait KDV indirilemez ve ayrıca gider de yazılamaz (KKEG; md. 13/3, KDVK 30/d).
   - Özelge bir kurumlar vergisi mükellefine verildi; tebliğ hükmü avukat için de aynıdır.
   - Aracı ticari işletmesine dahil olmayan bir gerçek kişiden (ör. eşinizden) kiralarsanız, kiraya verenin geliri GMSİ'dir (GVK 70/1-8). Ödediğiniz kiradan %20 stopaj yapıp muhtasar verirsiniz (GVK 94/5-a). Bu madde kanun hükmüne dayanır; aşağıdaki özelge bunu ele almaz.
@@ -267,7 +269,7 @@
 - Çalışanınız aleyhine açılan davada onun avukatına ödediğiniz ücret çalışana sağlanan menfaattir, yani ücrettir. Ücret tevkifatı yapılır ve ödeme ücret gideri olarak indirilir. Özelgedeki olayda noter, başkâtibinin görevi ihmal suçlamasıyla yargılandığı ceza davasındaki avukat ücretini ödemişti (`diger.md` §6). [Özelge: 26.05.2010, B.07.1.GİB.4.35.16.01-176200-34 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23406]
 - Personele alınan giyim eşyası için "Kıyafet" başlığına bakın.
 - Üstlendiğiniz işin bir kısmını başka avukatlara yaptırırsanız onlara ödediğiniz bedel gider yazılır.
-  - Bu ödemeden %20 stopaj yapılır (GVK 94/2-b). Oran 2026'da da aynıdır (Yayın 590 s. 11; `parametreler.md`).
+  - Bu ödemeden %20 stopaj yapılır (GVK 94/2-b). Oran 2026 ve 2027'de de aynıdır (Yayın 590 s. 11; `parametreler.md`).
   - Karşı avukat KDV hesaplar. Avukatlık hizmetinde KDV oranı 10/07/2023'ten beri %20'dir. Aile, tüketici ve çocuk mahkemesi işleri, vesayet, dava şartı iş arabuluculuğu ve adli yardım gibi işlerde oran %10'dur (`kdv.md`).
   - Karşı avukat e-SMM düzenler; bedeli onun e-SMM'sine dayanarak gider yazarsınız.
 
@@ -294,7 +296,7 @@
   - Prim yalnız serbest meslek kazancından indirilir. Kazanç yetersizse kalan kısım diğer gelirlerden (ör. kira) düşülemez, sonraki yıla devredilemez ve zarar doğurmaz.
   - Geçici vergide, önceki çeyreklerde ödenenler dahil kümülatif olarak düşülebilir. Geçici vergide düşülen primler, yıllık beyannamede indirilmek üzere defterin hasılat bölümüne geri kaydedilir.
   - Yalnız fiilen ödenen primler indirilir (5510 md. 88). Gecikmiş prim, hangi yıla ait olursa olsun ödendiği yıl indirilir (23619, 23656). Geç ödeme nedeniyle ödenen **gecikme zammı** indirilemez (23619).
-  - Primi süresinde ödeyene Hazinece karşılanan 5 puanlık indirim sizce ödenmediği için indirilemez. 5510 md. 81/1-j bunu açıkça söyler: Hazinece karşılanan prim gelir vergisinde gider veya maliyet sayılmaz (`parametreler.md`). 2026 prim tutarları da `parametreler.md` dosyasındadır.
+  - Primi süresinde ödeyene Hazinece karşılanan 5 puanlık indirim sizce ödenmediği için indirilemez. 5510 md. 81/1-j bunu açıkça söyler: Hazinece karşılanan prim gelir vergisinde gider veya maliyet sayılmaz (`parametreler.md`). 2026 ve 2027 prim tutarları da `parametreler.md` dosyasındadır.
   - Aynı anda 4/a kapsamında (bordrolu) sigortalıysanız 4/a önce gelir ve Bağ-Kur primi tahakkuk etmez; düşülecek prim de olmaz (`uygulama-notlari.md` §1).
   - ⚖️ **Tartışmalı nitelendirme:**
     - "Gider" okuması: Rehber 590 Örnek 7'nin metni primin "gider olarak" indirilebileceğini söyler. 110 Seri No.lu GVGT de primi 68/8'e bağlar. Bu okumayla prim gider gibi zarar doğurabilir.
@@ -304,7 +306,7 @@
   [Özelge: 17.12.2012, 62030549-GVK 68-3226 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23610] [Özelge: 08.03.2012, B.07.1.GİB.4.21.15.01-GV-2012/74-5 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23619] [Özelge: 08.06.2011, B.07.1.GİB.4.06.16.01-2011-GVK-65-2-371 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23656]
 - Kendi sağlık ve hayat sigortanızın primleri gider yazılmaz; yıllık beyannamede GVK 89/1-1 kapsamında indirim olarak düşülür.
   - İndirilebilen tutar: hayat sigortası primlerinin %50'si ile şahıs sigortası primleri.
-  - Sınır: beyan edilen gelirin %15'i ve yıllık brüt asgari ücret (2025: 312.066 TL; 2026: 396.360 TL; `parametreler.md`). Bu sınır, 63/3 kapsamındaki primler ve işverenin ödediği BES katkılarıyla birlikte hesaplanır.
+  - Sınır: beyan edilen gelirin %15'i ve yıllık brüt asgari ücret (2025: 312.066 TL; 2026: 396.360 TL; 2027: 515.592 TL; `parametreler.md`). Bu sınır, 63/3 kapsamındaki primler ve işverenin ödediği BES katkılarıyla birlikte hesaplanır.
   - Rehber Örnek 2'de %15 sınırı, giderler ve Bağ-Kur primi düşüldükten sonraki kazanç üzerinden hesaplanır (1.816.500 × %15 = 272.475 TL).
   - Bireysel emeklilik katkı payları yıllık beyannamede hiçbir şekilde indirilemez (Yayın 590, Örnek 2).
 
@@ -476,7 +478,7 @@ Bu başlık avukatın kendi vergisiyle ilgili değildir; müvekkile bilgi verirk
 - **Başkası adına kayıtlı abonelik veya hat:** 23623 (2012) olumsuz, 23719 (2020) ise belgelenirse olumludur. 23719 daha yeni ve VUK 3/B'ye dayanır. Ancak olaylar farklıdır: biri eş adına kişisel hat, diğeri ortak büro aboneliği. Eş adına hat için bilinen tek görüş olumsuzdur (2012).
 - **İkinci araç:** 25420 (2022, olumlu), 23527 (2022, SMMM, olumlu) ve 23540 (2020, noter, olumlu) ile 39030 (2025, olumsuz) çelişmez. Belirleyici olan çalışan sayısı ve iş hacmidir.
 - **Eşin kiracı olduğu ev-ofis:** 37726 bir stopaj özelgesidir. Kirayı gider yazarsanız stopaj yapmanızı ister; bu, gider yazmayı dolaylı olarak kabul ettiği anlamına gelir (çıkarım). Buna karşılık 23623'te eş adına belge reddedilmişti. Sözleşmenin kendi adınıza olması inceleme riskini azaltır.
-- **Yıllık tutarlar:** VUK 313 doğrudan gider haddi (2025: 9.900 TL, 2026: 12.000 TL) ve binek otomobil tavanları her yıl yeniden belirlenir. Daima ilgili yılın tutarını kullanın. 2027 tutarları henüz yayımlanmadı (`parametreler.md`).
+- **Yıllık tutarlar:** VUK 313 doğrudan gider haddi (2025: 9.900 TL, 2026: 12.000 TL, 2027: 15.000 TL) ve binek otomobil tavanları her yıl yeniden belirlenir. Daima ilgili yılın tutarını kullanın (`parametreler.md`).
 
 ## Bu bölümde kullanılan özelgeler
 "Yerel" sütunu, tam metnin `references/ozelgeler/` altındaki dosyasını gösterir.
@@ -583,7 +585,7 @@ Bu başlık avukatın kendi vergisiyle ilgili değildir; müvekkile bilgi verirk
 
 *Özelge dışı kaynaklar:*
 - Kanunlar (Bedesten ve mevzuat.gov.tr konsolide metinleri, 2026): GVK 23, 27, 40, 61, 63, 67, 68, 70, 89 ve 94; VUK 3/B, 8, 187, 232, 262, 272, 313, 322, 327, 328 ve 344; KDVK 13/n, 17/4, 27, 29, 30, 34 ve 35; 5510 s.K. md. 81 ve 88; MTVK 14; Av.K. 43, 49 ve 65; 6207 s.K. md. 1 ve 2.
-- Tebliğler: 110, 128, 221, 311, 324 ve 332 Seri No.lu GVGT; 163, 333, 334, 509, 513, 556, 576, 577 ve 588 Sıra No.lu VUK GT.
+- Tebliğler: 110, 128, 221, 311, 324, 332 ve 337 Seri No.lu GVGT; 163, 333, 334, 509, 513, 556, 576, 577, 588 ve 602 Sıra No.lu VUK GT.
 - Yönetmelik: CMK Ücret Yönetmeliği md. 4/1-e ve 11/6.
 - GİB Serbest Meslek Kazancı Rehberi: Yayın 590 (Şubat 2026) ve Yayın 506 (Şubat 2024). GİB Kira Geliri Rehberi: Yayın 593 (Şubat 2026).
 - TBB eğitimi ve uygulama derlemesi: `uygulama-notlari.md` (§1, §2, §5, §6, §7, §8, §14).

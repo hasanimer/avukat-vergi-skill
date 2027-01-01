@@ -4,10 +4,10 @@
 - Avukata yapılan ödemelerin kağıtlarında (e-SMM, ödeme emri, icra makbuzu, bordro) damga vergisi (DV). Sonucu, ödeyenin kim olduğu ve ödemenin hangi kanaldan yapıldığı belirler.
 - Avukatın kendi sözleşmeleri (ücret sözleşmesi, kamu kurumuyla doğrudan temin, büro kira sözleşmesi) ve bunların DV beyanı.
 - Avukatın imzaladığı belgeler (Av.K. 35/A uzlaşma tutanağı, icra dairesinde taahhütname, arabuluculuk anlaşma belgesi) ve dosya takibinde ödediği harçlar. Müvekkilin katlandığı vergi ve harçlar ayrı "Müvekkile bilgi" bölümündedir.
-- Özelgeler yalnızca talep edeni bağlar (VUK 413). Oran ve tutarlar **2026** içindir.
+- Özelgeler yalnızca talep edeni bağlar (VUK 413). Oran ve tutarlar **2026 ve 2027** içindir (Son kontrol: **01.01.2027**).
 
 ## İlgili dosyalar
-- `parametreler.md`: 2025/2026 tutar ve oranlar (esas dosya), beyannamelerin maktu DV'si, %20 stopaj, KDV oranları.
+- `parametreler.md`: 2025/2026/2027 tutar ve oranlar (esas dosya), beyannamelerin maktu DV'si, %20 stopaj, KDV oranları.
 - `uygulama-notlari.md`: §6 (DV pratik notları), §14 #3, #15, #16 ve #16a (⚖️ CMK ödemesinden DV kesilmesi).
 - `vekalet-ucreti.md`: karşı taraf vekalet ücretinde tevkifat ve makbuzun muhatabı (311 Seri No.lu GVGT md.25-26). `kdv.md`: CMK ve adli yardımda KDV ve tevkifat.
 - `ek-faaliyetler.md` (CMK, bilirkişilik, arabuluculuk, uzlaştırmacılık), `aaut.md` (md.16: 35/A ve arabuluculuk ücreti), `smm-belge-duzeni.md` (masraf avansı), `giderler.md` (kira), `rehber-590-avukat.md` (§14: DV beyannamesi Defter-Beyan'dan verilir), `ozelgeler/DIZIN.md`.
@@ -17,48 +17,48 @@
 | Soru | Kısa cevap | Dayanak |
 |---|---|---|
 | Gerçek kişi veya şirket müvekkile kestiğim e-SMM'den DV çıkar mı? | **Hayır.** Kişilerin serbest meslek erbabına yaptığı ödemelere ait kağıtlar (1) sayılı tabloda yer almaz. Karşı taraf vekalet ücretinde de kıyasla aynı sonuç çıkar. | Özelge 23363 (2019); DVK m.1 |
-| Başsavcılık CMK ücretimden DV kesti. Doğru mu? | **GİB görüşüne göre evet.** IV/1-a uygulanır; oran 2026'da binde 9,48. Zorunlu yol gideri de matraha girer. Matrahın KDV hariç ve stopaj düşülmeden önceki tutar olması çıkarımdır: 35082'de bu ifade yalnız düzeltilen vergi dairesi görüşünde geçer, GİB yazısı IV/1-a için matrahı ayrıca belirtmez (teyit edilmedi). ⚖️ Kesintinin haksız olduğu görüşü tartışmalıdır. | Özelge 35082 (2009), 38832 (2025, IV/1-a yürürlükte); `uygulama-notlari.md` §14 #16a |
+| Başsavcılık CMK ücretimden DV kesti. Doğru mu? | **GİB görüşüne göre evet.** IV/1-a uygulanır; oran 2026 ve 2027'de binde 9,48. Zorunlu yol gideri de matraha girer. Matrahın KDV hariç ve stopaj düşülmeden önceki tutar olması çıkarımdır: 35082'de bu ifade yalnız düzeltilen vergi dairesi görüşünde geçer, GİB yazısı IV/1-a için matrahı ayrıca belirtmez (teyit edilmedi). ⚖️ Kesintinin haksız olduğu görüşü tartışmalıdır. | Özelge 35082 (2009), 38832 (2025, IV/1-a yürürlükte); `uygulama-notlari.md` §14 #16a |
 | Belediye veya başka bir kamu idaresi, aleyhine hükmedilen vekalet ücretini öderken DV kesti. | **IV/1-a kapsamında DV yoktur**, çünkü bu ödeme hizmet alımı değildir. Düzeltme veya iade iste. Beraatte Hazine aleyhine hükmedilen vekalet ücreti için aynı gerekçe kıyasla ileri sürülebilir. | Özelge 34278 (2022); `uygulama-notlari.md` §14 #16 |
 | Kamu idaresinin borcu icra dairesinden ödendi, icra müdürlüğü DV kesti. | **Kesinti doğrudur.** IV/1-d uygulanır, binde 7,59. Vekalet ücreti, faiz ve masraf matraha girer, KDV girmez. | Özelge 34330 (2020), 34890 (2011) |
 | Ücret sözleşmesi için DV ödeyecek miyim? | **Belli para içeriyorsa evet.** KDV hariç toplam ücretin binde 9,48'i ödenir. Birden çok nüsha olsa da tek nüsha vergilenir. Kural olarak kağıdın düzenlendiği tarihi izleyen 15 gün içinde beyan edilip ödenir. Süresinde ödenmediyse alacağı icraya veya davaya koymadan önce pişmanlıkla beyan et; icra dairesi ve mahkeme, DV'si ödenmemiş kağıdı vergi dairesine bildirir. | Özelge 34905 (2011); DVK m.5, m.22/b, m.26; VUK 371; `uygulama-notlari.md` §6, §14 #15 |
 | Büro kira sözleşmesinin DV'si ne kadar? | Toplam kira tutarının **binde 1,89**'u. Konut kira sözleşmesi istisnadır. | `uygulama-notlari.md` §6; DVK (1) s. tablo I/A-2 |
 | Av.K. 35/A uzlaşma tutanağı DV'ye tabi mi? | **35/A şartlarına uygunsa hayır**, çünkü ilam niteliğindedir. Şartları taşımayan ve belli para içeren protokolde binde 9,48 riski vardır. | Özelge 38910 (06.04.2026); Av.K. 35/A |
-| Arabuluculuk anlaşma belgesi şerh alınmadan başka bir resmi işlemde kullanılırsa? | **Maktu DV:** 2026'da 799,80 TL (I/B-2). Avukatların imzaladığı belge (m.18/4) için özelge yoktur. | Özelge 34347 (2019); 6325 s.K. m.18/3 |
-| Onayladığım vekaletname suretinden harç alınır mı? | Mahkemeye, icra-iflas dairesine veya ticaret siciline sunuluyorsa **104,00 TL**. Tarife dışındaki mercilerde alınmaz. | Özelge 35418 (2022); HK (1) s. tarife D-I/c |
-| Bordrolu (ücretli) avukatım. İşverenimin ödediği vekalet ücretinden DV kesilir mi? | **Evet**, IV/1-b uygulanır, binde 7,59. Aylık brüt asgari ücrete (2026: 33.030 TL) isabet eden kısım istisnadır. | Özelge 23471 (2016), 23157 (2023); DVK (2) s. tablo IV-34 |
+| Arabuluculuk anlaşma belgesi şerh alınmadan başka bir resmi işlemde kullanılırsa? | **Maktu DV:** 2026'da 799,80 TL; **2027'de 1.022,30 TL** (I/B-2). Avukatların imzaladığı belge (m.18/4) için özelge yoktur. | Özelge 34347 (2019); 6325 s.K. m.18/3 |
+| Onayladığım vekaletname suretinden harç alınır mı? | Mahkemeye, icra-iflas dairesine veya ticaret siciline sunuluyorsa **2027'de 132,90 TL** (2026: 104,00 TL). Tarife dışındaki mercilerde alınmaz. (Ayrıca Av.K. 27/3 baro/vekalet pulu 2027'de 210,00 TL; TBB duyurusu, harç değildir.) | Özelge 35418 (2022); HK (1) s. tarife D-I/c |
+| Bordrolu (ücretli) avukatım. İşverenimin ödediği vekalet ücretinden DV kesilir mi? | **Evet**, IV/1-b uygulanır, binde 7,59. Aylık brüt asgari ücrete (2026: 33.030 TL; **2027: 42.966 TL**) isabet eden kısım istisnadır. | Özelge 23471 (2016), 23157 (2023); DVK (2) s. tablo IV-34 |
 
-## 2026 oran ve tutarları (özelgelerdeki eski değerlerin güncel karşılığı)
+## 2026 / 2027 oran ve tutarları (özelgelerdeki eski değerlerin güncel karşılığı)
 
 **Önemli uyarı**
 - Özelgeler VUK 413 uyarınca yalnızca talep edeni bağlar ve somut olaya göre verilir. Buradaki kurallar karar desteğidir, emsal değildir.
 - Belge başlığı, imzalayanlar veya ödeme kanalı farklıysa sonuç da değişebilir.
-- 2026 oran ve tutarlarının dayanağı DVK Genel Tebliği Seri No: 71 ile Harçlar Kanunu Genel Tebliği Seri No: 98'dir (RG 31.12.2025, 5. Mük.).
-- 2026 maktu tutarları, 2025 tutarlarının 30.12.2025 tarihli ve 10783 sayılı Cumhurbaşkanı Kararı ile **%18,95** artırılmasıyla bulunmuştur. VUK yeniden değerleme oranı olan %25,49 uygulanmamıştır. DVK m.14'teki azami tutar da aynı oranla güncellenmiştir (`parametreler.md`).
-- Maktu tutarlar her yıl 1 Ocak'ta güncellenir. Nispi oranlar (binde) bu yıllık güncellemeden etkilenmez. 2027 tutarları henüz yayımlanmadı.
+- **2027** oran ve tutarlarının dayanağı [72 Seri No.lu DVK Genel Tebliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-16-1.pdf) ile [100 Seri No.lu Harçlar Kanunu Genel Tebliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf)'dir (RG 31.12.2026-33477, 5. Mük.). 2027 maktu tutarları ve DVK m.14 azami tutarı, 2026 yeniden değerleme oranı olan **%27,83** uygulanarak artırılmıştır.
+- **2026** oran ve tutarlarının dayanağı 71 Seri No.lu DVK GT ile 98 Seri No.lu Harçlar Kanunu GT'dir (RG 31.12.2025-33124, 5. Mük.); 2026 maktu tutarları 10783 s. CBK ile %18,95 artırılmıştı (`parametreler.md`).
+- Maktu tutarlar her yıl 1 Ocak'ta güncellenir. Nispi oranlar (binde) bu yıllık güncellemeden etkilenmez.
 
-| Kağıt / işlem | Pozisyon | 2026 | Özelgedeki eski değer |
-|---|---|---|---|
-| Belli para içeren sözleşme ve taahhütname (avukatlık ücret sözleşmesi dahil) | DVK (1) s. tablo I/A-1 | binde 9,48 | binde 8,25 (2011) |
-| Kira mukavelenamesi (iş yeri) | I/A-2 | binde 1,89 (`uygulama-notlari.md` §6) | — |
-| Belli para içeren sulhname | I/A-4 | binde 9,48 | — |
-| Belli para içermeyen sulhname | I/B-2 | 799,80 TL | — |
-| Belli para içeren hakem kararı | II/1-a | binde 9,48 | — |
-| İhale kararı | II/2 | binde 5,69 | — |
-| Resmi dairenin mal veya hizmet alımına ait ödeme kağıtları | IV/1-a | binde 9,48 | binde 7,5 (2009); binde 8,25 (2010'dan itibaren) |
-| Ücret ödemelerine ait kağıtlar | IV/1-b | binde 7,59 | binde 6 (2009) |
-| İcra dairesinin resmi daire namına kişilere ödediği paraların makbuzu | IV/1-d | binde 7,59 | binde 6,6 (2011) |
-| Kağıt başına azami DV | DVK m.14 | 29.115.961,10 TL | — |
-| Avukat onaylı vekaletname sureti | HK (1) s. tarife D-I/c | 104,00 TL | — |
-| Tapu kayıt veya belge örneği, sayfa başına | HK (4) s. tarife I-17 | 187,40 TL | 4,60 TL (2010) |
-| Tapu-kadastro nispi harçlarında asgari tutar | HK (4) s. tarife | 411,60 TL | 346,10 TL (2025) |
-| Karar ve ilam harcı (nispi) | HK (1) s. tarife A-III-1/a | binde 68,31 | binde 68,31 (2018) |
-| Asliye mahkemesinde başvurma harcı | HK (1) s. tarife A-I-2 | 732,00 TL | — |
+| Kağıt / işlem | Pozisyon | 2026 | 2027 | Özelgedeki eski değer |
+|---|---|---|---|---|
+| Belli para içeren sözleşme ve taahhütname (avukatlık ücret sözleşmesi dahil) | DVK (1) s. tablo I/A-1 | binde 9,48 | binde 9,48 | binde 8,25 (2011) |
+| Kira mukavelenamesi (iş yeri) | I/A-2 | binde 1,89 | binde 1,89 (`uygulama-notlari.md` §6) | — |
+| Belli para içeren sulhname | I/A-4 | binde 9,48 | binde 9,48 | — |
+| Belli para içermeyen sulhname | I/B-2 | 799,80 TL | **1.022,30 TL** | — |
+| Belli para içeren hakem kararı | II/1-a | binde 9,48 | binde 9,48 | — |
+| İhale kararı | II/2 | binde 5,69 | binde 5,69 | — |
+| Resmi dairenin mal veya hizmet alımına ait ödeme kağıtları | IV/1-a | binde 9,48 | binde 9,48 | binde 7,5 (2009); binde 8,25 (2010'dan itibaren) |
+| Ücret ödemelerine ait kağıtlar | IV/1-b | binde 7,59 | binde 7,59 | binde 6 (2009) |
+| İcra dairesinin resmi daire namına kişilere ödediği paraların makbuzu | IV/1-d | binde 7,59 | binde 7,59 | binde 6,6 (2011) |
+| Kağıt başına azami DV | DVK m.14 | 29.115.961,10 TL | **37.218.933,00 TL** | — |
+| Avukat onaylı vekaletname sureti | HK (1) s. tarife D-I/c | 104,00 TL | **132,90 TL** | — |
+| Tapu kayıt veya belge örneği, sayfa başına | HK (4) s. tarife I-17 | 187,40 TL | **239,50 TL** | 4,60 TL (2010) |
+| Tapu-kadastro nispi harçlarında asgari tutar | HK (4) s. tarife | 411,60 TL | **526,10 TL** | 346,10 TL (2025) |
+| Karar ve ilam harcı (nispi) | HK (1) s. tarife A-III-1/a | binde 68,31 | binde 68,31 | binde 68,31 (2018) |
+| Asliye mahkemesinde başvurma harcı | HK (1) s. tarife A-I-2 | 732,00 TL | **935,70 TL** | — |
 
-- Beyannamelerin maktu DV'si `parametreler.md` dosyasındadır. 2026 tutarları:
-  - Yıllık gelir vergisi beyannamesi: 1.189,50 TL
-  - KDV, muhtasar ve geçici vergi beyannamesi: 791,00 TL
-  - MUHSGK: 939,70 TL
-  - Mart 2027'de verilecek 2026 yıllık beyannamesine 2027 tutarı uygulanır; bu tutar henüz yayımlanmadı.
+- Beyannamelerin maktu DV'si `parametreler.md` dosyasındadır:
+  - Yıllık gelir vergisi beyannamesi: **2027: 1.520,50 TL** (2026: 1.189,50 TL)
+  - KDV, muhtasar ve geçici vergi beyannamesi: **2027: 1.011,10 TL** (2026: 791,00 TL)
+  - MUHSGK: **2027: 1.201,20 TL** (2026: 939,70 TL)
+  - **Mart 2027'de verilecek 2026 yıllık beyannamesinde 2027 tutarı (1.520,50 TL) uygulanır.**
 
 ## 1. Avukata yapılan ödemelerde DV: belirleyici olan ödeyen ve ödeme kanalı
 
@@ -118,7 +118,7 @@
   - Bilirkişi ücreti GVK 61/3-5 gereği ücret sayılır. Bu nedenle bütçenin hizmet alımı kaleminden ödense de kağıtları IV/1-b'ye tabidir (2026'da binde 7,59).
   - Avukat bilirkişi olarak çalıştığında IV/1-b, CMK müdafi olarak çalıştığında IV/1-a uygulanır.
   - [Özelge: 15.03.2013, 97895701-155[1-2012/124]-419 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/34740; yerel: references/ozelgeler/34740.txt]
-  - Uzlaştırmacılara yapılan ödemeler de ücret sayılır. 1.1.2022'den itibaren brüt asgari ücrete isabet eden kısım DV'den istisnadır (DVK (2) s. tablo IV-34; hüküm 7349 s.K. m.4 ile eklendi). 2026'da aylık brüt asgari ücret 33.030 TL'dir (`parametreler.md`).
+  - Uzlaştırmacılara yapılan ödemeler de ücret sayılır. 1.1.2022'den itibaren brüt asgari ücrete isabet eden kısım DV'den istisnadır (DVK (2) s. tablo IV-34; hüküm 7349 s.K. m.4 ile eklendi). Aylık brüt asgari ücret 2026'da 33.030 TL, **2027'de 42.966 TL**'dir (`parametreler.md`).
   - İstisna, ilgili ayda Adalet Bakanlığı birimlerinin yaptığı ücret ödemeleri toplamına (zorunlu yol gideri dahil) bir kez uygulanır.
   - Başka işverenden ücret alan kişide GV istisnası yalnız en yüksek ücreti ödeyen işverende uygulanır, uzlaştırmacı ücretine ayrıca uygulanmaz. DV istisnası için de aynı sonucun çıktığı çıkarımdır.
   - [Özelge: 09.02.2023, 17192610-299[GV-22-235]-36925 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23157; yerel: references/ozelgeler/23157.txt]
@@ -162,7 +162,7 @@
 - **Belli para içeren ücret sözleşmesi nispi DV'ye tabidir.**
   - Avukatlık ücret sözleşmesi, peşin ödenecek kısım ile bakiye ücretin toplamı üzerinden, KDV hariç tutara göre I/A-1 uyarınca vergilendirilir.
   - Oran 2026'da binde 9,48'dir; özelge tarihinde binde 8,25 idi.
-  - Kağıt başına DV 2026'da 29.115.961,10 TL'yi aşamaz (DVK m.14).
+  - Kağıt başına DV 2026'da 29.115.961,10 TL'yi, **2027'de 37.218.933,00 TL**'yi aşamaz (DVK m.14).
   - Örnek: KDV hariç toplam 100.000 TL ücret içeren sözleşmede DV 948,00 TL olur.
   - [Özelge: 20.10.2011, B.07.1.GİB.4.99.16.02-DAMGA-1-127 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/34905; yerel: references/ozelgeler/34905.txt]
 - **"Belli para" ölçütü.**
@@ -234,7 +234,7 @@ DVK m.3'e göre mükellef kağıdı imzalayanlardır. Bu belgelerde vergi yükü
   - Vergiyi kişi konumundaki alacaklı veya borçlu öder. Özelgede vekil avukat mükellef olarak gösterilmemiştir; avukat müvekkilini uyarmalıdır.
   - [Özelge: 02.11.2020, 64597866-155.01-25500 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/34305; yerel: references/ozelgeler/34305.txt]
 - **Arabuluculuk anlaşma belgesi: şerhsiz kullanımda maktu DV.**
-  - 6325 s.K. m.18/3 uyarınca taraflar anlaşma belgesini icra edilebilirlik şerhi almadan başka bir resmi işlemde kullanırsa belge I/B-2 (belli parayı içermeyen sulhname) uyarınca maktu DV'ye tabidir. 2026 tutarı 799,80 TL'dir.
+  - 6325 s.K. m.18/3 uyarınca taraflar anlaşma belgesini icra edilebilirlik şerhi almadan başka bir resmi işlemde kullanırsa belge I/B-2 (belli parayı içermeyen sulhname) uyarınca maktu DV'ye tabidir. Tutar 2026'da 799,80 TL, **2027'de 1.022,30 TL**'dir.
   - Uyuşmazlık parasaldı (ilave tediye). Özelge buna rağmen belgede belli para bulunup bulunmadığını tartışmadan, m.18/3'ün maktu vergiyi öngören özel hükmü gereği I/B-2'yi uygulamıştır.
   - Özelgedeki 2017 tarihli belgeyi şirket, personel ve arabulucu imzalamıştı; avukat imzası yoktu.
   - [Özelge: 26.12.2019, B.07.1.GİB.4.06.17.02-155[2455]-472115 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/34347; yerel: references/ozelgeler/34347.txt]
@@ -248,14 +248,14 @@ DVK m.3'e göre mükellef kağıdı imzalayanlardır. Bu belgelerde vergi yükü
 ## 4. Avukatın ödediği harçlar
 
 - **Vekaletname suret harcı.**
-  - Avukatın Av.K. 56/2'ye dayanarak onayladığı vekaletname suretleri (tasdikli fotokopiler dahil), HK (1) sayılı tarife kapsamındaki mercilere sunulursa D-I/c uyarınca maktu suret harcına tabidir. 2026 tutarı 104,00 TL'dir.
+  - Avukatın Av.K. 56/2'ye dayanarak onayladığı vekaletname suretleri (tasdikli fotokopiler dahil), HK (1) sayılı tarife kapsamındaki mercilere sunulursa D-I/c uyarınca maktu suret harcına tabidir. Tutar 2026'da 104,00 TL, **2027'de 132,90 TL**'dir. (Vekaletnameye yapıştırılan baro/vekalet pulu ayrı bir Av.K. 27/3 bedelidir; TBB duyurusuna göre 2027'de 210,00 TL'dir.)
   - Bu merciler mahkemeler, icra ve iflas daireleri ve ticaret sicilidir.
   - Tarife kapsamına girmeyen mercilere sunulan suretlerden harç alınmaz. Özelgedeki örnek, tarife kapsamı dışında kalan bir komisyondur.
   - [Özelge: 16.09.2022, 97895701-140.01.04[2022/1387]-1039884 — https://gib.gov.tr/mevzuat/kanun/439/ozelge/35418; yerel: references/ozelgeler/35418.txt]
 - **Av.K. 46'daki harç istisnasının sınırı.**
   - Onaylanmamış örneklerin harçtan istisnası yalnızca dava dosyasından alınan örneklere ilişkindir.
   - İzale-i şuyu davası için tapu müdürlüğünden istenen hissedar malik listesi gibi kayıt ve belge örnekleri HK (4) sayılı tarife I-17 uyarınca maktu harca tabidir.
-  - Tutar 2026'da sayfa başına 187,40 TL'dir; özelgede 2010 tutarı olan 4,60 TL geçer.
+  - Tutar 2026'da sayfa başına 187,40 TL, **2027'de 239,50 TL**'dir; özelgede 2010 tutarı olan 4,60 TL geçer.
   - [Özelge: 03.10.2011, B.07.1.GİB.4.34.18.01-003.01-1699 — https://gib.gov.tr/mevzuat/kanun/439/ozelge/35851; yerel: references/ozelgeler/35851.txt]
 - **CMK görevinde avukatın ödediği kanun yolu harçları.**
   - CMK Ödemeleri Yönetmeliği md.4/1-e'deki "ücret" tanımı, müdafi veya vekilin ödediği temyiz, istinaf ve itiraz harçlarını da sayar.
@@ -275,12 +275,12 @@ Bu bölümdeki vergi ve harçları müvekkil öder. Bilgiler danışmanlık ve m
 - **Ortaklığın giderilmesinde şerhli arabuluculuk anlaşmasıyla tapuda devir.**
   - Dava şartı arabuluculukta (6325 m.18/B-3) şerh zorunludur.
   - Şerhli anlaşmaya dayanarak hisselerin bedel karşılığında bir ortağa devri, şüyuun izalesi yoluyla satış sayılır. Bu devirde HK (4) sayılı tarife I/20-a uyarınca devredenden ve devralandan ayrı ayrı nispi tapu harcı alınır.
-  - Hesaplanan harç asgari tutarın (2026: 411,60 TL) altında kalırsa, devir sayısına bakılmaksızın her taşınmazda devredenden ve devralandan birer asgari harç alınır (7440 s.K., 12.03.2023).
+  - Hesaplanan harç asgari tutarın (2026: 411,60 TL; **2027: 526,10 TL**) altında kalırsa, devir sayısına bakılmaksızın her taşınmazda devredenden ve devralandan birer asgari harç alınır (7440 s.K., 12.03.2023).
   - 7566 s.K. m.8 (RG 19.12.2025, yayım tarihinde yürürlükte) I/20-a'daki genel matrah ibaresini değiştirmiştir. Yeni ifade: "emlak vergisi değerinden az olmamak üzere beyan edilen devir ve iktisap bedeli". Cebri icra ve şüyuun izalesi hallerinde "satış bedeli" esasını koyan parantez içi hükme dokunulmamıştır.
   - [Özelge: 25.08.2025, 28521120-140.04.01-23065 — https://gib.gov.tr/mevzuat/kanun/439/ozelge/38792; yerel: references/ozelgeler/38792.txt]
 - **Yabancı hakem kararının tenfizi (masraf planlaması).**
   - Yurt dışında verilen hakem kararının Türkçe tercümesinden, Türkiye'de hükmünden yararlanıldığında DV alınır; örneğin mahkemeye sunulması veya noterde tasdik edilmesi (II/1). Belli para içeren karar II/1-a uyarınca nispi DV'ye tabidir (2026'da binde 9,48).
-  - Tenfiz davasında başvurma harcı alınır (2026'da asliyede 732,00 TL). Ayrıca hüküm altına alınan değer üzerinden binde 68,31 nispi karar ve ilam harcı alınır. Nispi harcın dörtte biri peşin ödenir (HK m.28/1-a).
+  - Tenfiz davasında başvurma harcı alınır (asliyede 2026: 732,00 TL; **2027: 935,70 TL**). Ayrıca hüküm altına alınan değer üzerinden binde 68,31 nispi karar ve ilam harcı alınır. Nispi harcın dörtte biri peşin ödenir (HK m.28/1-a).
   - Yalnızca teklif verenin imzaladığı proforma fatura DV'ye tabi değildir. Alıcı da imzalarsa sözleşme olarak I/A-1 uyarınca vergilenir.
   - [Özelge: 21.09.2018, 97895701-155[2017/233]-844975 — https://gib.gov.tr/mevzuat/kanun/439/ozelge/34628; yerel: references/ozelgeler/34628.txt]
 - **35/A tutanağıyla mal rejimi tasfiyesi ve veraset ve intikal vergisi (VİV).**
@@ -302,7 +302,7 @@ Bu bölümdeki vergi ve harçları müvekkil öder. Bilgiler danışmanlık ve m
   - I/A-1 ve IV/1-a önce binde 7,5 idi; 01.01.2010'dan itibaren binde 8,25 oldu (BKK 2009/15725). 2026 tablosunda binde 9,48'dir.
   - IV/1-d binde 6'dan binde 6,6'ya, bugün de binde 7,59'a çıktı.
   - 2009 ve 2011 tarihli özelgelerdeki (35082, 34890, 34905) oranlar **artık uygulanmaz**; vergilendirme ilkeleri geçerlidir.
-- **2026 maktu tutarları:** 2025 tutarları %18,95 artırılmıştır (10783 s. CBK). Azami DV 29.115.961,10 TL'dir. 35851'deki 4,60 TL ve 38792'deki 346,10 TL asgari harç eskimiştir; 2026 tutarları yukarıdaki tablodadır.
+- **2026 ve 2027 maktu tutarları:** 2026 tutarları %18,95 artırılmıştı (10783 s. CBK; azami DV 29.115.961,10 TL). 2027 tutarları 72 Seri No.lu DVK GT ve 100 Seri No.lu Harçlar Kanunu GT ile %27,83 yeniden değerleme oranında artırıldı (azami DV **37.218.933,00 TL**). 35851'deki 4,60 TL ve 38792'deki 346,10 TL asgari harç eskimiştir; güncel tutarlar yukarıdaki tablodadır.
 - **CMK ödemeleri (35082):**
   - Vergi dairesinin IV/1-b (ücret) görüşü GİB Başkanlığınca düzeltildi; IV/1-a uygulanır ve zorunlu yol gideri de dahildir. IV/1-a hükmünün 2025'te de aynı içerikle uygulandığını 38832 gösterir.
   - IV/1-b yalnızca bilirkişi ve uzlaştırmacı gibi GVK 61'e göre ücret sayılan ödemeler için geçerlidir (34740, 23157).

@@ -1,7 +1,7 @@
 # Yan faaliyetler: arabuluculuk, CMK/adli yardım, bilirkişilik, kayyımlık, hakemlik, telif
 
 **Kapsam:** Avukatın avukatlık dışındaki veya ona eklenen gelirleri: CMK müdafiliği/vekilliği, adli yardım, arabuluculuk, bilirkişilik, uzlaştırmacılık, kayyımlık ve benzeri mahkeme görevleri, tahkim hakemliği, mütalaa, telif, eğitim ve kurum/sendika avukatlığı. Her biri için gelirin türü (serbest meslek mi, ücret mi), belge, KDV, stopaj ve yıllık beyan sonucu.
-- Kaynaklar: GİB özelgeleri (sentez, özelge metinlerine karşı denetlendi), GVK/KDVK/VUK, KDV GUT, CMK Ücret Yönetmeliği ve tarifeleri, Rehber 590. Son kontrol: **12.10.2026**; tevkifat kodu, §9'daki online eğitim (GVK mük. 20/B) ve görev yolluğu **22.12.2026**.
+- Kaynaklar: GİB özelgeleri (sentez, özelge metinlerine karşı denetlendi), GVK/KDVK/VUK, KDV GUT, CMK Ücret Yönetmeliği ve tarifeleri, Rehber 590. Son kontrol: **01.01.2027** (2027 hadleri ile 2027 CMK, arabuluculuk, bilirkişilik, uzlaştırmacı ve hakem tarifeleri eklendi; önceki denetimler 12.10.2026 ve 22.12.2026).
 - Kapsam dışı: müvekkilin vergi uyuşmazlığı. Müvekkile veya yönetilen malvarlığına ilişkin bilgiler ayrı "Müvekkile bilgi" başlıklarında.
 
 **İlgili dosyalar:** `parametreler.md` (tutar ve oranlar, esas) · `kdv.md` (KDV oranı ve tevkifat) · `uygulama-notlari.md` (⚖️ tartışmalı konular, sık hatalar) · `rehber-590-avukat.md` (genel kurallar) · `aaut.md` (AAÜT, CMK mahsubu md.14) · `vekalet-ucreti.md` · `giderler.md` · `damga-harc.md` · `mukellefiyet-istisna.md` · `smm-belge-duzeni.md` · `ozelgeler/DIZIN.md`
@@ -9,20 +9,20 @@
 ## Hızlı karar tablosu
 | Soru | Kısa cevap | Dayanak |
 |---|---|---|
-| CMK ücreti için e-SMM kime, hangi kesintiler? | Cumhuriyet Başsavcılığı adına. %20 GV stopajı. KDV %20 (çocuk mahkemesinin görevine giren işlerde %10). KDV dahil bedel 2026'da 12.000 TL'yi (2025: 9.900 TL) aşarsa Başsavcılık KDV'nin 5/10'unu tevkif eder. Zorunlu yol gideri "ücret"e dahildir | 30273, 31985, 32149; KDV GUT I/C-2.1.3.2.13 ve 2.1.3.4.1 (§4) |
+| CMK ücreti için e-SMM kime, hangi kesintiler? | Cumhuriyet Başsavcılığı adına. %20 GV stopajı. KDV %20 (çocuk mahkemesinin görevine giren işlerde %10). KDV dahil bedel 2027'de **15.000 TL**'yi (2026: 12.000; 2025: 9.900 TL) aşarsa Başsavcılık KDV'nin 5/10'unu tevkif eder. Zorunlu yol gideri "ücret"e dahildir | 30273, 31985, 32149; KDV GUT I/C-2.1.3.2.13 ve 2.1.3.4.1 (§4) |
 | Adli yardım ücreti? | Baro adına e-SMM. KDV %10. Sınır aşılırsa baro 5/10 tevkif eder (01.03.2021'den beri). GV stopajını baro dökümünden kontrol et; kesilmediyse brüt beyan et, mahsup etme | 30273, 38775 (§5) |
 | Arabuluculuk ücreti ücret mi? | Hayır, serbest meslek kazancı. Ayrı mükellefiyet açılmaz; avukatlık kazancına eklenir, e-SMM düzenlenir, KDV %20. %10 yalnız dava şartı iş arabuluculuğunda **taraf vekili** içindir | 25542, 25237, 32244 (§3) |
-| Bilirkişilik ücretine e-SMM kesilir mi, beyana girer mi? | Kesilmez; ücrettir (GVK 61/3-5), ödeyen bordro düzenler. Tek işverenden, tamamı tevkif edilmiş ve 2026'da 5.300.000 TL'yi (2025: 4.300.000) aşmıyorsa beyana girmez. Farklı mahkemeler tek işveren mi: çelişkili, en güncel görüş "tek işveren" | 23199, 22482; GVK 86/1-b (§6) |
+| Bilirkişilik ücretine e-SMM kesilir mi, beyana girer mi? | Kesilmez; ücrettir (GVK 61/3-5), ödeyen bordro düzenler. Tek işverenden, tamamı tevkif edilmiş ve 2027'de **6.700.000 TL**'yi (2026: 5.300.000; 2025: 4.300.000) aşmıyorsa beyana girmez. Farklı mahkemeler tek işveren mi: çelişkili, en güncel görüş "tek işveren" | 23199, 22482; GVK 86/1-b (§6) |
 | Kayyım, tereke temsilcisi, iflas idare memuru, konkordato komiseri, uzlaştırmacı ücreti? | Hepsi ücret: SMM yok, KDV yok, ödeyen tevkif eder. Serbest meslek kazancına ve geçici vergiye katılmaz | 23186, 23333, 23212, 23206, 23157 (§6, §7) |
-| Tahkim hakemliği? | Serbest meslek kazancı (GVK 65/3). Avukatlıktan mükellefsen e-SMM ve KDV %20 (*çıkarım*). Arızi ise arızi kazanç istisnası 2026: 350.000 TL (2025: 280.000) | 21182, 23273 (§8) |
-| Kitap veya makale telifi? | GVK 18 istisnası; ödeyen %17 keser, kesinti nihaidir, beyana girmez, mahsup edilmez. 18. madde kazançları toplamı 2026'da 5.300.000 TL'yi (2025: 4.300.000) aşarsa tamamı beyan edilir. Danışmanlık niteliğindeki "makale" istisna dışıdır (%20). Arızi telifte KDV yoktur; mutat ve sürekliyse KDV'yi avukat beyan eder | GVK 18; Rehber s.12–13; 21182; KDV GUT I/C-2.1.2.2, 21081 (§9) |
+| Tahkim hakemliği? | Serbest meslek kazancı (GVK 65/3). Avukatlıktan mükellefsen e-SMM ve KDV %20 (*çıkarım*). Arızi ise arızi kazanç istisnası 2027: **440.000 TL** (2026: 350.000; 2025: 280.000) | 21182, 23273 (§8) |
+| Kitap veya makale telifi? | GVK 18 istisnası; ödeyen %17 keser, kesinti nihaidir, beyana girmez, mahsup edilmez. 18. madde kazançları toplamı 2027'de **6.700.000 TL**'yi (2026: 5.300.000; 2025: 4.300.000) aşarsa tamamı beyan edilir. Danışmanlık niteliğindeki "makale" istisna dışıdır (%20). Arızi telifte KDV yoktur; mutat ve sürekliyse KDV'yi avukat beyan eder | GVK 18; Rehber s.12–13; 21182; KDV GUT I/C-2.1.2.2, 21081 (§9) |
 | Sigortalı çalışırken aldığım CMK görevinin ücreti kimin? | Yanında çalışılan avukatın/büronun e-SMM'siyle tahsil edilir ve onun serbest meslek kazancıdır; tutar çalışana bırakılırsa çalışan için ücrettir (bordro). Arabuluculukta ise gelir arabulucunun kendisinindir | Yönetmelik md. 11/4; 31985, 23310; 23209 (§4, §3) |
-| Genç girişimciyim; CMK/arabuluculuk stopajı ne olur? | Ödeyen yine %20 keser; istisna kesintiye etki etmez. İstisna 2026'da 400.000 TL'ye (2025: 330.000) kadar kazanca uygulanır. Kesinti yıllık beyannamede mahsup edilir; fazlası mahsuben (tutar sınırı yok) veya nakden (2026: 426.000 TL'ye kadar incelemesiz) iade edilir (`mukellefiyet-istisna.md` §6) | GVK mük. 20, 121; 252 Seri No.lu GVGT; Rehber s.13–14, 24–27 |
+| Genç girişimciyim; CMK/arabuluculuk stopajı ne olur? | Ödeyen yine %20 keser; istisna kesintiye etki etmez. İstisna 2027'de **500.000 TL**'ye (2026: 400.000; 2025: 330.000) kadar kazanca uygulanır. Kesinti yıllık beyannamede mahsup edilir; fazlası mahsuben (tutar sınırı yok) veya nakden (2026: 426.000 TL'ye kadar incelemesiz; 2027 için GİB duyurusu bekleniyor) iade edilir (`mukellefiyet-istisna.md` §6) | GVK mük. 20, 121; 252 Seri No.lu GVGT; Rehber s.13–14, 24–27 |
 | Arabuluculuk veya bilirkişilik eğitimi gider yazılır mı? | Arabuluculuk eğitimi gider yazılır, KDV'si indirilir. Bilirkişilik ve konkordato komiserliği eğitimi yazılmaz, KDV'si de indirilmez (gelir ücret olduğu için) | 23512; 23718 (§3, §6) |
 
 ## Bu dosyayı kullanırken
 - Özelgeler VUK 413 uyarınca yalnız talep edeni ve onun bildirdiği olayı bağlar. Aşağıdaki kurallar GİB'in yerleşik görünen yaklaşımını özetler. Ödeyen kişi, görevlendirme biçimi veya sözleşme farklıysa sonuç değişebilir. Tereddüt varsa kendi adına özelge istemeyi öner.
-- Tutarlar yıla bağlıdır. 2025 ve 2026 tutarları `parametreler.md` ile aynıdır. Eski özelgelerdeki TL tutarlarını doğrudan kullanma.
+- Tutarlar yıla bağlıdır. 2025, 2026 ve 2027 tutarları `parametreler.md` ile aynıdır. Eski özelgelerdeki TL tutarlarını doğrudan kullanma.
 - Özelge tam metni: `references/ozelgeler/<ID>.txt` (ID, özelge linkinin son sayısıdır). Tablodaki özelgelerin hepsinin metni yereldedir.
 - İşaretler: "*çıkarım*" = doğrudan özelge yok, kanun veya kıyastan çıkarıldı. "(teyit edilmedi)" = araştırmada doğrulanamadı. "⚖️" = tartışmalı; GİB görüşü önce verilir, ayrıntı `uygulama-notlari.md`.
 - Eski tarihli bir özelgeyi uygulamadan önce şu değişiklikleri kontrol et:
@@ -74,7 +74,7 @@
 - **Dava dışı hukuki danışmanlıkta 9/10:** Hukuki alanda danışmanlık (ör. bir bankaya veya kamu idaresine verilen mütalaa) belirlenmiş alıcıya verilirse alıcı KDV'nin 9/10'unu tevkif eder. Avukatlık ve danışmanlık aynı sözleşmede ayrı ücretlendirilmemişse tevkifat toplam bedel üzerinden yapılır. Belirlenmiş alıcı olmayan özel şirkete verilen danışmanlıkta tevkifat yoktur. (Dayanak: KDV GUT I/C-2.1.3.1/b, I/C-2.1.3.2.2; ayrıntı `kdv.md`)
 - **Tarihçe:**
   - 5018 s.K. idarelerine (Başsavcılık dahil) verilen diğer hizmetlerde 5/10 kuralı en geç 2013 başından beri vardır: önce 117 Seri No.lu KDV GT 3.2.13, 01.05.2014'ten itibaren KDV GUT I/C-2.1.3.2.13. [Özelge: 21.02.2013, 76464994-130[KDV.2012.178]-45 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30572] [Özelge: 10.07.2014, 76071283-130[9-2014-2]-21 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30427] [Özelge: 12.08.2020, 37009108-130[242841]-E.63884 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30288]
-  - Seri 35 (RG 16.02.2021/31397, yürürlük 01.03.2021) alıcı listesini baro, bankalar ve benzerleriyle genişletti. Seri 36 ile 58 arasındaki tebliğler (sonuncusu RG 16.06.2026) oranı değiştirmedi.
+  - Seri 35 (RG 16.02.2021/31397, yürürlük 01.03.2021) alıcı listesini baro, bankalar ve benzerleriyle genişletti. Seri 36 ile 59 arasındaki tebliğler (sonuncusu RG 31.12.2026/33477, 5. Mük.) oranı değiştirmedi.
   - Sonuç olarak Başsavcılığın ödediği CMK ve arabuluculuk ücretlerinde tevkifat 01.03.2021'den önce de gerekiyordu. Baronun ödediği adli yardım ücretlerinde ise tevkifat 01.03.2021'den itibaren gerekir.
 - **Listede olmayan alıcıya tevkifat yok:** Örneğin kendi kuruluş kanunu olmayan, özel hukuka tabi bir spor federasyonu bu listede değildir. Böyle bir alıcıya verilen arabuluculuk hizmetinde tevkifat yapılmaz; KDV'nin tamamını avukat beyan eder. [Özelge: 05.05.2025, E-84974990-130[KDV-2/İ/9-2025/26]-245593 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/38680]
   - Belediyelerin kendisi de listede yoktur; 5018'e ekli cetvellerde yer almazlar ve KDV GUT I/C-2.1.3.1/b'deki belirlenmiş alıcılar arasında sayılmazlar. Belediyenin ödediği arabuluculuk veya avukatlık ücretinde 5/10 tevkifat yapılmaz; belediye GVK 94 uyarınca %20 GV stopajını yine keser. Belediye birlikleri ile büyükşehir belediyelerinin su ve kanalizasyon idareleri belirlenmiş alıcıdır; onlara verilen danışmanlıkta 9/10 uygulanır. Arabuluculuk ile dava ve icra hizmetinde 5/10 ise yalnız alıcı I/C-2.1.3.2.13 listesindeyse uygulanır: kendi kuruluş kanunu olan su idaresinde (İSKİ, 23533) var, olmayanında yok (30251). Belediye birlikleri o listede sayılmaz (ayrıntı `kdv.md` §4). [Özelge: 10.11.2021, E-76464994-130[KDV.2021/114]-177070 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30252]
@@ -87,6 +87,7 @@
 | 01.03.2024 – 31.12.2024 | 6.900 TL (o yılın VUK 232 fatura sınırı) | KDV GUT Seri 50 (RG 10.02.2024/32456); VUK GT 556 |
 | 2025 | 9.900 TL | VUK GT 577 (RG 30.12.2024/32768, 2. Mük.); 38527, 38981 |
 | 2026 | 12.000 TL | VUK GT 588 (RG 31.12.2025/33124, 5. Mük.) |
+| 2027 | **15.000 TL** | VUK GT 602 (RG 31.12.2026/33477, 5. Mük.) |
 
 [Özelge: 25.09.2024, E-35831311-010.01-23750 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30151] [Özelge: 20.02.2025, E-84974990-130[KDV3-İ-28-2024/29]-107850 — https://gib.gov.tr/mevzuat/kanun/434/ozelge/38527] [Özelge: 15.08.2025, E-64597866-130-1025186 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/38981] (son ikisi 2025 tutarını "577 Sıra No.lu VUK GT ile 1.1.2025'ten itibaren 9.900 TL" olarak aktarır)
 
@@ -121,20 +122,21 @@
   - Taraflara ulaşılamaması, görüşme yapılamaması veya iki saatten az süren görüşmede anlaşılamaması hallerinde iki saatlik ücret Tarifenin Birinci Kısmına göre Adalet Bakanlığı bütçesinden ödenir. İki saati aşan kısım taraflarca eşit karşılanır. (Dayanak: 6325 s.K. md. 18/A(13))
   - Bakanlık bütçesinden ödenen kısım için e-SMM Başsavcılık adına (stopajlı), taraflarca ödenen kısım için ödeyen taraf adına düzenlenir (yukarıdaki "ödeyen adına" kuralının uygulaması).
   - Her dosya için ayrı e-SMM düzenlenir. KDV dahil bedel o yılın sınırını aşarsa Başsavcılık 5/10 KDV tevkifatı yapar (bkz. §2). [Özelge: 07.11.2023, E-37009108-130[467770]-182439 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/30159]
-- **2026 Arabuluculuk Asgari Ücret Tarifesi** (Adalet Bakanlığı Tebliği, RG 26.12.2025/33119, yürürlük 01.01.2026 — https://www.resmigazete.gov.tr/eskiler/2025/12/20251226-3.htm):
-  - Anlaşma halinde ücret 9.000 TL'den az olamaz (md. 7/7). Ticari uyuşmazlık ve ortaklığın giderilmesinde anlaşma halinde alt sınır 13.000 TL (md. 7/6).
-  - Seri uyuşmazlıklarda anlaşma halinde dosya başına ticari 7.500 TL, diğer 6.000 TL istenebilir. Seri uyuşmazlık: taraflardan birinin aynı olduğu ve bir ay içinde başvurulan en az on uyuşmazlık (md. 7/4).
-  - Dava şartı arabuluculukta sehven kayıt, mükerrer kayıt veya elverişsizlik nedeniyle sona ermede ücret ödenmez (md. 5/2); arabulucu taraflardan masraf isteyemez (md. 2/4).
+- **2027 Arabuluculuk Asgari Ücret Tarifesi** (Adalet Bakanlığı Tebliği, RG 29.12.2026/33475, yürürlük 01.01.2027 — https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm; ek tablo: https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4-1.pdf):
+  - Birinci Kısım (konusu para olmayan veya anlaşmama): taraf sayısına bakılmaksızın ilk iki saat toplam **6.000 TL**, sonraki her saat **2.000 TL**, ulaşılan her ek taraf için **300 TL** (en çok 10 ek taraf; md. 5/5).
+  - Anlaşma halinde ücret, ilk iki saatlik ücretin iki katı olan **12.000 TL**'den az olamaz (md. 6/1). Seri uyuşmazlıklarda (taraflardan birinin aynı olduğu ve ilk başvurudan itibaren bir ay içinde başvurulan en az on uyuşmazlık, md. 1/3-c) anlaşma halinde alt sınır iki saatlik ücretin %50 artırılmış tutarı olan **9.000 TL**'dir (md. 6/2).
+  - İkinci Kısım (konusu para olan, anlaşma): ilk 800.000 TL %7, sonraki 800.000 TL %6,5, sonraki 1.600.000 TL %5,5, sonraki 1.600.000 TL %4,5, sonraki 2.400.000 TL %3,5, sonraki 3.200.000 TL %3, sonraki 4.000.000 TL %2,75, sonraki 4.800.000 TL %2,5, sonraki 5.600.000 TL %1,75, 24.800.000 TL yukarısı %1.
+  - Dava şartı arabuluculukta sehven kayıt, mükerrer kayıt veya elverişsizlik nedeniyle sona ermede ücret ödenmez (md. 4/6); arabulucu taraflardan masraf isteyemez (md. 2/4).
   - İhtiyari süreç başlamadan teklif eden taraftan ücret ve masraf alınabilir; ücret süreç sonunda arabuluculuk ücretinden mahsup edilir, süreç başlamazsa iade edilmez (md. 2/3). Vergi açısından bu ücret de tahsilattır ve alındığında e-SMM düzenlenir (*çıkarım*: VUK 236).
-  - Anlaşma sağlanamaz ve taraflar arabulucunun bilgilendirmesi üzerine arabuluculuk-tahkim yoluna devam etmeyi kabul ederse tahkim merkezi arabulucuya bilgilendirme ücreti öder (md. 9). Bu da arabuluculuk faaliyetinden doğan serbest meslek tahsilatıdır; e-SMM ödeyen merkez adına düzenlenir (*çıkarım*).
-  - Ücret takdirinde faaliyetin sona erdiği tarihteki tarife esas alınır (md. 10). Saatlik ve iki saatlik tutarlar tebliğ ekindeki tablodadır (bu dosyada aktarılmadı).
+  - Ücret takdirinde arabuluculuk faaliyetinin sona erdiği tarihte yürürlükte olan tarife esas alınır (md. 7).
+  - **2026'da sona eren işler için 2026 Tarifesi** (RG 26.12.2025/33119 — https://www.resmigazete.gov.tr/eskiler/2025/12/20251226-3.htm): anlaşma alt sınırı 9.000 TL (ticari ve ortaklığın giderilmesinde 13.000 TL), seri uyuşmazlıklarda ticari 7.500 TL / diğer 6.000 TL; arabuluculuk-tahkim bilgilendirme ücreti (md. 9) serbest meslek tahsilatıdır.
 - **Yoklama ve hasılat tespiti:** Birden fazla mesleki faaliyet ve birden fazla iş yeri hasılat kıyasında ayrı ayrı değerlendirilir; arabuluculuk ayrı faaliyet koduyla eklenmişse kıyas ayrı yapılabilir. (Dayanak: 326 Seri No.lu GVGT md. 7, RG 27.09.2024/32675; `rehber-590-avukat.md` §18; `smm-belge-duzeni.md` §11)
 - **Araç gideri:** Tek başına avukatlık ve arabuluculuk yapan mükellefin envantere kayıtlı ikinci aracına ait giderler, amortismanı ve bunların KDV'si indirilemez; binek otomobil alışındaki KDV de indirilemez (KDVK 30/b, 30/d). Ayrıntı `giderler.md`. [Özelge: 31.12.2025, 39044742-130[Özelge]-1745984 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/39030]
 - **Arabuluculuk eğitimi gideri:** Sicile kayıt için alınan eğitimin bedeli, mükellefiyetin başladığı yıl içinde ve mükellefiyetten önce ödenmiş olsa bile, işe başladıktan sonra VUK'taki süreler içinde deftere kaydedilirse GVK 68/1 kapsamında gider yazılır. KDV'si genel esaslara göre indirilir. Karşıt örnek: bilirkişilik eğitimi gider yazılamaz (§6). [Özelge: 05.03.2024, 84098128-120[94-2022/11]-134083 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23512]
 - **Stajyer avukat arabulucu:**
   - Faaliyet serbest meslek faaliyetidir.
   - Devamlı yapılıyorsa mükellefiyet açılır ve e-SMM düzenlenir.
-  - Arızi yapılıyorsa mükellefiyet açılmaz. Ödemeler gider pusulasıyla belgelenir (221 Seri No.lu GVGT). Arızi kazanç istisnasını (2025: 280.000 TL; 2026: 350.000 TL) aşan kısım yıllık beyannameyle beyan edilir.
+  - Arızi yapılıyorsa mükellefiyet açılmaz. Ödemeler gider pusulasıyla belgelenir (221 Seri No.lu GVGT). Arızi kazanç istisnasını (2025: 280.000 TL; 2026: 350.000 TL; **2027: 440.000 TL**) aşan kısım yıllık beyannameyle beyan edilir.
   - Her iki durumda da tevkifat sorumluları %20 keser.
 
   [Özelge: 02.01.2023, 19579043-105[2021]-362 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23161]
@@ -191,26 +193,27 @@
   - Aynı evrede aynı kişi için aynı avukata birden fazla ücret ödenmez (md. 10/3). Aynı dosyada birden fazla şüpheli varsa md. 10/4 uygulanır.
   - Karşı tarafa hükmedilen vekalet ücretinden CMK ücretinin mahsubu için `aaut.md` (AAÜT md. 14).
 
-| İş (tarife md. 4) | 2025, TL (RG 01.02.2025/32800) | 2026, TL (RG 08.01.2026/33131) |
-|---|---|---|
-| Soruşturma evresi | 3.209 | 4.027 |
-| Sulh ceza hâkimliği | 4.998 | 6.273 |
-| Asliye ceza | 5.502 | 6.904 |
-| Asliye ceza, seri muhakeme | 2.297 | 2.883 |
-| Ağır ceza | 9.871 | 12.387 |
-| Çocuk mahkemesi | 5.502 | 6.904 |
-| Çocuk ağır ceza | 9.871 | 12.387 |
-| İcra ceza, fikrî ve sınaî haklar ceza, infaz hâkimliği | 5.502 | 6.904 |
-| BAM, duruşmalı | 9.871 | 12.387 |
-| Yargıtay, duruşmalı | 11.112 | 13.945 |
+| İş (tarife md. 4) | 2025, TL (RG 01.02.2025/32800) | 2026, TL (RG 08.01.2026/33131) | 2027, TL (RG 31.12.2026/33477, 6. Mük.) |
+|---|---|---|---|
+| Soruşturma evresi | 3.209 | 4.027 | **5.148** |
+| Sulh ceza hâkimliği | 4.998 | 6.273 | **8.019** |
+| Asliye ceza | 5.502 | 6.904 | **8.825** |
+| Asliye ceza, seri muhakeme | 2.297 | 2.883 | **3.685** |
+| Ağır ceza | 9.871 | 12.387 | **15.834** |
+| Çocuk mahkemesi | 5.502 | 6.904 | **8.825** |
+| Çocuk ağır ceza | 9.871 | 12.387 | **15.834** |
+| İcra ceza, fikrî ve sınaî haklar ceza, infaz hâkimliği | 5.502 | 6.904 | **8.825** |
+| BAM, duruşmalı | 9.871 | 12.387 | **15.834** |
+| Yargıtay, duruşmalı | 11.112 | 13.945 | **17.826** |
 
-(Dayanak: Ceza Muhakemesi Kanunu Gereğince Görevlendirilen Müdafi ve Vekillere Yapılacak Ödemelere İlişkin 2025 ve 2026 Yılı Tarifeleri, md. 4–5; https://www.resmigazete.gov.tr/eskiler/2025/02/20250201-25.htm ve https://www.resmigazete.gov.tr/eskiler/2026/01/20260108-17.htm)
+(Dayanak: Ceza Muhakemesi Kanunu Gereğince Görevlendirilen Müdafi ve Vekillere Yapılacak Ödemelere İlişkin 2025, 2026 ve 2027 Yılı Tarifeleri, md. 4–5; https://www.resmigazete.gov.tr/eskiler/2025/02/20250201-25.htm, https://www.resmigazete.gov.tr/eskiler/2026/01/20260108-17.htm ve https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-6.htm)
 - Tarife metninde "KDV dahil/hariç" ibaresi yoktur. Uygulamada tarife tutarı KDV dahil kabul edilerek e-SMM düzenlenmektedir (teyit edilmedi).
-- Bu kabulle 2026'da ağır ceza, çocuk ağır ceza, BAM ve Yargıtay ücretleri tek başına 12.000 TL sınırını aşar; diğerleri yol gideri eklenince aşabilir. 2025'te ağır ceza (9.871 TL) en küçük yol gideriyle 9.900 TL'yi aşar.
-- *Örnek hesaplar (2026, tarife KDV dahil kabulüyle; `scripts/smm_hesap.py makbuz --kdv-dahil <tutar>`):*
-  - Asliye ceza 6.904 TL, KDV %20: brüt 5.753,33; KDV 1.150,67; stopaj 1.150,67; KDV tevkifatı yok; hesaba geçecek 5.753,33 TL.
-  - Çocuk mahkemesi 6.904 TL, KDV %10 (`--kdv 10`): brüt 6.276,36; KDV 627,64; stopaj 1.255,27; hesaba geçecek 5.648,73 TL.
-  - Ağır ceza 12.387 TL, KDV %20, sınır aşıldı (`--kdv-tevkifat 5/10`): brüt 10.322,50; KDV 2.064,50; stopaj 2.064,50; KDV tevkifatı 1.032,25; hesaba geçecek 9.290,25 TL; avukatın KDV-1'de beyan edeceği KDV 1.032,25 TL.
+- Bu kabulle **2027'de** (sınır 15.000 TL) ve **2026'da** (sınır 12.000 TL) ağır ceza, çocuk ağır ceza, BAM ve Yargıtay ücretleri tek başına sınırı aşar; diğerleri yol gideri eklenince aşabilir. 2025'te ağır ceza (9.871 TL) en küçük yol gideriyle 9.900 TL'yi aşar.
+- *Örnek hesaplar (2027, tarife KDV dahil kabulüyle; `scripts/smm_hesap.py makbuz --kdv-dahil <tutar>`):*
+  - Asliye ceza 8.825 TL, KDV %20: brüt 7.354,17; KDV 1.470,83; stopaj 1.470,83; KDV tevkifatı yok; hesaba geçecek 7.354,17 TL.
+  - Çocuk mahkemesi 8.825 TL, KDV %10 (`--kdv 10`): brüt 8.022,73; KDV 802,27; stopaj 1.604,55; hesaba geçecek 7.220,45 TL.
+  - Ağır ceza 15.834 TL, KDV %20, sınır aşıldı (`--kdv-tevkifat 5/10`): brüt 13.195,00; KDV 2.639,00; stopaj 2.639,00; KDV tevkifatı 1.319,50; hesaba geçecek 11.875,50 TL; avukatın KDV-1'de beyan edeceği KDV 1.319,50 TL.
+  - *(2026 tarifesinde: asliye ceza 6.904 TL → brüt 5.753,33 / hesaba geçecek 5.753,33; ağır ceza 12.387 TL 5/10 tevkifatlı → brüt 10.322,50 / hesaba geçecek 9.290,25 TL.)*
 - **Yanında ücretli (sigortalı) avukat çalıştıran büro sahibi:**
   - Çalışanın CMK ücreti büro sahibinin e-SMM'siyle tahsil edilir (Yönetmelik md. 11/4) ve büro sahibinin serbest meslek kazancıdır.
   - Kesilen stopajı büro sahibi mahsup eder. KDV'yi de büro sahibi 1 No.lu beyannameyle beyan eder.
@@ -225,7 +228,7 @@
   - Ücretli çalışılan döneme ait olup işten ayrıldıktan sonra gelen ödemeyi 2020 tarihli özelge "arızi serbest meslek kazancı" olarak nitelemiştir; SMM gerekmez, ödeyen %20 keser. Özelge bent numarası ve istisna yazmaz; mevzuat kısmında yalnız 82/5'i aktarır. GVK 82/4 nitelemesi kanunun lafzından *çıkarım*dır. [Özelge: 20.04.2020, 84098128-120[65-2019/5]-134497 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23551]
   - *Nüans:* İki özelge farklı bentlere dayanıyor. Önceden kendi mükellefiyeti olan avukat için güncel ve gerekçeli olan 23169'dur; istisna uygulanmaz. Bu ayrım yapılmazsa eski serbest avukat istisnayı yanlış uygulayabilir.
   - *Çelişki:* 23551'deki avukat, işi yaptığı dönemde bir hukuk bürosunda sigortalıydı. Yönetmelik md. 11/4, 31985 ve 23310'a göre bu dönemin CMK ücreti işverenin e-SMM'siyle tahsil edilir ve işverenin serbest meslek kazancıdır; çalışana bırakılırsa çalışan için ücrettir. 23551 ise ödemeyi doğrudan eski çalışanın arızi serbest meslek kazancı saymıştır. Mümkünse eski işverenin e-SMM'siyle tahsili tercih et. 23551 yalnız talep edeni bağlar.
-  - *Çıkarım:* 82/5 kapsamındaki tutar istisnasız olarak yıllık beyannameyle beyan edilir ve kesinti mahsup edilir. 82/4 kapsamındaki arızi serbest meslek kazancında arızi kazanç istisnası (2025: 280.000 TL; 2026: 350.000 TL) uygulanır, aşan kısım beyan edilir. Özelgeler beyan konusunu açıkça düzenlemiyor.
+  - *Çıkarım:* 82/5 kapsamındaki tutar istisnasız olarak yıllık beyannameyle beyan edilir ve kesinti mahsup edilir. 82/4 kapsamındaki arızi serbest meslek kazancında arızi kazanç istisnası (2025: 280.000 TL; 2026: 350.000 TL; **2027: 440.000 TL**) uygulanır, aşan kısım beyan edilir. Özelgeler beyan konusunu açıkça düzenlemiyor.
 - **Damga vergisi:** GİB görüşüne göre Başsavcılığın CMK ödemelerine ait kâğıtlar, ücret makbuzu (IV/1-b) olarak değil, resmi dairenin hizmet alımı olarak DVK (1) sayılı tablo IV/1-a kapsamında vergilenir. Harcırah Kanunu uyarınca mutat taşıta göre ödenen ve mutat dışı araçla yapılan zorunlu yol giderleri de buna dahildir. [Özelge: 27.08.2009, B.07.1.GİB.0.02.62/6210-35 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/35082]
   - IV/1-a hükmü bugün de yürürlüktedir ve uygulanmaktadır. [Özelge: 24.11.2025, 23921810-155-41850 — https://gib.gov.tr/mevzuat/kanun/438/ozelge/38832]
   - 35082'deki binde 7,5 oranı 2009'a aittir. IV/1-a oranı 01.01.2010'dan binde 8,25, 01.01.2013'ten binde 9,48'dir (2026'da da binde 9,48). Vergiyi ödemeyi yapan idare istihkaktan keser. [Özelge: 22.08.2013, B.07.1.GİB.4.42.16.01-125[30-2012-2508]-76 (metinde: 31435689-125[30-2012-2508]-76) — https://gib.gov.tr/mevzuat/kanun/435/ozelge/28640] (oran tarihçesi: BKK 2009/15725 ve 2012/4116; ayrıntı `damga-harc.md`)
@@ -256,8 +259,8 @@
 
   [Özelge: 23.01.2020, 50426076-120[61-2019/20-740]-6314 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23199] [Özelge: 20.03.2023, 62030549-125[6-2020/473]-338029 — https://gib.gov.tr/mevzuat/kanun/435/ozelge/22482]
 - **Yıllık beyana girip girmediği (2020 ve sonrası gelirler, GVK 86/1-b):**
-  - Tek işverenden alınan, tamamı tevkif edilmiş ve toplamı 4. gelir dilimi tutarını (2025: 4.300.000 TL; 2026: 5.300.000 TL) aşmayan ücret, serbest meslek beyannamesine eklenmez.
-  - Birden fazla işveren varsa iki şart birlikte aranır: birinciden sonraki işverenlerden alınanların toplamı 2. dilim tutarını (2025: 330.000 TL; 2026: 400.000 TL) aşmamalı; birinci işveren dahil toplam da 4. dilim tutarını aşmamalı.
+  - Tek işverenden alınan, tamamı tevkif edilmiş ve toplamı 4. gelir dilimi tutarını (2025: 4.300.000 TL; 2026: 5.300.000 TL; **2027: 6.700.000 TL**) aşmayan ücret, serbest meslek beyannamesine eklenmez.
+  - Birden fazla işveren varsa iki şart birlikte aranır: birinciden sonraki işverenlerden alınanların toplamı 2. dilim tutarını (2025: 330.000 TL; 2026: 400.000 TL; **2027: 500.000 TL**) aşmamalı; birinci işveren dahil toplam da 4. dilim tutarını aşmamalı.
   - Bu şartlar sağlanmazsa birinci işverenden alınan dahil bütün ücretler beyannameye eklenir ve kesilen vergiler mahsup edilir. Birinci işvereni mükellef seçer.
 
   [Özelge: 08.09.2011, B.07.1.GİB.4.34.16.01-GVK 61-1530 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23333] [Özelge: 23.01.2020, 50426076-120[61-2019/20-740]-6314 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23199]
@@ -294,7 +297,9 @@
 
   [Özelge: 18.06.2015, B.07.4.DEF.0.53.10.00-120[2015-2]-12 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/37788]
 - **Kira stopajı:** Yalnız bilirkişilik yapan kişi GVK 94'te sayılmadığı için kiraladığı yerin kirasından stopaj yapmaz. Serbest meslek erbabı avukat ise GVK 94 kapsamındadır ve kira stopajı yapar (`giderler.md`). [Özelge: 19.07.2013, 62030549-120[94-2013/162]-1063 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24487]
-- **Tarife:** 2026 Bilirkişilik Asgari Ücret Tarifesi RG 26.12.2025/33119'da yayımlandı (tutarlar bu dosyada aktarılmadı).
+- **Tarifeler:**
+  - **Bilirkişilik:** Görevlendirmenin yapıldığı tarihte yürürlükte olan tarife uygulanır (2027 Tarifesi md. 15). Tutarlar bu dosyada aktarılmadı. 2026 görevlendirmeleri: RG 26.12.2025/33119; 01.01.2027 ve sonrası: 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi (RG 26.12.2026/33472 — https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm).
+  - **Uzlaştırmacı:** Uzlaştırma raporunun tamamlandığı tarihteki tarife esas alınır (2027 Tarifesi md. 7). 2027 Yılı Uzlaştırmacı Asgari Ücret Tarifesi RG 31.12.2026/33477 (6. Mük.)'de yayımlanıp yayımı tarihinde yürürlüğe girdi (https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-5.htm).
 
 ## 7. Kayyım, tereke temsilcisi, iflas idaresi ve konkordato komiserliği
 - **Kayyımlık ücreti (TMK 458):** Serbest meslek faaliyeti dışında mahkemece kayyım atanan avukatın ücreti ücrettir ve GVK 61, 94, 103, 104 uyarınca vergilenir; SMM düzenlenmesine gerek yoktur. Özelgedeki olayda ödeyen kurum (Aile, Çalışma ve Sosyal Hizmetler İl Müdürlüğü), avukat olduğu gerekçesiyle %20 stopajlı ve KDV'li SMM ile damga vergisi istemişti. GİB ödemeyi ücret saydı ve SMM gerekmediğini belirtti. [Özelge: 12.08.2020, 84098128-120.03[61-2019/2]-226854 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23186]
@@ -316,7 +321,7 @@
 - **Emlak vergisi:** Kayyımlık, emlak vergisinde muafiyet sebebi değildir. Kayyım, yönettiği taşınmaz için gereken hallerde malik adına bildirim verir ve vergiyi süresinde öder. [Özelge: 22.01.2008, B.07.1.GİB.0.66/6652-354-6708 — https://gib.gov.tr/mevzuat/kanun/447/ozelge/36976]
 
 ## 8. Tahkim hakemliği, uzman mütalaası ve hukuki mütalaa
-- **Tahkim hakemliği:** Tahkim işlerinden alınan hakem ücretleri GVK 65/3 uyarınca serbest meslek kazancıdır. Hakemlik mutad meslek olarak yapılıyorsa serbest meslek mükellefiyeti gerekir; arızi yapılıyorsa arızi serbest meslek kazancıdır (GVK 82/1-4) ve istisnayı (2025: 280.000 TL; 2026: 350.000 TL) aşan kısım beyan edilir. Ödeyen GVK 94 sorumlusuysa %20 keser. [Özelge: 28.02.2011, B.07.1.GİB.4.34.16.01-GVK 65-147 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/21182] [Özelge: 20.05.2013, 84098128-120.03[61-2013/3]-306 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23273]
+- **Tahkim hakemliği:** Tahkim işlerinden alınan hakem ücretleri GVK 65/3 uyarınca serbest meslek kazancıdır. Hakemlik mutad meslek olarak yapılıyorsa serbest meslek mükellefiyeti gerekir; arızi yapılıyorsa arızi serbest meslek kazancıdır (GVK 82/1-4) ve istisnayı (2025: 280.000 TL; 2026: 350.000 TL; **2027: 440.000 TL**) aşan kısım beyan edilir. Ödeyen GVK 94 sorumlusuysa %20 keser. 2027 HMK Hakem Ücret Tarifesi RG 31.12.2026/33477'de yayımlandı (yürürlük 01.01.2027; hüküm tarihindeki tarife uygulanır, md. 11 — https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-19.htm). [Özelge: 28.02.2011, B.07.1.GİB.4.34.16.01-GVK 65-147 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/21182] [Özelge: 20.05.2013, 84098128-120.03[61-2013/3]-306 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/23273]
   - *Çıkarım:* Avukatlıktan mükellef olan avukat bu ücreti avukatlık kazancına katar ve e-SMM düzenler. 21182'yi bir öğretim üyesi, 23273'ü kira geliri olan bir kişi istemiştir. Bu sonuç o iki özelgeden ve arabuluculuğa ilişkin 25237'nin mantığından çıkarılmıştır; avukat hakemin SMM, KDV ve KDV tevkifatı yükümlülüğüne ilişkin doğrudan özelge bulunamadı.
   - Bağımsız yapılan bu tür hizmet KDV'ye tabidir (bugün %20). Bu sonuç KDVK 1/1'den ve bağımsız hakemlik/proje değerlendiriciliğine ilişkin özelgeden çıkarılmıştır. [Özelge: 12.06.2014, 39044742-130-1633 — https://gib.gov.tr/mevzuat/kanun/436/ozelge/29271]
   - Arızi hakemlikte KDV doğmaz. Arızi serbest meslek faaliyetinde KDV, geçici vergi, defter ve makbuz yükümlülüğü yoktur (221 Seri No.lu GVGT; 23169 ve 23551'de aktarıldığı üzere).
@@ -332,7 +337,7 @@
 - **Hukuki mütalaa:**
   - Kanun işlerinde ve hukuki meselelerde mütalaa vermek baroya kayıtlı avukatlara aittir (Av.K. 35). Serbest avukatın mütalaa ücreti olağan serbest meslek kazancıdır: e-SMM, %20 stopaj, KDV %20 (*çıkarım*: Av.K. 35 ve GVK 65; doğrudan özelge yok).
   - Belirlenmiş alıcıya (ör. banka) verilen mütalaa hukuki danışmanlık sayılırsa alıcı KDV'nin 9/10'unu tevkif eder (§2; KDV GUT I/C-2.1.3.2.2).
-  - Mükellefiyeti olmayan birinin bir defalık mütalaası arızi serbest meslek kazancıdır (GVK 82/1-4). Yalnız istisnayı aşan kısım beyan edilir ve beyan edilen kısma isabet eden tevkifat mahsup edilir. Ödeyen tevkifat sorumlusuysa faaliyet arızi olsa da %20 keser. Özelgedeki 21.000 TL (2013) istisnası eskidir; 2026: 350.000 TL (2025: 280.000). [Özelge: 04.04.2014, 38418978-120[82-13/1]-329 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24259]
+  - Mükellefiyeti olmayan birinin bir defalık mütalaası arızi serbest meslek kazancıdır (GVK 82/1-4). Yalnız istisnayı aşan kısım beyan edilir ve beyan edilen kısma isabet eden tevkifat mahsup edilir. Ödeyen tevkifat sorumlusuysa faaliyet arızi olsa da %20 keser. Özelgedeki 21.000 TL (2013) istisnası eskidir; **2027: 440.000 TL** (2026: 350.000; 2025: 280.000). [Özelge: 04.04.2014, 38418978-120[82-13/1]-329 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/24259]
   - Akademisyen-avukatın danışmanlık niteliğindeki mütalaa geliri telif istisnasından yararlanmaz (§9, 21182).
 
 ## 9. Telif, akademik ve eğitim gelirleri
@@ -341,7 +346,7 @@
   - Avukat bu hasılatı serbest meslek beyannamesine eklemez ve kesintiyi mahsup etmez. Hukuk kitabı ve dergi makalesi gelirlerini ayrı izle.
   - Arızi elde edilmesi istisnaya engel değildir.
   - Kadrolu çalışılan bir dergide yazılan yazının karşılığı istisna değil, ücrettir (Rehber s.13).
-  - 2020'den itibaren GVK 18 kapsamındaki kazançların toplamı 4. dilim tutarını (2025: 4.300.000 TL; 2026: 5.300.000 TL) aşarsa istisna uygulanmaz. Bu durumda tamamı beyan edilir. Kanunun son fıkrasına göre bu durumda 94/1 kapsamında tevkifat yükümlülüğü yoktur; uygulamada bu, ödeyenin tevkifat yükümlülüğünün kalkması olarak anlaşılıyor (Rehber s.13). Yine de kesinti yapılmışsa beyannamede mahsup edilir (Rehber Örnek 6).
+  - 2020'den itibaren GVK 18 kapsamındaki kazançların toplamı 4. dilim tutarını (2025: 4.300.000 TL; 2026: 5.300.000 TL; **2027: 6.700.000 TL**) aşarsa istisna uygulanmaz. Bu durumda tamamı beyan edilir. Kanunun son fıkrasına göre bu durumda 94/1 kapsamında tevkifat yükümlülüğü yoktur; uygulamada bu, ödeyenin tevkifat yükümlülüğünün kalkması olarak anlaşılıyor (Rehber s.13). Yine de kesinti yapılmışsa beyannamede mahsup edilir (Rehber Örnek 6).
 
   (Dayanak: GVK 18, 7194 s.K. ile eklenen son fıkra; GVK 94/1-2-a; Rehber s.12–13)
 - **Telifte KDV:** GVK 18 istisnası yalnız gelir vergisine ilişkindir.
@@ -355,7 +360,7 @@
 - **Ders, seminer ve eğitim ücretleri:** Belge ve vergi, çalışma biçimine göre değişir:
   - Eğitimi alan kuruma hizmet akdiyle bağlıysan gelir ücrettir; ödeyen bordro düzenler.
   - Bağımsız olarak kendi nam ve hesabına veriyorsan serbest meslek kazancıdır: e-SMM, %20 kesinti ve KDV.
-  - Arızi ise ödeyen gider pusulası düzenler, %20 keser ve KDV doğmaz. Arızi kazanç istisnasını (2026: 350.000 TL; 2025: 280.000) aşan kısım beyan edilir.
+  - Arızi ise ödeyen gider pusulası düzenler, %20 keser ve KDV doğmaz. Arızi kazanç istisnasını (**2027: 440.000 TL**; 2026: 350.000; 2025: 280.000) aşan kısım beyan edilir.
 
   [Özelge: 25.04.2017, 62030549-120[94-2016/55]-113418 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/20747]
   - Avukatlıktan mükellef olan avukatın bağımsız eğitim geliri (baro, şirket veya eğitim kurumu semineri) serbest meslek kazancına eklenir. Ek faaliyet için vergi dairesine bilgi verilmesi uygun olur (37788'deki mantık).
@@ -365,7 +370,7 @@
   - **İstisna dışı:** Instagram ve Armut üzerinden online verilen psikolojik danışmanlık istisnadan yararlanmaz; serbest meslek kazancıdır (38816). Online hukuki danışmanlıkta da aynı sonuç beklenir: e-SMM, KDV ve varsa stopaj (kıyas).
   - **İstisna kapsamında olabilir:** Online verilen bireysel kurs ve eğitim. Özelgeler Zoom'da Almanca dersini (38746), kişisel gelişim kursunu (38892) ve bir yazılımcının kendi sitesinden verdiği muhasebe programı eğitimini (38894) şartlar sağlanırsa istisnada saymıştır. Avukatın online verdiği meslek dışı veya mesleki kursun da buna girmesi çıkarımdır; tutar büyükse kendi adına özelge iste.
   - **Kendi sitesinden e-kitap satışı** istisnada değildir; ticari kazançtır (38892).
-  - **Şartlar:** İkametgâhın bağlı olduğu vergi dairesinden istisna belgesi alınır. Ticari kazanç yönünden mükellefiyetin yoksa önce istisna kapsamındaki faaliyet için mükellefiyet açılır, belge ondan sonra verilir (318 Seri No.lu GVGT; 38746, 38892). Tebliğ ticari kazanç mükellefiyetini aradığından yalnız avukatlıktan mükellef olmak bunun yerine geçmez (çıkarım). Türkiye'de bir banka hesabı açılır ve faaliyetin bütün hasılatı yalnız bu hesaptan tahsil edilir; hesap bir ay içinde vergi dairesine bildirilir. Banka gelen tutardan %15 keser; bu kesinti nihaidir, mahsup edilmez. Kapsamdaki kazanç 4. gelir dilimindeki tutarı (2026: 5.300.000 TL) aşarsa istisna uygulanmaz.
+  - **Şartlar:** İkametgâhın bağlı olduğu vergi dairesinden istisna belgesi alınır. Ticari kazanç yönünden mükellefiyetin yoksa önce istisna kapsamındaki faaliyet için mükellefiyet açılır, belge ondan sonra verilir (318 Seri No.lu GVGT; 38746, 38892). Tebliğ ticari kazanç mükellefiyetini aradığından yalnız avukatlıktan mükellef olmak bunun yerine geçmez (çıkarım). Türkiye'de bir banka hesabı açılır ve faaliyetin bütün hasılatı yalnız bu hesaptan tahsil edilir; hesap bir ay içinde vergi dairesine bildirilir. Banka gelen tutardan %15 keser; bu kesinti nihaidir, mahsup edilmez. Kapsamdaki kazanç 4. gelir dilimindeki tutarı (2026: 5.300.000 TL; **2027: 6.700.000 TL**) aşarsa istisna uygulanmaz.
   - **Avukatlıktan mükellefsen** defter ve belge zorunluluğun sürer. İstisna kapsamındaki hasılat ve gideri avukatlık kayıtlarından ayrı izle (318 Seri No.lu GVGT md. 6/4; 38746).
 
   [Özelge: 14.01.2026, E-38418978-120[Mük. 20/B-2024/13]-25650 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/38816] [Özelge: 02.03.2026, E-31435689-120-48570 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/38892] [Özelge: 03.06.2025, E-62030549-120-700843 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/38746] [Özelge: 25.02.2026, E-54211343-120[Mük.20/B-2025/1]-19917 — https://gib.gov.tr/mevzuat/kanun/433/ozelge/38894]
@@ -394,7 +399,7 @@
 |---|---|---|---|
 | 30484 (22.10.2013) | CMK zorunlu müdafilik ücretinde KDV tevkifatı yapılmaz | **Çelişkili; uygulanmaz.** Sınır aşılırsa Başsavcılık 5/10 tevkifat yapar (30273) | Özelge kendi tarihinde de 117 Seri No.lu KDV GT 3.2.13 ile çelişiyordu (30572). Kural KDV GUT I/C-2.1.3.2.13'te sürdü (30427, 30288) |
 | 30288 (12.08.2020) | Belirlenmiş alıcı yalnız 5018 s.K. idareleri | Liste 01.03.2021'de baro, bankalar vb. ile genişledi; KİT'ler sonradan eklendi (38680) | KDV GUT Seri 35 (RG 16.02.2021/31397); Seri 50 |
-| 30288 (12.08.2020), 30273 (02.06.2021) | Tevkifat sınırı 1.000 TL | 2025: 9.900 TL; 2026: 12.000 TL | KDV GUT Seri 36 ve Seri 50 |
+| 30288 (12.08.2020), 30273 (02.06.2021) | Tevkifat sınırı 1.000 TL | 2025: 9.900 TL; 2026: 12.000 TL; **2027: 15.000 TL** | KDV GUT Seri 36 ve Seri 50; VUK GT 577, 588, 602 |
 | 30159 (07.11.2023) | Tevkifat sınırı 2.000 TL | Dosya bazlı yaklaşım geçerli; tutar VUK 232 fatura sınırına bağlandı | KDV GUT Seri 50 (01.03.2024); 30151; 38780 |
 | 23333, 23392, 23394, 23414, 24487 (2010–2013); 23199 (2020) | Ücretin beyan dışı kalması yalnız 2. dilim testine bağlı | Ayrıca 4. dilim şartı var | 7194 s.K. md. 15 (2020 gelirleri) |
 | 23392, 23394, 24487 ile 23199 | Ayrı vezne ayrı işverendir / Adalet Bakanlığı tek işverendir | **Çelişki.** En güncel görüş 23199 | Her biri yalnız talep edeni bağlar |
@@ -409,7 +414,7 @@
 | 31985 (26.05.2014) | KDV tevkifatından söz edilmiyor; geçici vergi "altışar aylık"; Yönetmelik "4/1-d" | 5/10 tevkifat; geçici vergi üçer aylık %15, 2025'ten itibaren 4. dönem de beyan ediliyor; ücret tanımı md. 4/1-e | Tevkifat için I/C-2.1.3.2.13; 7566 s.K. md. 2 (RG 19.12.2025/33112); Yönetmelik değişikliği |
 | 35082 (27.08.2009) | IV/1-a, binde 7,5 (yol gideri dahil) | IV/1-a hükmü yürürlükte (38832, 2025); oran 2013'ten beri binde 9,48 (28640; `damga-harc.md`) | BKK 2009/15725 ve 2012/4116 |
 | 32244 (17.03.2020), 32149 (16.02.2022) | %18 / %8 | %20 / %10 | 10.07.2023 oran değişikliği (CBK 7346) |
-| 23161, 25542, 23273, 20747, 24259 | Arızi kazanç istisnası 20.000–58.000 TL | 2025: 280.000 TL; 2026: 350.000 TL | 2026 için 332 Seri No.lu GVGT; 2025 için `parametreler.md` |
+| 23161, 25542, 23273, 20747, 24259 | Arızi kazanç istisnası 20.000–58.000 TL | 2025: 280.000 TL; 2026: 350.000 TL; **2027: 440.000 TL** | 2027 için 337, 2026 için 332 Seri No.lu GVGT; 2025 için `parametreler.md` |
 | 25017 (14.03.1997) | Murisin kullanılmamış belgelerine kayyım kaşesi | e-belge döneminde uygulanabilirliği şüpheli | e-SMM, e-fatura |
 | 21182, 21156 (2011) | Eser niteliği Kültür ve Turizm Bakanlığı yazısıyla tevsik edilir; istisnanın üst sınırı yok | 4. dilim üst sınırı eklendi; tevsik şartını teyit et | 7194 s.K. md. 10 |
 
